@@ -1,4 +1,4 @@
-### Subject Running Procedures
+# Subject Running Procedures
 
 * '''These are very precise running procedures for using the RPS system to run subjects.''' This is for people who forget how to run, or need reminders, or for new people coming into the lab. Bill and Kim have decided that '''future new people coming into the lab will be required to print these out and follow them as a checklist for the first three times they run subjects.''' That way we will all definitely learn them consistently.
 * If you need help using the RPS system, there are detailed instructions here: [[Using_RPS]]
@@ -29,7 +29,7 @@
 * There is a hard copy -- print out these instructions at the running station desk.
 * Load up Firefox. Your default tabs should be: this page, RPS Login, and the CovertLearning running log. There are links to these pages in Firefox if they do not open. You will need to log in to view the pages.
 
-# Are you the first person to run subjects today?
+### Are you the first person to run subjects today?
 
 * 1. Turn on all four eye tracking computers (booths 3, 5, 7 and 9).
 * 2. Plug in eye trackers.
@@ -47,12 +47,12 @@ Revision:
 6. The red dot helps you center the eye tracker, but always use the measuring tape to ensure that the distance from the eyetracker to the base of the monitor is consistent with what's in the the configuration file. This should *never* change within a single experiment.
 3. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file. 
 
-# Before participants arrive
+### Before participants arrive
 
 * 1. Get your subject numbers handy from the paper log.
 * 2. Put on a lab coat and assume your most professorial demeanor. Wear a science hat if you must.
 
-# Welcome the participant
+### Welcome the participant
 
 * 1. THANK the participant first and foremost. Something like '''We really appreciate your participation in this experiment. Thank you for taking the time to help out science!''' Make them feel like they're doing something valuable rather than something simply for course credit!
 * 2. Introduce yourself. Speak calmly but authoritatively.
@@ -60,7 +60,7 @@ Revision:
 * 4. Have the participant fill out an informed consent form.
 * 5. While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
 
-# Calibrate the participant
+### Calibrate the participant
 
 * 1. Bring the subject to the booth. Explain a little bit about what is going to happen: '''Because there is an eye-tracking component to this part, we are going to calibrate the eye-tracker first.
 * 2. Have the subject sit down. Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for about an hour!
@@ -69,7 +69,7 @@ Revision:
 * 5. Before you run the calibration, tell the subject what they’re about to see: '''I'm about to calibrate the eyetracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue center moving around the screen. Please keep your head still, but follow the little blue dot around with your eyes.''' 
 * 6. Ask the participant to grab the controller and press a button on it to close the gaze check window and start the calibration. A 3-point calibration will take place. Shift the window aside to see the calibration results (it opens up in a separate window). Matlab will then ask if you want to accept the calibration. If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return. Once you have typed 'y', Matlab will ask for the subject number.
 
-# Run the participant
+### Run the participant
 
 * REMEMBER: We run with lights on high!
 * 1. Open up the experiment shortcut from the desktop called "CEVUG". This will open Matlab.
@@ -86,7 +86,7 @@ Revision:
 ** Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (CEVUG49). Check off 3 credits since the current experiment (CEVUG49) is 1 hr to 1.5 hrs long.  Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
 ** Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done.  We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff. 
 
-# After the participant leaves the booth
+### After the participant leaves the booth
 
 * 1. If you have not done so already, ask the participant if they are wearing contacts.
 * 2. Hand them the debrief sheet and the RPS receipt.
@@ -94,6 +94,6 @@ Revision:
 * 4. Update the wiki with information such as how long it took them -- don't forget your initials!
 * 5. Please clean up the running room station before you leave. Make sure the clipboards have consent forms on them, and that papers are not randomly strewn. 
 
-# Are you the last person to run subjects today?
+### Are you the last person to run subjects today?
 
 * '''IMPORTANT!''' Unplug the eyetrackers and turn off the lights in each box.
