@@ -10,7 +10,7 @@
 
 *1. Poor
 
-[[File:Gaze1.png | 500 px]]
+[[File:images/Gaze1.png | 500 px]]
 
 *2. Mediocre
 
