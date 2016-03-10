@@ -24,7 +24,7 @@
 
 [[File:Gaze4.png | 500 px]]
 
-## Instructions for running subjects SPRING 2015 (SIVEN48)
+## Instructions for running subjects SPRING 2015 (SIVEN48): [[SIVEN48-(Homeostatic-Learning)-Participant-Running-Log]]
 
 * There is a hard copy -- print out these instructions at the running station desk.
 * Load up Firefox. Your default tabs should be: this page, RPS Login, and the CovertLearning running log. There are links to these pages in Firefox if they do not open. You will need to log in to view the pages.
