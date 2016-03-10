@@ -31,7 +31,7 @@
 
 ### Are you the first person to run subjects today?
 
-* 1. Turn on all four eye tracking computers (booths 3, 5, 7 and 9).
+* 1. Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 * 2. Plug in eye trackers.
 * 3. Log on.
 * 4. Make sure the monitor is parallel with the desk.
@@ -39,18 +39,17 @@
 
 Revision:
 
-1. Turn on all four eye tracking computers
+1. Turn on all 3 eye tracking computers
 2. Plug in the eye trackers.
 3. Log on to the computers. 
-4. There is a configuration file in _____ location. This will tell you _____.
-5. Ensure that the monitor is parallel with the desk using the levels located _____.
+4. Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 6. The red dot helps you center the eye tracker, but always use the measuring tape to ensure that the distance from the eyetracker to the base of the monitor is consistent with what's in the the configuration file. This should *never* change within a single experiment.
 3. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file. 
 
 ### Before participants arrive
 
-* 1. Get your subject numbers handy from the paper log.
-* 2. Put on a lab coat and assume your most professorial demeanor. Wear a science hat if you must.
+* 1. Get your subject numbers handy from the paper/wiki log.
+* 2. Put on a lab coat and assume your most professorial demeanour. Wear a science hat if you must.
 
 ### Welcome the participant
 
@@ -63,27 +62,27 @@ Revision:
 ### Calibrate the participant
 
 * 1. Bring the subject to the booth. Explain a little bit about what is going to happen: '''Because there is an eye-tracking component to this part, we are going to calibrate the eye-tracker first.
-* 2. Have the subject sit down. Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for about an hour!
+* 2. Have the subject sit down. Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for half an hour!
 * 3. Measure the participant's eyes so that they are 60cm from the eyetracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes.
 * 4. DO NOT use Clearview to calibrate. Click the shortcut for the experiment (if an error pops up, close it and open the experiment again) and wait for it to load. Run the experiment immediately to start the calibration. A gaze check window will open so that you can ensure the participant is seated centrally. 
 * 5. Before you run the calibration, tell the subject what they’re about to see: '''I'm about to calibrate the eyetracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue center moving around the screen. Please keep your head still, but follow the little blue dot around with your eyes.''' 
-* 6. Ask the participant to grab the controller and press a button on it to close the gaze check window and start the calibration. A 3-point calibration will take place. Shift the window aside to see the calibration results (it opens up in a separate window). Matlab will then ask if you want to accept the calibration. If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return. Once you have typed 'y', Matlab will ask for the subject number.
+* 6. Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Shift the window aside to see the calibration results (it opens up in a separate window). Matlab will then ask if you want to accept the calibration. If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return. Once you have typed 'y', Matlab will ask for the subject number.
 
 ### Run the participant
 
 * REMEMBER: We run with lights on high!
-* 1. Open up the experiment shortcut from the desktop called "CEVUG". This will open Matlab.
+* 1. Open up the experiment shortcut from the desktop called "SIVEN48". This will open Matlab.
 * 2. Talk to the subject about this part of the experiment:
-**. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time: '''Before we go any further, I just want to let you know that we've had past participants report some eye strain. If you find that your eyes are hurting, or if you're experiencing any other physical discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.'''
+**. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time: '''If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.'''
 ** As soon as the calibration is finished, talk to the participant about the importance of sitting still: '''The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.'''
 ** Talk to the participant about the importance of being a good participant: '''Ok, I am about to start the experiment. This is a study of human learning. Because it is a real study and the results will be published in a scientific journal, it is very important for the integrity of the data that you try your best. '''
-** Tell them what to expect during this part of the experiment: '''This experiment should take about an hour but you have up to 90 minutes. You will be playing a classification game where you will sort groups of colours into different categories. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eyetracker calibration. 
+** Tell them what to expect during this part of the experiment: '''This experiment should take up to half an hour. You will be playing a visual change detection game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eyetracker calibration. 
 * 4. Type in the appropriate subject number (the last wiki number + 1) only.
 * 5. Close the door.
 * 6. If you haven't done so already, mark down on the recording sheet the subject number AND the booth number, whether the subject is wearing glasses or contact lenses, and any concerns. 
 * 7. Get some administrative stuff out of the way while the subject runs (award the credit, update the running log etc).
 ** Take the subject’s consent form to the back room and add it to the giant pile of consent forms.
-** Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (CEVUG49). Check off 3 credits since the current experiment (CEVUG49) is 1 hr to 1.5 hrs long.  Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
+** Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (SIVUG48). Check off 1.5 credits since the current experiment is 30 minutes long.  Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
 ** Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done.  We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff. 
 
 ### After the participant leaves the booth
