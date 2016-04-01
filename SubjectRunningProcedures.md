@@ -10,19 +10,19 @@
 
 *1. Poor
 
-[[File:images/Gaze1.png | 500 px]]
+[[images/Gaze1.png | 300 px]]
 
 *2. Mediocre
 
-[[File:Gaze2.png | 500 px]]
+[[images/Gaze2.png | 300 px]]
 
 *3. Good
 
-[[File:Gaze3.png | 500 px]]
+[[images/Gaze3.png | 300 px]]
 
 *4. Excellent
 
-[[File:Gaze4.png | 500 px]]
+[[images/Gaze4.png | 300 px]]
 
 ## Instructions for running [SIVEN48](SIVEN48-(Homeostatic-Learning)-Participant-Running-Log)
 
