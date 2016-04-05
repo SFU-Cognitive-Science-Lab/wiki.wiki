@@ -4,7 +4,7 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 
 ***
 
-Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Corrected Vision (y/n) (pre)    |    Colour clarity (post)    |    Comments (post)
+Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Corrected Vision (C/G/N) (pre)    |    Colour clarity (post)    |    Comments (post)
 
 ***
 
@@ -12,3 +12,4 @@ Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Correcte
 1   |    m   |    7   |    ?   |    ?/10    |    ?  
 2   |    f   |    3   |    ?   |    ?/10    |    ?  
 3   |    f   |    5   |    ?   |    ?/10    |    ?  
+4   |    m   |    9   |    G   |    ?/10    |    ?  
