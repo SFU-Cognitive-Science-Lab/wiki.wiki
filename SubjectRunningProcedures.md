@@ -90,7 +90,7 @@ Make them feel like they're doing something valuable rather than something simpl
 1. Open up the experiment shortcut from the desktop called "SIVEN48". This will open Matlab. Press the "run" arrow to start the experiment.
 2. Tell the participant what to expect: 
 
-`This experiment should take up to half an hour. You will be playing a visual change detection game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
+`This experiment should take up to half an hour. You will be playing a visual change detection game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in. Thank you.`
 
 
 
@@ -99,7 +99,7 @@ Make them feel like they're doing something valuable rather than something simpl
 1. Open up the experiment shortcut from the desktop called "VILOM47". This will open Matlab. Press the "run" arrow to start the experiment.
 2. Tell the participant what to expect: 
 
-`This experiment should take up to half an hour. You will be playing a category learning game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible. Thank you.`
+`This experiment should take up to half an hour. You will be playing a category learning game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
 
 3. When the subject finishes the experiment, please ask them how well they could distinguish the various colours and record it on the wiki as you give them the debrief form. 
 
