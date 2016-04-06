@@ -12,6 +12,6 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |4   |    m   |    9   |    G   |    7/10    |   Strategizing by tracking similar shades   |
 |5   |    f   |    7   |    N   |    4/10    |   Telling similar shades apart was a bit difficut   |
 |6   |    m   |    9   |    G   |    1/10    |   Hard to differentiate colors   |
-|7   |    m   |    5   |    G   |    7/10    |   Strategizing by tracking similar shades   |
+|7   |    m   |    5   |    N   |    ?/10    |   Had to leave early due to class (couldn't finish)   |
 |8   |    NA   |    NA   |    NA   |    7/10    |   computer got locked out |
 
