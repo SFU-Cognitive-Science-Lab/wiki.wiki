@@ -87,7 +87,11 @@ Make them feel like they're doing something valuable rather than something simpl
 
 ## Instructions for running [SIVEN48](SIVEN48-(Homeostatic-Learning)-Participant-Running-Log)
 
-* Note: Not an eye tracking experiment. 
+### Notes: 
+* Not an eye tracking experiment. 
+* Ask the participant on a scale of 1-10 how hard they found it to tell all the colours apart in general.
+
+***
 
 1. Open up the experiment shortcut from the desktop called "SIVEN48". This will open Matlab. Press the "run" arrow to start the experiment.
 2. Tell the participant what to expect: 
