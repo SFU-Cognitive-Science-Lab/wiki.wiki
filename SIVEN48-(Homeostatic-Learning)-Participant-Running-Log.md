@@ -21,4 +21,6 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |14 |   m   |    5   |    N   |    8/10    |  |
 |15 |   f  |   7   |    N   |    7-8/10    |  |
 |16 |   m  |    9   |    G  |    8/10    |  80% vision with glasses|
-
+|17 |   m  |    3   |    C  |    8/10    |  Grouped colors for strat|
+|18 |   f  |    5   |    N  |    6/10    |  Fun, enjoyed it. Awesome. No strategy.|
+|19 |   m  |    7   |    G  |    6/10    |  Fun. Enjoyed it.|
