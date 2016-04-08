@@ -17,4 +17,8 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |9   |    m   |    5   |    C   |    3/10    |   Some of the colors were really similar, challenging for him   |
 |10  |    m   |    7   |    N   |    3/10    |   It was rather challenging    | 
 |11  |    f   |    9   |    N   |    ?/10    |  Computer froze |
+|13 |    f   |    3   |    N   |    8/10    |  computer bugged out near end at line 605 near end of experiment|
+|14 |   m   |    5   |    N   |    8/10    |  |
+|15 |   f  |   7   |    N   |    7-8/10    |  |
+|16 |   m  |    9   |    G  |    8/10    |  80% vision with glasses|
 
