@@ -129,3 +129,4 @@ Make them feel like they're doing something valuable rather than something simpl
 
 1. Unplug the eyetrackers and turn off the lights in each box.
 2. Please clean up the running room station before you leave. Make sure the clipboards have consent forms on them, and that papers are not randomly strewn. 
+3. Log out of RPS and github: [[https://github.com/logout]]
