@@ -29,3 +29,7 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |22 |   f  |    5   |    N  |    ?/10    |  ?|
 |23 |   f  |    3   |    N  |    ?/10    |  ?|
 |24 |   m  |    5   |    N  |    ?/10    |  ?|
+|25 |   f  |    7   |    N  |    ?/10    |  ?|
+|26 |   m  |    9   |    N  |    10/10    |  ?|
+|27 |   m  |    3   |    N  |    ?/10    |  ?|
+|28 |   m  |    5   |    N  |    ?/10    |  ?|
