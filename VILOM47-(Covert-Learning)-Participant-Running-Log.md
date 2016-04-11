@@ -1,13 +1,9 @@
+Experiment documents:
 
-**ArtView**
+https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 
-Subject Number | Corrected Vision (y/n) | Comments
+***
 
-1000 | N | N/A
-
-
-**CovertLearning (Main)**
-
-Subject Number | Corrected Vision (y/n) | Comments
-
-9000 | N | N/A
+|Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Corrected Vision (C/G/N) (pre)   |    Comments (post)|
+| ------------- |:-------------:| -----:|------------- | -----:|
+|7000   |    m   |    7   |    G   |    N/A  |
