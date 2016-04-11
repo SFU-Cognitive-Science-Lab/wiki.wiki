@@ -15,5 +15,5 @@ https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 |7006   |    M   |    3   |    G   |    10:53:11:40  |    What locations were relevant? -> ?  |
 |7007   |    M   |    9   |    G   |    11:41:12:20  |    What locations were relevant? -> ?  |
 |7008   |    M   |    7   |    ?   |    11:48:12:17  |    What locations were relevant? -> ?  |
-|7009   |    M   |    3   |    ?   |    12:25:  |    What locations were relevant? -> ?  |
+|7009   |    M   |    3   |    ?   |    12:25:12:55  |    What locations were relevant? -> Left and top  |
 |7010   |    F   |    9   |    C   |    12:54:  |    What locations were relevant? -> ?  |
