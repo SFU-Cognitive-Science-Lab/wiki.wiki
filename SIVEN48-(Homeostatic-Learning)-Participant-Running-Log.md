@@ -34,3 +34,4 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |27 |   m  |    3   |    N  |    ?/10    |  ?|
 |28 |   m  |    5   |    N  |    ?/10    |  ?|
 |29 |   f  |    7   |    N  |    ?/10    |  ?|
+|30 |   m  |    9   |    G  |    ?/10    |  ?|
