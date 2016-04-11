@@ -12,4 +12,7 @@ https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 |7003   |    F   |    3   |    N   |    9:47:10:28  |    What locations were relevant? -> ?  |
 |7004   |    M   |    7   |    G   |    10:32:11:02  |    What locations were relevant? -> Top and bottom right  |
 |7005   |    F   |    9   |    G   |    10:50:11:25  |    What locations were relevant? -> Just colours  |
-|7006   |    M   |    3   |    G   |    10:53:  |    What locations were relevant? -> ?  |
+|7006   |    M   |    3   |    G   |    10:53:11:40  |    What locations were relevant? -> ?  |
+|7007   |    M   |    9   |    G   |    11:41:  |    What locations were relevant? -> ?  |
+|7008   |    M   |    7   |    ?   |    11:48:  |    What locations were relevant? -> ?  |
+|7009   |    M   |    3   |    G   |    11:50:  |    What locations were relevant? -> ?  |
