@@ -18,8 +18,8 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |10  |    m   |    7   |    N   |    3/10    |   It was rather challenging    | 
 |11  |    f   |    9   |    N   |    ?/10    |  Computer froze |
 |13 |    f   |    3   |    N   |    8/10    |  computer bugged out near end at line 605 near end of experiment|
-|14 |   m   |    5   |    N   |    8/10    |  |
-|15 |   f  |   7   |    N   |    7-8/10    |  |
+|14 |   m   |    5   |    N   |    8/10    | ? |
+|15 |   f  |   7   |    N   |    7-8/10    | ? |
 |16 |   m  |    9   |    G  |    8/10    |  80% vision with glasses|
 |17 |   m  |    3   |    C  |    8/10    |  Grouped colors for strat|
 |18 |   f  |    5   |    N  |    6/10    |  Fun, enjoyed it. Awesome. No strategy.|
@@ -27,3 +27,5 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |20 |   f  |    5   |    ?  |    ?/10    |  Fire alarm. Left early.|
 |21 |   f  |    3   |    ?  |    ?/10    |  Stuck it out.|
 |22 |   f  |    5   |    N  |    ?/10    |  ?|
+|23 |   f  |    3   |    N  |    ?/10    |  ?|
+|24 |   m  |    5   |    N  |    ?/10    |  ?|
