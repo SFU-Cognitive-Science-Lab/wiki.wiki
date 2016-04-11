@@ -16,4 +16,7 @@ https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 |7007   |    M   |    9   |    G   |    11:41:12:20  |    What locations were relevant? -> ?  |
 |7008   |    M   |    7   |    ?   |    11:48:12:17  |    What locations were relevant? -> ?  |
 |7009   |    M   |    3   |    ?   |    12:25:12:55  |    What locations were relevant? -> Left and top  |
-|7010   |    F   |    9   |    C   |    12:54:  |    What locations were relevant? -> ?  |
+|7010   |    F   |    9   |    C   |    12:54:1:35  |    What locations were relevant? -> left and top  |
+|7011   |    F   |    3   |    ?   |    1:34:  |    What locations were relevant? -> ?  |
+|7012   |    M   |    7   |    ?   |    1:40:  |    What locations were relevant? -> ?  |
+|7012   |    M   |    9   |    ?   |    1:45:  |    Change the subject number. What locations were relevant? -> ?  |
