@@ -8,8 +8,8 @@ https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 | ------------- |:-------------:| -----:|-------------: | -------------: | -----:|
 |7000   |    F   |    9   |    ?   |    8:30:9:15   |    What locations were relevant? -> right hand side.  |
 |7001   |    F   |    7   |    G   |    8:48:9:25   |    What locations were relevant? -> top feature  |
-|7002   |    M   |    9   |    N   |    9:37:10:xx  |    What locations were relevant? -> ?  |
-|7003   |    F   |    3   |    N   |    9:47:10:15  |    What locations were relevant? -> ?  |
-|7004   |    ?   |    ?   |    ?   |    10:38:  |    What locations were relevant? -> top feature  |
-|7005   |    ?   |    ?   |    ?   |    10:43:  |    What locations were relevant? -> top feature  |
-|7006   |    ?   |    ?   |    ?   |    10:48:  |    What locations were relevant? -> top feature  |
+|7002   |    M   |    9   |    N   |    9:37:10:15  |    What locations were relevant? -> only semi aware of strategy  |
+|7003   |    F   |    3   |    N   |    9:47:10:28  |    What locations were relevant? -> ?  |
+|7004   |    M   |    7   |    ?   |    10:32:  |    What locations were relevant? -> ?  |
+|7005   |    ?   |    ?   |    ?   |    10:xx:  |    What locations were relevant? -> ?  |
+|7006   |    ?   |    ?   |    ?   |    10:xx:  |    What locations were relevant? -> ?  |
