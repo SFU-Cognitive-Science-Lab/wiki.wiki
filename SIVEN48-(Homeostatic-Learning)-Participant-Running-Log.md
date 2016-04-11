@@ -24,5 +24,5 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |17 |   m  |    3   |    C  |    8/10    |  Grouped colors for strat|
 |18 |   f  |    5   |    N  |    6/10    |  Fun, enjoyed it. Awesome. No strategy.|
 |19 |   m  |    7   |    G  |    6/10    |  Fun. Enjoyed it.|
-|20 |   f  |    5   |    ?  |    ?/10    |  ?|
-|20 |   f  |    3   |    ?  |    ?/10    |  ?|
+|20 |   f  |    5   |    ?  |    ?/10    |  Fire alarm. Left early.|
+|21 |   f  |    3   |    ?  |    ?/10    |  Stuck it out.|
