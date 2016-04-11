@@ -10,6 +10,6 @@ https://www.dropbox.com/sh/j9icd955fyecpoq/AAA6gWFJgZglef8MT-4tFU3Ia?dl=0
 |7001   |    F   |    7   |    G   |    8:48:9:25   |    What locations were relevant? -> top feature  |
 |7002   |    M   |    9   |    N   |    9:37:10:15  |    What locations were relevant? -> only semi aware of strategy  |
 |7003   |    F   |    3   |    N   |    9:47:10:28  |    What locations were relevant? -> ?  |
-|7004   |    M   |    7   |    G   |    10:32:  |    What locations were relevant? -> ?  |
+|7004   |    M   |    7   |    G   |    10:32:11:02  |    What locations were relevant? -> Top and bottom right  |
 |7005   |    F   |    9   |    G   |    10:50:  |    What locations were relevant? -> ?  |
 |7006   |    M   |    3   |    G   |    10:53:  |    What locations were relevant? -> ?  |
