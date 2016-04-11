@@ -26,3 +26,4 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |19 |   m  |    7   |    G  |    6/10    |  Fun. Enjoyed it.|
 |20 |   f  |    5   |    ?  |    ?/10    |  Fire alarm. Left early.|
 |21 |   f  |    3   |    ?  |    ?/10    |  Stuck it out.|
+|22 |   f  |    5   |    N  |    ?/10    |  ?|
