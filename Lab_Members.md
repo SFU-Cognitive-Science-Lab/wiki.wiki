@@ -3,7 +3,7 @@
 ### Current Lab Members
 
 |Name   |    Email   |    Phone  |    Major    |    Key Responsibilities    |  
-| ------------- |:-------------:| --------:|------------- |:-------------:|
+|---------------------|:-------------:| --------:|------------- |:-------------:|
 |Mark Blair  |    mblair@sfu.ca   |   ##########   |    Cognitive Science   |    Professor, General Admin    |
 |Jordan Barnes | jordanb@sfu.ca  |   6046308500  |  Psychology  |  Website admin, server admin, maintenance   |
 |Caitlyn McColeman  |  caitlyn.mccoleman@sfu.ca   |  ###########  |   ???????   |    General Admin    |
