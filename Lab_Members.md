@@ -25,7 +25,10 @@ Lab Members to Inquire about (Unsure if "Active" or "Alumni"): Bill Chen, James 
 
 |Name   |    Email   |      Duration of Participation     |   Where are they now?    |  
 |:---------------|:-----------:|------------------------------------|:-------------:|:----:|
+|Kim Meier  |  N/A   |  May 2007 - Aug 2011    |   Now at UBC   |
+|Marcus Watson  |  N/A   |  Summer 2006 - Aug 2008    |   At UBC; Still collaborates with CS Lab   |
 |Calen Walshe   |    calen.walshe@gmail.com   |   XXXXXX   |   Post-doc, University of Texas    |
+|Andrew  |  N/A   |  Sep 2011   |   N/A   |
 |Jordan Shimell  |  N/A   |    Summer 2006 - May 2008   |   Working in a BioPsych Lab   |
 |Fil Maj  |  N/A   |  Summer 2006 - May 2008   |   Lab Manager; Went on to work at Nitobi    |
 |Steve Smith  |  N/A   |  Summer 2006 - 2008   |   SFU Undergrad until Fall 2009    |
