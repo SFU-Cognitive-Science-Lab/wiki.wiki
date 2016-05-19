@@ -24,7 +24,7 @@ Lab Members to Inquire about (Unsure if "Active" or "Alumni"): Bill Chen, James 
 ### Lab Alumni
 
 |Name   |    Email   |      Duration of Participation     |   Where are they now?    |  
-|:---------------|:-----------:|------------------------------------|:-------------:|:----:|
+|:---------------|:-----------:|:------------------------------------:|:-------------:|:----:|
 |Kim Meier  |  N/A   |  May 2007 - Aug 2011    |   Now at UBC   |
 |Marcus Watson  |  N/A   |  Summer 2006 - Aug 2008    |   At UBC; Still collaborates with CS Lab   |
 |Calen Walshe   |    calen.walshe@gmail.com   |   XXXXXX   |   Post-doc, University of Texas    |
