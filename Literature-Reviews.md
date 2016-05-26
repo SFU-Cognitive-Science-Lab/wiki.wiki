@@ -1,9 +1,13 @@
 ##Writing a Literature Review
 
 During the review, consider:
+
 *Experimental Question - Conceptual Idea, or main point of the investigation. What main idea is being tested.
+
 *Method - How did they test the Question above. What were the main manipulations?
+
 *Key Results - What are the main findings (no more than 3).
+
 *Citation: How would we cite it? What specific or general ideas does this paper support.
 
 ##Linking to the Article Being Reviewed
