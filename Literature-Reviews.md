@@ -6,7 +6,7 @@ During the review, consider:
 *Key Results - What are the main findings (no more than 3).
 *Citation: How would we cite it? What specific or general ideas does this paper support.
 
-#Linking to the Article Being Reviewed
+##Linking to the Article Being Reviewed
 
 The easiest thing to do is just paste the relevant URL directly into the wiki page editor, and the wiki should automatically turn it into a clickable link.
 
@@ -18,7 +18,7 @@ NOTE: if you got the article/book through less than 100% legit means (torrent, e
 
 Experimental Question: Investigate children's attention to print while being read a story.
 
-Method: Pre-literate 4 and 5 year old children were read "the very hungry caterpillar" (picture salient) and another book (print-salient) by and adult, while looking at them on the computer screen. Used ERICA eyetracking system (never heard of it).
+Method: Pre-literate 4 and 5 year old children were read "the very hungry caterpillar" (picture salient) and another book (print-salient) by and adult, while looking at them on the computer screen. Used ERICA eye-tracking system (never heard of it).
 
 Results: There was a larger amount of time spent on text for the text salient book, but overall, this time was pretty small (7%). Knowledge of the alphabet did not seem to have a positive effect on print time (though sample size was small.
 Citation: Overall, pre-literate children spend little time on the print in books. Even print salient books are not much better.
