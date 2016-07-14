@@ -10,7 +10,7 @@ These are very precise running procedures for using the RPS system to run subjec
 
 ### 2. Are you the first person to run subjects today?
 
-1. Turn on all 3 eye tracking computers (booths 3, 7 and 9).
+1. Turn on all 3 eye tracking computers (booths 3, 7 and 9). 
 2. [Eye tracking only] Plug in the eye trackers.
 3. Log on to the computers. user: collect pass: collabor812534? 
 4. [Eye tracking only] Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
@@ -29,8 +29,9 @@ These are very precise running procedures for using the RPS system to run subjec
 `We really appreciate your participation in this experiment. Thank you for taking the time to help out science!` 
 
 Make them feel like they're doing something valuable rather than something simply for course credit!
-2. Introduce yourself. Speak calmly but authoritatively.
-3. Confirm the participant's booking on RPS. 
+
+2. Introduce yourself. Speak calmly but authoritatively. 
+3. Confirm the participant's booking on RPS.  
 4. Have the participant fill out an informed consent form.
 5. While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
 
