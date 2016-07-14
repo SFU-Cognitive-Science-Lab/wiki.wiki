@@ -24,16 +24,16 @@ These are very precise running procedures for using the RPS system to run subjec
 
 ### 4. Welcome the participant
 
-1. THANK the participant first and foremost:
+* THANK the participant first and foremost:
 
 `We really appreciate your participation in this experiment. Thank you for taking the time to help out science!` 
 
 Make them feel like they're doing something valuable rather than something simply for course credit!
 
-2. Introduce yourself. Speak calmly but authoritatively. 
-3. Confirm the participant's booking on RPS.  
-4. Have the participant fill out an informed consent form.
-5. While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
+* Introduce yourself. Speak calmly but authoritatively. 
+* Confirm the participant's booking on RPS.  
+* Have the participant fill out an informed consent form.
+* While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
 
 ### 5. Seating and calibrating the participant [Eye tracking only]
 
@@ -85,33 +85,11 @@ Make them feel like they're doing something valuable rather than something simpl
 * REMEMBER: We run with lights on high!
 
 
-***
-
-## Instructions for running [SIVEN48](SIVEN48-(Homeostatic-Learning)-Participant-Running-Log)
-
-### Notes: 
-* Not an eye tracking experiment. 
-* Ask the participant on a scale of 1-10 how hard they found it to tell all the colours apart in general.
-
-***
-
-1. Open up the experiment shortcut from the desktop called "SIVEN48". This will open Matlab. Press the "run" arrow to start the experiment.
-2. Tell the participant what to expect: 
-
-`This experiment should take up to half an hour. You will be playing a visual change detection game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in. Thank you.`
-
-
-
-## Instructions for running [VILOM47](VILOM47-(Covert-Learning)-Participant-Running-Log)
-
 1. Open up the experiment shortcut from the desktop called "VILOM47". This will open Matlab. Press the "run" arrow to start the experiment.
 2. Tell the participant what to expect: 
 
 `This experiment should take up to half an hour. You will be playing a category learning game where you will try to detect changes in the numbers of colours that appear on the screen. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
 
-3. When the subject finishes the experiment, please ask them how well they could distinguish the various colours and record it on the wiki as you give them the debrief form. 
-
-***
 
 
 ## 8. General while-the-participant-is-in-the-booth instructions
@@ -130,6 +108,15 @@ Make them feel like they're doing something valuable rather than something simpl
 3. Ask them if they have any questions about the experiment or our research. We want people to think science is awesome!
 4. Update the wiki with information such as how long it took them -- don't forget your initials!
 
+***
+
+## Instructions for running [POFEB24](POFEB24-(Homeostatic-Learning)-Participant-Running-Log)
+
+### Notes: 
+
+* Ask the participant on a scale of 1-10 how hard they found it to tell all the colours apart in general.
+
+***
 
 ## 10. Are you the last person to run subjects today?
 
