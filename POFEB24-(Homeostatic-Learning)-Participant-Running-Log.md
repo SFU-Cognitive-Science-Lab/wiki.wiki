@@ -49,9 +49,9 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |51 |   F  |    X   |    G  |    ?/10    |  PPT kept crashing after 1 trial- > In trying to fix 50 I messed up order |
 |49 |   M  |    3   |    G  |    6?/10    |  9:09 - 9:45|
 |52 |   F  |    3   |    G  |    ?/10    |  10:19 - 10:36, participant "had" to leave early. |
-|53 |   F  |    9   |    N  |    ?/10    |  10:21 - 10:43, crashed on trial 63. Again, unclear why. Booth 9?|
-|54 |   ?  |    3   |    N  |    ?/10    |  ?|
-|55 |   ?  |    7   |    N  |    ?/10    |  ?|
+|53 |   F  |    9   |    N  |    10/10    |  10:21 - 10:43, crashed on trial 63. Again, unclear why. Booth 9?|
+|54 |   F  |    3   |    G  |    7?/10    |  10:53 - 11:12, found brighter colours easier to discrimintate. crashed on trial 54 this time. |
+|55 |   F  |    7   |    G  |    7?/10    |  11:06 - 11:36, made it to trial 89 - using memorization strategy|
 |56 |   ?  |    9   |    N  |    ?/10    |  ?|
 |57 |   ?  |    3   |    N  |    ?/10    |  ?|
 |58 |   ?  |    7   |    N  |    ?/10    |  ?|
