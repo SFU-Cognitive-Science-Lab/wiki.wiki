@@ -88,7 +88,7 @@ Make them feel like they're doing something valuable rather than something simpl
 1. Open up the experiment shortcut from the desktop called "POFEB24". This will open Matlab. Press the "run" arrow to start the experiment.
 2. Tell the participant what to expect: 
 
-`This experiment should take 30-60 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door, and keep knocking so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
+`This experiment should take 30-60 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door X (1 for booth 3, 2 for booth 7 and 3 for booth 9) so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
 
 
 
