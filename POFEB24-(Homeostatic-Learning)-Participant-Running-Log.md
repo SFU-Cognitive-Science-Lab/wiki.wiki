@@ -52,9 +52,9 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |53 |   F  |    9   |    N  |    10/10    |  10:21 - 10:43, crashed on trial 63. Again, unclear why. Booth 9?|
 |54 |   F  |    3   |    G  |    7?/10    |  10:53 - 11:12, found brighter colours easier to discrimintate. crashed on trial 54 this time. |
 |55 |   F  |    7   |    G  |    7?/10    |  11:06 - 11:36, made it to trial 89 - using memorization strategy|
-|56 |   ?  |    9   |    N  |    ?/10    |  ?|
-|57 |   ?  |    3   |    N  |    ?/10    |  ?|
-|58 |   ?  |    7   |    N  |    ?/10    |  ?|
+|56 |   F  |    9   |    G  |    ?/10    |  1:02 - 1:32, rough calibration. Booth 9 shenanigans again, but luckily crashed at trial 105|
+|57 |   M  |    3   |    G  |    7?/10    |  1:07 - 1:39, didn't crash!|
+|58 |   F  |    7   |    G  |    7?/10    |  1:15 - 1:41, didn't crash!|
 |59 |   ?  |    9   |    N  |    ?/10    |  ?|
 |60 |   ?  |    3   |    N  |    ?/10    |  ?|
 |61 |   ?  |    7   |    N  |    ?/10    |  ?|
