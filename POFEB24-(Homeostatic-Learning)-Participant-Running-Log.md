@@ -57,11 +57,9 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |58 |   F  |    7   |    G  |    7?/10    |  1:15 - 1:41, Crashed at 85. Definitely the texture buffer. Trying Screen('Close') fix at the end of each trial.|
 |59 |   F  |    9   |    N  |    ?/10    |  1:58 - 2:30, blues and greens were harder. Crashed on 101. Adding more Screen('close') calls|
 |60 |   F  |    3   |    N  |    9/10    |  2:12 - 2:40, developed own labeling scheme: "watermelon", "doctors gown". Crashed at 101. |
-|61 |   M  |    7   |    N  |    2/10    |  2:18 - 2:50, also crashed at 101. We've got a pattern emerging. |
-|62 |   F  |    9   |    G  |    ?/10    |  3:00 - , |
-|63 |   M  |    3   |    N  |    ?/10    |  3:02 - , |
-|64 |   ?  |    7   |    N  |    ?/10    |  ?|
-|65 |   ?  |    9   |    N  |    ?/10    |  ?|
-|66 |   ?  |    3   |    N  |    ?/10    |  ?|
-|67 |   ?  |    7   |    N  |    ?/10    |  ?|
-|68 |   ?  |    9   |    N  |    ?/10    |  ?|
+|61 |   M  |    7   |    N  |    2/10    |  2:18 - 2:50, also crashed at 101. We've got a pattern emerging. Booth 3 is testing Screen('close') after p2.5, Booth 7 is testing SyncTest call, and Booth 9 is testing both Screen('close') after p2.5 and SyncTest call. |
+|62 |   F  |    9   |    G  |    ?/10    |  3:00 - 3:33, again 101|
+|63 |   M  |    3   |    N  |    ?/10    |  3:02 - 3:35, again 101. Adding more Screen closes.|
+|64 |   F  |    7   |    G  |    ?/10    |  3:23 - ??, 101 trials again.|
+|67 |   M  |    9   |    G  |    9?/10    |  ?? - 4:36 , 100 |
+|66 |   M  |    3   |    N  |    1?/10    |  3:53 - , 4:23, 100|
