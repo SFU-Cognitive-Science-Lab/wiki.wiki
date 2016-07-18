@@ -54,12 +54,12 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |55 |   F  |    7   |    G  |    7?/10    |  11:06 - 11:36, made it to trial 89 - using memorization strategy|
 |56 |   F  |    9   |    G  |    ?/10    |  1:02 - 1:32, rough calibration. Booth 9 shenanigans again, but luckily crashed at trial 105|
 |57 |   M  |    3   |    G  |    7?/10    |  1:07 - 1:39, didn't crash!|
-|58 |   F  |    7   |    G  |    7?/10    |  1:15 - 1:41, didn't crash!|
-|59 |   ?  |    9   |    N  |    ?/10    |  ?|
-|60 |   ?  |    3   |    N  |    ?/10    |  ?|
-|61 |   ?  |    7   |    N  |    ?/10    |  ?|
-|62 |   ?  |    9   |    N  |    ?/10    |  ?|
-|63 |   ?  |    3   |    N  |    ?/10    |  ?|
+|58 |   F  |    7   |    G  |    7?/10    |  1:15 - 1:41, Crashed at 85. Definitely the texture buffer. Trying Screen('Close') fix at the end of each trial.|
+|59 |   F  |    9   |    N  |    ?/10    |  1:58 - 2:30, blues and greens were harder. Crashed on 101. Adding more Screen('close') calls|
+|60 |   F  |    3   |    N  |    9/10    |  2:12 - 2:40, developed own labeling scheme: "watermelon", "doctors gown". Crashed at 101. |
+|61 |   M  |    7   |    N  |    2/10    |  2:18 - 2:50, also crashed at 101. We've got a pattern emerging. |
+|62 |   F  |    9   |    G  |    ?/10    |  3:00 - , |
+|63 |   M  |    3   |    N  |    ?/10    |  3:02 - , |
 |64 |   ?  |    7   |    N  |    ?/10    |  ?|
 |65 |   ?  |    9   |    N  |    ?/10    |  ?|
 |66 |   ?  |    3   |    N  |    ?/10    |  ?|
