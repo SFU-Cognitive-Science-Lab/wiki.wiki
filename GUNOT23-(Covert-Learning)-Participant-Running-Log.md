@@ -35,6 +35,6 @@ Summer 2016: GUNOT23
 
 |Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Corrected Vision (C/G/N) (pre)   |    Start:End Time   |    Comments (post)|
 | ------------- |:-------------:| -----:|-------------: | -------------: | -----:|
-|7015   |    F   |    9   |    ?   |    9:00 - ??   |     |
-|7016   |    F   |    7   |    ?   |    9:05 - ??   |     |
-|7017   |    F   |    3   |    ?   |    9:10 - ??   |     |
+|7015   |    F   |    9   |    N   |    9:15 - 10:00   |  late start, may have to take the subject out   |
+|7016   |    F   |    7   |    G   |    9:20 - 10:05   |  late start, may have to take the subject out   |
+|7017   |    F   |    3   |    ?   |    9:23 - 10:10   |  late start, may have to take the subject out   |
