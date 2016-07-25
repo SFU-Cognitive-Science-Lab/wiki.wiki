@@ -51,8 +51,8 @@ Summer 2016: GUNOT23
 |7028   |    M   |    3   |    G   |    2:14 - 2:45   |     memory failure at trial 311        |
 |7029   |    M   |    9   |    N   |    2:52 - 3:40   |     memory failure at trial 311      |
 |7030   |    M   |    3   |    G   |    3:19 - 3:28   |     the computer just "turned off" apparently. I let him go. |
-|7031   |    M   |    7   |    G   |    3:58 - ??   |     crashed in booth 9 to start.      |
-|7032   |    F   |    3   |    G   |    4:02 - ??   |     memory failure at trial 311     |
-|7033   |    M   |    9   |    C   |    4:05 - ??   |     memory failure at trial 311        |
+|7031   |    M   |    7   |    G   |    3:58 - 4:38   |     crashed in booth 9 to start. made it to trial 335 (cl3)     |
+|7032   |    F   |    3   |    G   |    4:02 - 4:57   |     only made it to 239 before I pulled.     |
+|7033   |    M   |    9   |    C   |    4:05 - 4:34   |     made it to trial 335 (cl3)         |
 
 * The eye tracker will halt the experiment if they go off view.
