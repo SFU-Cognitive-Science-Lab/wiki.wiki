@@ -38,8 +38,14 @@ Summer 2016: GUNOT23
 |7015   |    F   |    9   |    N   |    9:15 - 9:52   |  memory failure at trial 311   |
 |7016   |    F   |    7   |    G   |    9:20 - 10:05   |  memory failure at trial  ??  |
 |7017   |    M   |    3   |    N   |    9:23 - 10:10   |  memory failure at trial  ??  |
+|7018   |    F   |    9   |    G   |    10:02 - 1042   |  memory failure at trial 311   |
+|7019   |    F   |    7   |    N   |    10:07 - 10:46   |    memory failure at trial 311      |
+|7020   |    F   |    3   |    ?   |    10:13 - 10:49   |    memory failure at trial 311     |
+|7021   |    F   |    9   |    G   |    11:08 - 12:08   | only made it to 210 before I pulled.   |
+|7022   |    M   |    7   |    G   |    11:16 - 12:16  |  only made it to 167 before I pulled.    |
+|7023   |    F   |    9   |    ?   |    1:03 - ??   |     |
+|7024   |    M   |    7   |    ?   |    1:08 - ??   |     |
+|7025   |    F   |    3   |    ?   |    1:11 - ??   |     |
 
-|7018   |    F   |    9   |    ?   |    10:02 - ??   |     |
-|7019   |    F   |    7   |    ?   |    10:07 - ??   |     |
-|7020   |    F   |    3   |    ?   |    10:13 - ??   |     |
 
+* It appears that the eye tracker will halt the experiment if they go off view.
