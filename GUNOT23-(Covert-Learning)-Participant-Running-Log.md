@@ -35,6 +35,11 @@ Summer 2016: GUNOT23
 
 |Subject Number (pre)   |    Gender (m/f) (pre)   |    Booth (pre)  |    Corrected Vision (C/G/N) (pre)   |    Start:End Time   |    Comments (post)|
 | ------------- |:-------------:| -----:|-------------: | -------------: | -----:|
-|7015   |    F   |    9   |    N   |    9:15 - 10:00   |  late start, may have to take the subject out   |
-|7016   |    F   |    7   |    G   |    9:20 - 10:05   |  late start, may have to take the subject out   |
-|7017   |    F   |    3   |    ?   |    9:23 - 10:10   |  late start, may have to take the subject out   |
+|7015   |    F   |    9   |    N   |    9:15 - 9:52   |  memory failure at trial 311   |
+|7016   |    F   |    7   |    G   |    9:20 - 10:05   |  memory failure at trial  ??  |
+|7017   |    M   |    3   |    N   |    9:23 - 10:10   |  memory failure at trial  ??  |
+
+|7018   |    F   |    9   |    ?   |    10:02 - ??   |     |
+|7019   |    F   |    7   |    ?   |    10:07 - ??   |     |
+|7020   |    F   |    3   |    ?   |    10:13 - ??   |     |
+
