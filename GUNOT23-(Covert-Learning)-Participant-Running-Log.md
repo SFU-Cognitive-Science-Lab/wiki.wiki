@@ -64,7 +64,7 @@ Summer 2016: GUNOT23
 |7041   |    M   |    9   |    G   |    11:09 - 11:40   |     made it to trial 335 (cl3)        |
 |7042   |    F   |    7   |    G   |    11:15 - 11:47   |     made it to trial 335 (cl3)        |
 |7043   |    M   |    9   |    N   |    11:47 - ??   |     ??    |
-|7044   |    M   |    7   |    ?   |    12:05 - ??   |     ??        |
-|7045   |    F   |    3   |    ?   |    12:10 - ??   |     ??        |
+|7044   |    M   |    7   |    G   |    12:00 - ??   |     ??        |
+|7045   |    F   |    3   |    N   |    12:04 - ??   |     ??        |
 
 * The eye tracker will halt the experiment if they go off view.
