@@ -70,15 +70,15 @@ Summer 2016: GUNOT23
 |7047   |    F   |    7   |    ?   |    9:08 - 10:07   |   had to pull    |
 |7048   |    M   |    3   |    G   |    9:09 - 9:56   |   made it to trial 335 (cl3)   |
 |7049   |    F   |    3   |    N   |    10:00 - 10:39   |    made it to trial 335 (cl3)     |
-|7050   |    F   |    9   |    N   |    10:07 - ??   | Complained that it was going slow but she just needed to sit right|
-|7051   |    F   |    7   |    C   |    10:12 - ??   |   had to pull.   |
-|7052   |    F   |    3   |    C   |    11:00 - ??   |   had to ask for help     |
-|7053   |    F   |    9   |    G   |    11:14 - ??   |       |
-|7054   |    F   |    7   |    C   |    11:14 - ??   |       |
-|7056   |    F   |    9   |    ?   |    1:00 - ??   |         |
-|7057   |    F   |    7   |    ?   |    1:05 - ??   |       |
-|7058   |    F   |    3   |    ?   |    1:10 - ??   |      |
-|7059   |    F   |    9   |    ?   |    2:00 - ??   |         |
+|7050   |    F   |    9   |    N   |    10:07 - 11:07   | Complained that it was slow but she just needed to sit right|
+|7051   |    F   |    7   |    C   |    10:12 - 11:07   |   had to pull.   |
+|7052   |    F   |    3   |    C   |    11:00 - 11:38   |   had to ask for help but ended up finishing.     |
+|7053   |    F   |    9   |    G   |    11:14 - ~11:55   |       |
+|7054   |    F   |    7   |    C   |    11:14 - ~11:55   |       |
+|7059   |    F   |    9   |    ?   |    1:00 - ??   |     7056 was used already???    |
+|7065   |    F   |    7   |    ?   |    1:09 - ??   |       |
+|7066   |    F   |    3   |    ?   |    1:09 - ??   |   didn't seem to understand the instructions. BD possible   |
+|7067   |    F   |    9   |    ?   |    2:00 - ??   |         |
 |7060   |    F   |    7   |    ?   |    2:05 - ??   |       |
 |7061   |    F   |    3   |    ?   |    2:10 - ??   |      |
 |7062   |    F   |    9   |    ?   |    3:00 - ??   |         |
