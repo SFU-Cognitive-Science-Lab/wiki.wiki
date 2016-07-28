@@ -66,12 +66,12 @@ Summer 2016: GUNOT23
 |7043   |    M   |    9   |    N   |    11:47 - 12:25   |     made it to trial 335 (cl3)    |
 |7044   |    M   |    7   |    G   |    12:00 - 12:26   |     made it to trial 335 (cl3) but didn't think he learned  |
 |7045   |    F   |    3   |    N   |    12:04 - 12:53   |     made it to trial 335 (cl3) but didn't think she learned  |
-|7046   |    M   |    9   |    G   |    8:58 - ??   |         |
-|7047   |    F   |    7   |    ?   |    9:08 - ??   |       |
-|7048   |    M   |    3   |    G   |    9:09 - ??   |      |
-|7049   |    F   |    9   |    ?   |    10:00 - ??   |         |
-|7050   |    F   |    7   |    ?   |    10:05 - ??   |       |
-|7051   |    F   |    3   |    ?   |    10:10 - ??   |      |
+|7046   |    M   |    9   |    G   |    8:58 - 9:47   |     made it to trial 335 (cl3)    |
+|7047   |    F   |    7   |    ?   |    9:08 - 10:07   |   had to pull    |
+|7048   |    M   |    3   |    G   |    9:09 - 9:56   |   made it to trial 335 (cl3)   |
+|7049   |    F   |    3   |    N   |    10:00 - ??   |         |
+|7050   |    F   |    9   |    N   |    10:07 - ??   |       |
+|7051   |    F   |    7   |    C   |    10:12 - ??   |      |
 |7052   |    F   |    9   |    ?   |    11:00 - ??   |         |
 |7053   |    F   |    7   |    ?   |    11:05 - ??   |       |
 |7054   |    F   |    3   |    ?   |    11:10 - ??   |      |
@@ -88,3 +88,8 @@ Summer 2016: GUNOT23
 
 
 * The eye tracker will halt the experiment if they go off view.
+
+Amendments to script:
+
+"reach over your shoulder to take a measurement"
+"if you noticed the experiment start to slow down, that's the eye tracking asking you to return to this position."
