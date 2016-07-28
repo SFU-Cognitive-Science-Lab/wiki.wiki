@@ -75,7 +75,7 @@ Summer 2016: GUNOT23
 |7052   |    F   |    3   |    C   |    11:00 - 11:38   |   had to ask for help but ended up finishing.     |
 |7053   |    F   |    9   |    G   |    11:14 - ~11:55   |       |
 |7054   |    F   |    7   |    C   |    11:14 - ~11:55   |       |
-|7059   |    F   |    9   |    ?   |    1:00 - ??   |     7056 was used already???    |
+|7059   |    F   |    9   |    N   |    1:00 - 1:34   |     7056 was used already???    |
 |7065   |    F   |    7   |    ?   |    1:09 - ??   |       |
 |7066   |    F   |    3   |    ?   |    1:09 - ??   |   didn't seem to understand the instructions. BD possible   |
 |7067   |    F   |    9   |    ?   |    2:00 - ??   |         |
