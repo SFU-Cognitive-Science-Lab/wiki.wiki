@@ -93,9 +93,9 @@ Summer 2016: GUNOT23
 |7071   |    M   |    9   |    N   |    11:00 - 12:02   |      |
 |7072   |    M   |    7   |    G   |    11:08 - 11:40   |      |
 |7073   |    F   |    3   |    C   |    11:25 - 11:25   |      |
-|7074   |    F   |    9   |    G   |    1:06 - 1:XX   |      |
-|7075   |    M   |    7   |    N   |    1:06 - 1:XX   |      |
-|7076   |    M   |    3   |    G   |    1:15 - 1:XX   |      |
+|7074   |    F   |    9   |    G   |    1:06 - 1:47   |  hypothesized that maybe her first eye movement    |
+|7075   |    M   |    7   |    N   |    1:06 - 1:42   |  Unable to learn the structure. Probably random responder.    |
+|7076   |    M   |    3   |    G   |    1:15 - 1:50   |      |
 |7077   |    F   |    9   |    ?   |    2:06 - 2:XX   |      |
 |7078   |    M   |    7   |    ?   |    2:06 - 2:XX   |      |
 |7079   |    F   |    3   |    ?   |    2:07 - 2:XX   |      |
