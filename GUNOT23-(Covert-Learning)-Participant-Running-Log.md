@@ -96,8 +96,8 @@ Summer 2016: GUNOT23
 |7074   |    F   |    9   |    G   |    1:06 - 1:47   |  hypothesized that maybe her first eye movement    |
 |7075   |    M   |    7   |    N   |    1:06 - 1:42   |  Unable to learn the structure. Probably random responder.    |
 |7076   |    M   |    3   |    G   |    1:15 - 1:50   |      |
-|7077   |    F   |    9   |    ?   |    2:06 - 2:XX   |      |
-|7078   |    M   |    7   |    ?   |    2:06 - 2:XX   |      |
+|7077   |    F   |    9   |    N   |    2:01 - 2:38   |      |
+|7078   |    M   |    7   |    G   |    2:10 - 2:40   |   Unable to calibrate, ET data will be useless   |
 |7079   |    F   |    3   |    ?   |    2:07 - 2:XX   |      |
 |7080   |    F   |    9   |    ?   |    3:06 - 3:XX   |      |
 |7081   |    M   |    7   |    ?   |    3:06 - 3:XX   |      |
