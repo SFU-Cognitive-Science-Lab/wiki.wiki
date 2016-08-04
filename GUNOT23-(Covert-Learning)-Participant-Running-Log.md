@@ -102,9 +102,9 @@ Summer 2016: GUNOT23
 |7080   |    F   |    9   |    N   |    3:02 - 3:26   |      |
 |7081   |    M   |    7   |    G   |    3:02 - 3:31   |      |
 |7082   |    F   |    3   |    N   |    3:10 - 3:30   |  ET simply would not track her eyes at all.  Exp stalled.  |
-|7083   |    M   |    9   |    ?   |    4:06 - 4:XX   |      |
-|7084   |    F   |    7   |    ?   |    4:06 - 4:XX   |      |
-|7085   |    F   |    3   |    ?   |    4:07 - 4:XX   |      |
+|7083   |    M   |    9   |    ?   |    4:00 - 4:XX   |  Apparently already had enough credit. Didn't run.    |
+|7084   |    M   |    9   |    N   |    4:05 - 4:33   |      |
+|7085   |    M   |    7   |    ?   |    4:07 - 4:47   |      |
 
 * The eye tracker will halt the experiment if they go off view.
 
