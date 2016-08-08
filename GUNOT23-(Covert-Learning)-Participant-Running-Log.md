@@ -105,10 +105,9 @@ Summer 2016: GUNOT23
 |7083   |    M   |    9   |    ?   |    4:00 - 4:XX   |  Apparently already had enough credit. Didn't run.    |
 |7084   |    M   |    9   |    N   |    4:05 - 4:33   |      |
 |7085   |    M   |    7   |    ?   |    4:07 - 4:47   |      |
-
-|7086   |    M   |    9   |    N   |    11:00 - 11:XX   |     |
-|7087   |    M   |    7   |    N   |    11:09 - 11:XX   |      |
-|7088   |    M   |    3   |    N   |    11:35 - 11:XX   |  20 minutes late    |
+|7086   |    M   |    9   |    N   |    11:00 - 11:30   |     |
+|7087   |    M   |    7   |    N   |    11:09 - 11:35   |      |
+|7088   |    M   |    3   |    N   |    11:35 - 12:05   |  20 minutes late    |
 
 * The eye tracker will halt the experiment if they go off view.
 
