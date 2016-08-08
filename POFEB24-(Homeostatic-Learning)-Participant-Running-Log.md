@@ -71,6 +71,6 @@ https://www.dropbox.com/sh/fnqxrrc8chvzx80/AABIbFF1VZn9UXVn6GGsamm_a?dl=0
 |73 |   F  |    3   |    G  |    ?/10    | 2:15 - 2:48 |
 |74 |   M  |    9   |    C  |    ?/10    | 2:36 - 3:XX |
 |75 |   F  |    7   |    N  |    ?/10    | 2:42 - 3:XX |
-|76 |   M  |    3   |    N  |    ?/10    | 3:10 - 3:XX |
+|76 |   M  |    3   |    N  |    ?/10    | 3:05 - 3:XX |
 
 
