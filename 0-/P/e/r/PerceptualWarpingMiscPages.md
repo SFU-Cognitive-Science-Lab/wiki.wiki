@@ -1,0 +1,1 @@
+There was a link to a chart here (in the old wiki), but that link no longer works.

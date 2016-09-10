@@ -1,0 +1,420 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: MATLAB, The MathWorks, Inc. Version 7.12.0.635 (R2011a). Operating System: Darwin 11.2.0 Darwin Kernel Version 11.2.0: Tue Aug  9 20:54:00 PDT 2011; root:xnu-1699.24.8~1/RELEASE_X86_64 x86_64.
+%%Title: /Users/caitlynmccoleman/Pictures/CaRS/analysisPlots/RTs/RTcategoryA_triallvl.eps
+%%CreationDate: 01/05/2012  15:49:13
+%%DocumentNeededFonts: Helvetica
+%%DocumentProcessColors: Cyan Magenta Yellow Black
+%%LanguageLevel: 2
+%%Pages: 1
+%%BoundingBox:    25   186   584   606
+%%EndComments
+
+%%BeginProlog
+% MathWorks dictionary
+/MathWorks 160 dict begin
+% definition operators
+/bdef {bind def} bind def
+/ldef {load def} bind def
+/xdef {exch def} bdef
+/xstore {exch store} bdef
+% operator abbreviations
+/c  /clip ldef
+/cc /concat ldef
+/cp /closepath ldef
+/gr /grestore ldef
+/gs /gsave ldef
+/mt /moveto ldef
+/np /newpath ldef
+/cm /currentmatrix ldef
+/sm /setmatrix ldef
+/rm /rmoveto ldef
+/rl /rlineto ldef
+/s {show newpath} bdef
+/sc {setcmykcolor} bdef
+/sr /setrgbcolor ldef
+/sg /setgray ldef
+/w /setlinewidth ldef
+/j /setlinejoin ldef
+/cap /setlinecap ldef
+/rc {rectclip} bdef
+/rf {rectfill} bdef
+% page state control
+/pgsv () def
+/bpage {/pgsv save def} bdef
+/epage {pgsv restore} bdef
+/bplot /gsave ldef
+/eplot {stroke grestore} bdef
+% orientation switch
+/portraitMode 0 def /landscapeMode 1 def /rotateMode 2 def
+% coordinate system mappings
+/dpi2point 0 def
+% font control
+/FontSize 0 def
+/FMS {/FontSize xstore findfont [FontSize 0 0 FontSize neg 0 0]
+  makefont setfont} bdef
+/reencode {exch dup where {pop load} {pop StandardEncoding} ifelse
+  exch dup 3 1 roll findfont dup length dict begin
+  { 1 index /FID ne {def}{pop pop} ifelse } forall
+  /Encoding exch def currentdict end definefont pop} bdef
+/isroman {findfont /CharStrings get /Agrave known} bdef
+/FMSR {3 1 roll 1 index dup isroman {reencode} {pop pop} ifelse
+  exch FMS} bdef
+/csm {1 dpi2point div -1 dpi2point div scale neg translate
+ dup landscapeMode eq {pop -90 rotate}
+  {rotateMode eq {90 rotate} if} ifelse} bdef
+% line types: solid, dotted, dashed, dotdash
+/SO { [] 0 setdash } bdef
+/DO { [.5 dpi2point mul 4 dpi2point mul] 0 setdash } bdef
+/DA { [6 dpi2point mul] 0 setdash } bdef
+/DD { [.5 dpi2point mul 4 dpi2point mul 6 dpi2point mul 4
+  dpi2point mul] 0 setdash } bdef
+% macros for lines and objects
+/L {lineto stroke} bdef
+/MP {3 1 roll moveto 1 sub {rlineto} repeat} bdef
+/AP {{rlineto} repeat} bdef
+/PDlw -1 def
+/W {/PDlw currentlinewidth def setlinewidth} def
+/PP {closepath eofill} bdef
+/DP {closepath stroke} bdef
+/MR {4 -2 roll moveto dup  0 exch rlineto exch 0 rlineto
+  neg 0 exch rlineto closepath} bdef
+/FR {MR stroke} bdef
+/PR {MR fill} bdef
+/L1i {{currentfile picstr readhexstring pop} image} bdef
+/tMatrix matrix def
+/MakeOval {newpath tMatrix currentmatrix pop translate scale
+0 0 1 0 360 arc tMatrix setmatrix} bdef
+/FO {MakeOval stroke} bdef
+/PO {MakeOval fill} bdef
+/PD {currentlinewidth 2 div 0 360 arc fill
+   PDlw -1 eq not {PDlw w /PDlw -1 def} if} def
+/FA {newpath tMatrix currentmatrix pop translate scale
+  0 0 1 5 -2 roll arc tMatrix setmatrix stroke} bdef
+/PA {newpath tMatrix currentmatrix pop	translate 0 0 moveto scale
+  0 0 1 5 -2 roll arc closepath tMatrix setmatrix fill} bdef
+/FAn {newpath tMatrix currentmatrix pop translate scale
+  0 0 1 5 -2 roll arcn tMatrix setmatrix stroke} bdef
+/PAn {newpath tMatrix currentmatrix pop translate 0 0 moveto scale
+  0 0 1 5 -2 roll arcn closepath tMatrix setmatrix fill} bdef
+/vradius 0 def /hradius 0 def /lry 0 def
+/lrx 0 def /uly 0 def /ulx 0 def /rad 0 def
+/MRR {/vradius xdef /hradius xdef /lry xdef /lrx xdef /uly xdef
+  /ulx xdef newpath tMatrix currentmatrix pop ulx hradius add uly
+  vradius add translate hradius vradius scale 0 0 1 180 270 arc 
+  tMatrix setmatrix lrx hradius sub uly vradius add translate
+  hradius vradius scale 0 0 1 270 360 arc tMatrix setmatrix
+  lrx hradius sub lry vradius sub translate hradius vradius scale
+  0 0 1 0 90 arc tMatrix setmatrix ulx hradius add lry vradius sub
+  translate hradius vradius scale 0 0 1 90 180 arc tMatrix setmatrix
+  closepath} bdef
+/FRR {MRR stroke } bdef
+/PRR {MRR fill } bdef
+/MlrRR {/lry xdef /lrx xdef /uly xdef /ulx xdef /rad lry uly sub 2 div def
+  newpath tMatrix currentmatrix pop ulx rad add uly rad add translate
+  rad rad scale 0 0 1 90 270 arc tMatrix setmatrix lrx rad sub lry rad
+  sub translate rad rad scale 0 0 1 270 90 arc tMatrix setmatrix
+  closepath} bdef
+/FlrRR {MlrRR stroke } bdef
+/PlrRR {MlrRR fill } bdef
+/MtbRR {/lry xdef /lrx xdef /uly xdef /ulx xdef /rad lrx ulx sub 2 div def
+  newpath tMatrix currentmatrix pop ulx rad add uly rad add translate
+  rad rad scale 0 0 1 180 360 arc tMatrix setmatrix lrx rad sub lry rad
+  sub translate rad rad scale 0 0 1 0 180 arc tMatrix setmatrix
+  closepath} bdef
+/FtbRR {MtbRR stroke } bdef
+/PtbRR {MtbRR fill } bdef
+/stri 6 array def /dtri 6 array def
+/smat 6 array def /dmat 6 array def
+/tmat1 6 array def /tmat2 6 array def /dif 3 array def
+/asub {/ind2 exch def /ind1 exch def dup dup
+  ind1 get exch ind2 get sub exch } bdef
+/tri_to_matrix {
+  2 0 asub 3 1 asub 4 0 asub 5 1 asub
+  dup 0 get exch 1 get 7 -1 roll astore } bdef
+/compute_transform {
+  dmat dtri tri_to_matrix tmat1 invertmatrix 
+  smat stri tri_to_matrix tmat2 concatmatrix } bdef
+/ds {stri astore pop} bdef
+/dt {dtri astore pop} bdef
+/db {2 copy /cols xdef /rows xdef mul dup 3 mul string
+  currentfile 
+  3 index 0 eq {/ASCIIHexDecode filter}
+  {/ASCII85Decode filter 3 index 2 eq {/RunLengthDecode filter} if }
+  ifelse exch readstring pop
+  dup 0 3 index getinterval /rbmap xdef
+  dup 2 index dup getinterval /gbmap xdef
+  1 index dup 2 mul exch getinterval /bbmap xdef pop pop}bdef
+/it {gs np dtri aload pop moveto lineto lineto cp c
+  cols rows 8 compute_transform 
+  rbmap gbmap bbmap true 3 colorimage gr}bdef
+/il {newpath moveto lineto stroke}bdef
+currentdict end def
+%%EndProlog
+
+%%BeginSetup
+MathWorks begin
+
+0 cap
+
+end
+%%EndSetup
+
+%%Page: 1 1
+%%BeginPageSetup
+%%PageBoundingBox:    25   186   584   606
+MathWorks begin
+bpage
+%%EndPageSetup
+
+%%BeginObject: obj1
+bplot
+
+/dpi2point 12 def
+portraitMode 0300 7272 csm
+
+    0     0  6709  5033 rc
+85 dict begin %Colortable dictionary
+/c0 { 0.000000 0.000000 0.000000 sr} bdef
+/c1 { 1.000000 1.000000 1.000000 sr} bdef
+/c2 { 0.900000 0.000000 0.000000 sr} bdef
+/c3 { 0.000000 0.820000 0.000000 sr} bdef
+/c4 { 0.000000 0.000000 0.800000 sr} bdef
+/c5 { 0.910000 0.820000 0.320000 sr} bdef
+/c6 { 1.000000 0.260000 0.820000 sr} bdef
+/c7 { 0.000000 0.820000 0.820000 sr} bdef
+c0
+1 j
+1 sg
+   0    0 6710 5034 rf
+6 w
+0 4102 5200 0 0 -4102 872 4479 4 MP
+PP
+-5200 0 0 4102 5200 0 0 -4102 872 4479 5 MP stroke
+4 w
+DO
+SO
+6 w
+0 sg
+ 872 4479 mt 6072 4479 L
+ 872  377 mt 6072  377 L
+ 872 4479 mt  872  377 L
+6072 4479 mt 6072  377 L
+ 872 4479 mt 6072 4479 L
+ 872 4479 mt  872  377 L
+ 872 4479 mt  872 4427 L
+ 872  377 mt  872  429 L
+%%IncludeResource: font Helvetica
+/Helvetica /ISOLatin1Encoding 120 FMSR
+
+ 789 4624 mt 
+(0.5) s
+1738 4479 mt 1738 4427 L
+1738  377 mt 1738  429 L
+1705 4624 mt 
+(1) s
+2605 4479 mt 2605 4427 L
+2605  377 mt 2605  429 L
+2522 4624 mt 
+(1.5) s
+3472 4479 mt 3472 4427 L
+3472  377 mt 3472  429 L
+3439 4624 mt 
+(2) s
+4338 4479 mt 4338 4427 L
+4338  377 mt 4338  429 L
+4255 4624 mt 
+(2.5) s
+5205 4479 mt 5205 4427 L
+5205  377 mt 5205  429 L
+5172 4624 mt 
+(3) s
+6072 4479 mt 6072 4427 L
+6072  377 mt 6072  429 L
+5989 4624 mt 
+(3.5) s
+ 872 4479 mt  924 4479 L
+6072 4479 mt 6020 4479 L
+ 571 4523 mt 
+(1400) s
+ 872 4023 mt  924 4023 L
+6072 4023 mt 6020 4023 L
+ 571 4067 mt 
+(1600) s
+ 872 3567 mt  924 3567 L
+6072 3567 mt 6020 3567 L
+ 571 3611 mt 
+(1800) s
+ 872 3111 mt  924 3111 L
+6072 3111 mt 6020 3111 L
+ 571 3155 mt 
+(2000) s
+ 872 2655 mt  924 2655 L
+6072 2655 mt 6020 2655 L
+ 571 2699 mt 
+(2200) s
+ 872 2200 mt  924 2200 L
+6072 2200 mt 6020 2200 L
+ 571 2244 mt 
+(2400) s
+ 872 1744 mt  924 1744 L
+6072 1744 mt 6020 1744 L
+ 571 1788 mt 
+(2600) s
+ 872 1288 mt  924 1288 L
+6072 1288 mt 6020 1288 L
+ 571 1332 mt 
+(2800) s
+ 872  832 mt  924  832 L
+6072  832 mt 6020  832 L
+ 571  876 mt 
+(3000) s
+ 872  377 mt  924  377 L
+6072  377 mt 6020  377 L
+ 571  421 mt 
+(3200) s
+ 872 4479 mt 6072 4479 L
+ 872  377 mt 6072  377 L
+ 872 4479 mt  872  377 L
+6072 4479 mt 6072  377 L
+gs 872 377 5201 4103 rc
+/c8 { 1.000000 0.000000 0.000000 sr} bdef
+c8
+0 961 1738 633 2 MP stroke
+69 0 1704 633 2 MP stroke
+69 0 1704 1594 2 MP stroke
+0 862 3472 2070 2 MP stroke
+69 0 3437 2070 2 MP stroke
+69 0 3437 2932 2 MP stroke
+0 689 5205 3164 2 MP stroke
+70 0 5170 3164 2 MP stroke
+70 0 5170 3853 2 MP stroke
+DA
+1733 1007 1734 1387 1738 1114 3 MP stroke
+SO
+12 w
+0 646 1738 1201 2 MP stroke
+69 0 1704 1201 2 MP stroke
+69 0 1704 1847 2 MP stroke
+0 556 3472 2824 2 MP stroke
+69 0 3437 2824 2 MP stroke
+69 0 3437 3380 2 MP stroke
+0 474 5205 3501 2 MP stroke
+70 0 5170 3501 2 MP stroke
+70 0 5170 3975 2 MP stroke
+1733 636 1734 1578 1738 1524 3 MP stroke
+/c9 { 0.000000 0.000000 1.000000 sr} bdef
+c9
+0 651 1738 1055 2 MP stroke
+69 0 1704 1055 2 MP stroke
+69 0 1704 1706 2 MP stroke
+0 528 3472 2955 2 MP stroke
+69 0 3437 2955 2 MP stroke
+69 0 3437 3483 2 MP stroke
+0 447 5205 3532 2 MP stroke
+70 0 5170 3532 2 MP stroke
+70 0 5170 3979 2 MP stroke
+1733 536 1734 1838 1738 1381 3 MP stroke
+6 w
+0 887 1738 847 2 MP stroke
+69 0 1704 847 2 MP stroke
+69 0 1704 1734 2 MP stroke
+0 900 3472 1935 2 MP stroke
+69 0 3437 1935 2 MP stroke
+69 0 3437 2835 2 MP stroke
+0 779 5205 2973 2 MP stroke
+70 0 5170 2973 2 MP stroke
+70 0 5170 3752 2 MP stroke
+DA
+1733 977 1734 1094 1738 1291 3 MP stroke
+gr
+
+c9
+DA
+0 sg
+3070 4767 mt 
+(Trial level block) s
+ 489 3009 mt  -90 rotate
+(Phase 2 reaction time) s
+90 rotate
+2302  282 mt 
+(RTs during trial level when the category is A) s
+ 855 4522 mt 
+( ) s
+6056  419 mt 
+( ) s
+SO
+1 sg
+0 626 1442 0 0 -626 4570 1063 4 MP
+PP
+-1442 0 0 626 1442 0 0 -626 4570 1063 5 MP stroke
+4 w
+DO
+SO
+6 w
+0 sg
+4570 1063 mt 6012 1063 L
+4570  437 mt 6012  437 L
+4570 1063 mt 4570  437 L
+6012 1063 mt 6012  437 L
+4570 1063 mt 6012 1063 L
+4570 1063 mt 4570  437 L
+4570 1063 mt 6012 1063 L
+4570  437 mt 6012  437 L
+4570 1063 mt 4570  437 L
+6012 1063 mt 6012  437 L
+5036  571 mt 
+(related-similar) s
+gs 4570 437 1443 627 rc
+DA
+c8
+358 0 4641 528 2 MP stroke
+SO
+gr
+
+c8
+0 sg
+5036  719 mt 
+(rule-similar) s
+gs 4570 437 1443 627 rc
+12 w
+c8
+358 0 4641 676 2 MP stroke
+6 w
+gr
+
+c8
+0 sg
+5036  866 mt 
+(rule-dissimilar) s
+gs 4570 437 1443 627 rc
+12 w
+c9
+358 0 4641 823 2 MP stroke
+6 w
+gr
+
+c9
+0 sg
+5036 1014 mt 
+(related-dissimilar) s
+gs 4570 437 1443 627 rc
+DA
+c9
+358 0 4641 971 2 MP stroke
+SO
+gr
+
+c9
+
+end %%Color Dict
+
+eplot
+%%EndObject
+
+epage
+end
+
+showpage
+
+%%Trailer
+%%EOF

@@ -1,0 +1,8 @@
+===Task-evoked pupillary responses, processing load, and the structure of processing resources. ===
+'''Beatty, J. (1982). ''Psychological Bulletin, 91'', 276–292.'''
+
+* '''Purpose:''' To determine is TEPR is appropriately interpreted as a physiological measure of processing load/mental effort. Criteria: TEPR must reflect within-task, between-task, and between-individual variations in processing demands. Paper is a review of experimental data and interpretation of what the TEPR means.
+* '''Method:''' Within-task: experiments with short-term memory, language processing, reasoning, perception, sustained attention, and selective attention all result in TEPR. Between-task: TEPR data from the experiments just mentioned are comparable using TEPR as a metric. Between-individual: an experiment measured TEPR in two groups that differed in measured intelligence (SAT), the TEPR of the two groups was noticeably different.
+* '''Key Results:''' TEPR is argued to be a valid and reliable physiological measure of processing load/mental effort, because it meets Kahneman's 3 criteria for such a measure: reflects within-task variations in processing load, generates a reasonable and orderly index of between-task variations in processing load, and reflects differences in processing load between individuals performing the same objective task.
+* '''Citation:''' TEPR is generally accepted as a valid and reliable physiological measure of processing load/mental effort.
+--[[User:TaylorClarke|TaylorClarke]] 10:58, 12 April 2010 (PDT)

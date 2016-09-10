@@ -1,0 +1,28 @@
+* to [[Literature Reviews]]
+* to [[ORIS3-logPart2|ORIS 3 Log]]
+----
+* Although we cannot conduct a state-trace analysis on the current experiments, this information might be useful for the future.
+
+'''Resources:'''
+* Much of this is taken from the super-helpful paper written by Heathcote, Brown, & Prince (submitted) available at Brown's website: http://science-it.newcastle.edu.au/~sdb231/publications_page.html - I their examples, so  credit to them. This is only a brief summary of the criteria and basic idea behind using state-trace, so read the paper for full details, especially how to properly analyze your data. Harley, Dillon, & Loftus (2004) also have a state-trace tutorial in their appendix and I also used their examples. Finally, I tried to find some examples specific to category learning, but Newell & Dunn (2008) cite only unpublished category learning data, and no category learning experiments with state-trace analyses appear to have been published (at least from a WoS search).
+
+
+== Why? ==
+
+State-trace analyses answer the question: do (state factors) of (dimension factors) map to a common underlying variable? It can get at information that dissociations may not be able to. For example, there appears to be a dissociation between face and non-face stimuli (HB&P example) when tested on upright vs inverted items. We know that there is more impairment for faces than non-faces when we compare performance on upright and inverted items. However, is this because there are two "underlying mechanisms" doing the work, or because the interaction is "scale-dependent"? State-trace analysis will tell you.
+
+
+== Understanding a state-trace experiment ==
+
+=== Factors ===
+
+* You need three factors (note that not all experiments explicitly state these, but I recommend using these terms as per HB&P):
+** a '''state''' factor; in other words, indicator variables or performance measures. Dependent variables. Accuracy is a very common one. You need at least two levels here. In the HB&P tutorial above, the example provided is accuracy to face items vs. accuracy to house items. HD&L's tutorial used prospective confidence for recognition, recognition accuracy, and retrospective confidence as three levels in their state factor. Note that levels can be different indicators (like HD&L, or in our case, accuracy and optimization, for example) or can be the same indicator in two conditions (accuracy to faces vs houses, like in the HB&P example). (Note that HB&P don't use simple "accuracy" for these, but it isn't important for understanding the basics I'm describing here.)
+** a '''dimensional''' factor; in other words, the manipulated variables. Again, need at least two levels. HB&P's example is upright vs. inverted images during study. HD&L use rehearsal allowed vs. no rehearsal allowed for to-be-tested items. This experimental manipulation could be RB vs II conditions, for example. Or, could be delay vs. no-delay in a hover-type experiment. Could be working memory load (but not score) in a concurrent task experiment. This is something that potentially interacts with the indicators in your state factor (eg, upright vs inverted could affect accuracy in HB&P, rehearsal vs no rehearsal could affect accuracy and confidence ratings in HD&L). 
+** a '''trace''' factor; in other words, an independent variable that affects your state factor in a monotonic fashion. This allows you to "trace" performance in different conditions. Note that this must be a part of your experimental design, and you must choose your trace factor keeping in mind the assumptions that come with it. In HB&P, the trace factor was the amount of time (4 different amounts) participants were given to study an item (because increased amount of time at study should lead to increased accuracy to faces and increased accuracy to houses). HD&L also used 6 exposure durations as a trace factor. I strongly recommend reading HB&P for advice on how to pick a trace factor: "At least three trace levels per dimension level, with each set of trace levels having evenly spaced effects on performance, are recommended." Duration is a common trace factor that lends itself well to memory studies (+time = +memory) in a way that probably isn't very controversial. You can see how important these assumptions are when you look at other studies, however - for example, a trace factor with 2 levels used in Jang & Nelson 05 is item difficulty (easy/hard). A trace factor in category learning may be difficult to identify, because the trace factor may come loaded with assumptions.
+
+=== Plots ===
+The x,y axes of the state trace plot are the levels of your state factors and each experimental condition gets a place on the graph.
+* For example, it would show (accuracy to faces),(accuracy to houses) in the HB&P tutorial. Each point on this state trace plot represents one trace (a study duration) per dimension (upright and inverted). So, you would expect to see a • point indexing upright condition performance for (face accuracy),(house accuracy) for each study duration condition (200, 300, 400, and 500ms, for example) and a ∆ point indexing inverted condition performance for (face accuracy),(house accuracy) for each study duration condition.
+* Do they overlap to form a monotonic function? Yes? It's a single-dimension / single latent variable!
+* Do they NOT overlap, NOT forming a monotonic function? It's a multiple-dimension / more than one latent variable!

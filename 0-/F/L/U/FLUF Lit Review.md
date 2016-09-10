@@ -1,0 +1,5 @@
+* Back to [[FLUF]]
+* [[FLUF Log]]
+------
+
+Lit review goals: far as I know the only relevant/irrelevant difference has been found in reading literature. There, when participants are asked to adopt a point of view when reading (eg, a perspective they'll be asked questions about later) they tend to make longer fixations to relevant information than they do to the stuff that is not important for the perspective they're told to task. This hasn't been reported elsewhere, except for ORIS (to-be-submitted). However, there are certainly instances of people treating relevant information preferentially (eg the Land - or whoever, Land has reported it at least - study on how many fixations were made to relevant objects in the scene vs. irrelevant objects, with more fixations made to relevant objects; also, our optimization scores; also, R&H report proportion of trial time stuff). I'll look for this kind of literature when I start the lit review.

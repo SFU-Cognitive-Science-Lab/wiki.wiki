@@ -1,0 +1,21 @@
+* [[Cognitive Neuroscience and Attention]]
+* [[List of Brain Areas]]
+
+== Conflict monitoring: Computational and empirical studies. ==
+
+
+* The characterization of attention here is '''a conflict prevention mechanism'''. Mechanisms can prevent/attenuate conflict by monitoring it. The two-part conflict monitoring hypothesis is that 1- subsystems of the brain respond to information processing conflicts, particularly '''response competition''' and 2- detection of conflict triggers compensatory adjustments in attention or control, which have the effect of preventing or reducing conflict in subsequent performance. (p 91)
+* '''The question is, I guess, is the optimization of eye movements a compensatory adjustment? Certainly seems like it could be, especially in instances where  there is a lot of information available. I think this would be investigated with - distractors? perceptually degraded stimuli? presumably there would be more "conflict" with distractors and more "uncertainty" with degraded stimuli but then uncertainty may be conflict as well.'''
+* The conflict monitoring hypothesis is a result of noticing that ACC studies fall into one of three categories: 1- overriding responses (Stroop) 2- undetermined responding (stem completion) 3- error commission. The common aspect is resolution of conflict (presumably because of response competition).
+* In contrast to the [[Holroyd C, Nieuwenhuis S, Mars RB & Coles MGH. (2004)|Holroyd et al]] chapter, ACC activation in (3) error commission does not represent a mismatch between actual (incorrect) and intended (correct) responses, but rather conflict associated with errors.
+* In contrast to  [[Optimization:_Neuroscience#Posner_Book_Chapter|Posner and DiGirolamo]], ACC activity should track ''level of conflict'' rather than exertion of cognitive control. It's found to be active in tasks that require greater cognitive control (eg Stroop) which is why P&D suggested the ACC was directly involved in executive control. But under the CM hypothesis, the ACC is more likely to be the part of the network that kick-starts other areas into exerting more control.
+
+
+* Flanker: the Gratton effect: responses on incompatible trials are faster are more accurate if the trial right before is incompatible (vs is compatible). On the other hand, responses on compatible trials are slower if the trial right before is incompatible (vs compatible). 
+* Stroop: interference is larger if there are few incongruent trials rather than many. 
+* Errors: in a 2afc task, trials following an error are much slower. 
+* '''How can we relate these to our ET tasks? 80-20 is in a way analogous to the Stroop (we've tipped the balance of As and Bs). What would we expect to find? What about postcriterion errors made in ET3? On postcriterion trials where ss make an error, is the trial immediately following it "more optimized" or less optimized than a subject's regular level of optimization? ET3 there aren't many errors so it might be hard to look at, although that's the kind of task where you'd be more likely to see it (not many errors so one error elicits a huge conflict response). Ss don't get feedback, but they know the task well enough that they probably know they made a response error (rather than true categorization error) -- so I wonder if there's anything different about the trials immediately following errors. We could check postcriterion ORIS errors, but that one's hard so I would predict the opposite -- subjects might just spend extra time looking at everything trying to figure out what they did wrong (and that doesn't seem to be an interesting result, although it indicates a compensatory behaviour I guess).'''
+
+
+* Some suggested the Gratton effect might be due to priming, but the authors present evidence as to why it couldn't be that.
+* Still to come is a resolution of the conflict monitoring account with evaluative stuff found in ERN and action integration over time studies. (I think papers have been written about this since so I'll be looking at that soon.)

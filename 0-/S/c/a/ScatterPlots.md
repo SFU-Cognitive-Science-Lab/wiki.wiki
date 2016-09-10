@@ -1,0 +1,1 @@
+The ScatterPlots analyses compared the speed of learning (trial at which criterion was reached) or the amount learned (number of learning points reached) vs the mean amount of time spent fixated to stimulus features during feedback either pre-criterion, pre-learning points, or within a specified range of trials.

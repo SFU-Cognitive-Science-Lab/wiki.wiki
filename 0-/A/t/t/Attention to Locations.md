@@ -1,0 +1,1 @@
+This project would be an investigation of how necessary specific spatial locations are to attentional allocations.  It would involve comparing  a condition in which spacial location is constant - e.g. EyeTrack - with a condition wherein the features are in one of three specific places on each trial, and one wherein the locations are randomly determined, similar to visual search.

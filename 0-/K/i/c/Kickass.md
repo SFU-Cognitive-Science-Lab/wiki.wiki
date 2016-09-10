@@ -1,0 +1,5 @@
+Project Summary:
+* The goal of this project is to explore methods of generating optimal experimental designs. The key insight is that within well-defined areas, and well defined models, the problem of deciding which experiment is optimal for detecting differences between two models is a quantitative one. There are two key challenges in this project. The first is creating a method of searching a very large space of possible experiments for the one that maximizes the difference between two models. The second key challenge is to quantify the different predictions of models. Ordinarily this is done after the data are collected and the models are fit to a particular data set. The likelihood of a model generating that data is compared across multiple models to determine which model provides the best fit. In our case, we haven't done the experiment yet, so which parameter values are necessary or would provide a best fit for a hypothetical experiment are difficult to determine. 
+
+
+[[KickassLog]]
