@@ -23,8 +23,3 @@
 [[Matlab Tips]]
 
 [[Matlab Related]]
-
-
-#### Test Pages
-Working Image File:
-[[SATO Results]]
