@@ -12,9 +12,9 @@
 ####Supplementary Pages
 [[Lab Maintenance]]
 
-[[Lab Printing]]
+[[LabPrinting]]
 
-[[Lab Wireless]]
+[[LabWireless]]
 
 [[User Pages]]
 
