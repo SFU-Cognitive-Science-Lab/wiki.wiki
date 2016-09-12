@@ -1,5 +1,9 @@
 As you go about using this wiki, you may come across a number of issues, or have some questions about how to create pages. This page will seek to provide possible solutions to frequently encountered problems.
 
+### Markdown help:
+
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 ### Problem: Broken Links (Red text Appears)
 For the most part, a broken link will be the result of an oversight having been made during the transfer from our old domain to GitHub. In other cases, the broken link has been carried over from where it was broken previously.
 
