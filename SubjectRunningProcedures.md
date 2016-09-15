@@ -45,6 +45,7 @@ Make them feel like they're doing something valuable rather than something simpl
 
 
 4. [Eye tracking only] DO NOT use Clearview to calibrate Matlab experiments. Click the shortcut for the experiment (if an error pops up, close it and open the experiment again) and wait for it to load. Run the experiment immediately to start the calibration. A gaze check window will open so that you can ensure the participant is seated centrally. 
+ 
 5. [Eye tracking only] Before you run the calibration, tell the subject what they’re about to see: 
 
 `I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue centre moving around the screen. Please keep your head still, but follow the little blue dot around with your eyes.`
