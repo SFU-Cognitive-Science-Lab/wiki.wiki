@@ -10,12 +10,12 @@ Expect as many subjects as allowed for with 3 eye trackers running at any given 
 
 ###2. Are you the first person to run subjects today?
 
-1. Turn on all 3 eye tracking computers (booths 3, 7 and 9).
-2. Plug in the eye trackers.
-3. Log on to the computers. user: collect pass: collabor812534?
-4. Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
-5. The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should never change within a single experiment.
-6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
+Turn on all 3 eye tracking computers (booths 3, 7 and 9).
+Plug in the eye trackers.
+Log on to the computers. user: collect pass: collabor812534?
+Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
+The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should never change within a single experiment.
+The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
 
 ###3. Before participants arrive
 
@@ -40,13 +40,13 @@ Ask them to place their chair in the middle of the room so they are squarely in 
 Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time:
 > If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.
 
-Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up the clear view program and, when the participant is ready, run the Subjects file. 
+Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up Clearview (there should be a shortcut on the desktop) and, when the participant is ready, run the Subjects program. 
 
 Before you run the calibration, tell the subject what they’re about to see:
 
 > I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a blue circle with a red centre moving around the screen. Please keep your head still, but follow the little red dot around with your eyes.
 
-Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Clearview will then show you the calibration to accept. If the calibration is bad, run the calibration again. If Clearview only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
+Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Clearview will then show you the calibration for you to decide whether to accept it. If the calibration is bad (Clear view wasn't able to find a point, or the points seem to be off), run the calibration again. If Clearview's only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
 
 ###6. After calibration
 
