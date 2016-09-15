@@ -11,11 +11,11 @@ Expect as many subjects as allowed for with 3 eye trackers running at any given 
 ###2. Are you the first person to run subjects today?
 
 1. Turn on all 3 eye tracking computers (booths 3, 7 and 9).
-2. [Eye tracking only] Plug in the eye trackers.
+2. Plug in the eye trackers.
 3. Log on to the computers. user: collect pass: collabor812534?
-4. [Eye tracking only] Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
-5. [Eye tracking only] The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should never change within a single experiment.
-6. [Eye tracking only] The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
+4. Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
+5. The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should never change within a single experiment.
+6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
 
 ###3. Before participants arrive
 
@@ -37,16 +37,16 @@ While they are looking at the informed consent form, write down the participant'
 
 Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time.
 Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for a while.
-[Eye tracking only] Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time:
+Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time:
 > If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.
 
-[Eye tracking only] Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up the clear view program and, when the participant is ready, run the Subjects file. 
+Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up the clear view program and, when the participant is ready, run the Subjects file. 
 
-[Eye tracking only] Before you run the calibration, tell the subject what they’re about to see:
+Before you run the calibration, tell the subject what they’re about to see:
 
 > I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a blue circle with a red centre moving around the screen. Please keep your head still, but follow the little red dot around with your eyes.
 
-[Eye tracking only] Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Clearview will then show you the calibration to accept. If the calibration is bad, run the calibration again. If Clearview only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
+Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Clearview will then show you the calibration to accept. If the calibration is bad, run the calibration again. If Clearview only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
 ###6. Gaze quality coding [Eye tracking only]
 
 Poor
@@ -63,7 +63,7 @@ Excellent
 
 ###7. After calibration
 
-[Eye tracking only] As soon as the calibration is finished, talk to the participant about the importance of sitting still:
+As soon as the calibration is finished, talk to the participant about the importance of sitting still:
 > The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.
 
 Talk to the participant about the importance of being a good participant:
