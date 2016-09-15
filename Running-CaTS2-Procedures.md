@@ -33,7 +33,7 @@ Confirm the participant's booking on RPS.
 Have the participant fill out an informed consent form.
 While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
 
-###5. Seating and calibrating the participant [Eye tracking only]
+###5. Seating and calibrating the participant
 
 Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time.
 Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for a while.
@@ -47,21 +47,8 @@ Before you run the calibration, tell the subject what they’re about to see:
 > I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a blue circle with a red centre moving around the screen. Please keep your head still, but follow the little red dot around with your eyes.
 
 Ask the participant to press the spacebar to close the gaze check window and start the calibration. A 3-point calibration will take place. Clearview will then show you the calibration to accept. If the calibration is bad, run the calibration again. If Clearview only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
-###6. Gaze quality coding [Eye tracking only]
 
-Poor
-!!!! Need to update with actual clearview images!!!!!
-
-Mediocre
-!!!! Need to update with actual clearview images!!!!!
-
-Good
-!!!! Need to update with actual clearview images!!!!!
-
-Excellent
-!!!! Need to update with actual clearview images!!!!!
-
-###7. After calibration
+###6. After calibration
 
 As soon as the calibration is finished, talk to the participant about the importance of sitting still:
 > The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.
@@ -75,7 +62,7 @@ Open up the experiment shortcut from the desktop called "CATS2". This will open 
 Tell the participant what to expect:
 > This experiment should take around 50 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door X (1 for booth 3, 2 for booth 7 and 3 for booth 9) so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.
 
-##8. General while-the-participant-is-in-the-booth instructions
+##7. General while-the-participant-is-in-the-booth instructions
 
 Ensure the participant's running room door is shut tight.
 If you haven't done so already, mark down on the recording sheet the subject number AND the booth number, whether the subject is wearing glasses or contact lenses, and any concerns.
@@ -83,14 +70,14 @@ Get some administrative stuff out of the way while the subject runs (award the c
 Take the subject’s consent form to the back room and add it to the giant pile of consent forms.
 Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (e.g. POFEB24). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
-##9. General closing instructions
+##8. General closing instructions
 
 If you have not done so already, ask the participant if they are wearing contacts.
 Hand them the debrief sheet and the RPS receipt.
 Ask them if they have any questions about the experiment or our research. We want people to think science is awesome!
 Update the wiki with information such as how long it took them -- don't forget your initials!
 
-###10. Are you the last person to run subjects today?
+###9. Are you the last person to run subjects today?
 
 Unplug the eyetrackers and turn off the lights in each box.
 Please clean up the running room station before you leave. Make sure the clipboards have consent forms on them, and that papers are not randomly strewn.
