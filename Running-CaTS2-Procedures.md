@@ -65,20 +65,30 @@ Tell the participant what to expect:
 ##7. General while-the-participant-is-in-the-booth instructions
 
 Ensure the participant's running room door is shut tight.
+
 If you haven't done so already, mark down on the recording sheet the subject number AND the booth number, whether the subject is wearing glasses or contact lenses, and any concerns.
+
 Get some administrative stuff out of the way while the subject runs (award the credit, update the running log etc).
 Take the subject’s consent form to the back room and add it to the giant pile of consent forms.
+
 Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (e.g. POFEB24). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
+
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
+
 ##8. General closing instructions
 
 If you have not done so already, ask the participant if they are wearing contacts.
+
 Hand them the debrief sheet and the RPS receipt.
+
 Ask them if they have any questions about the experiment or our research. We want people to think science is awesome!
+
 Update the wiki with information such as how long it took them -- don't forget your initials!
 
 ###9. Are you the last person to run subjects today?
 
 Unplug the eyetrackers and turn off the lights in each box.
+
 Please clean up the running room station before you leave. Make sure the clipboards have consent forms on them, and that papers are not randomly strewn.
+
 Log out of RPS and github: https://github.com/logout
