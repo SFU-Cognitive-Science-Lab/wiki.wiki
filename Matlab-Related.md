@@ -42,7 +42,7 @@ or to change to that directory:
 
     >> cd(getenv('CREDPATH'));
 
-To save credentials to a credentials file use the 'create' subcommand:
+To save credentials to a credentials file use the **create** subcommand:
 
     >> [u p d h] = setSQL('new_creds','create','user','password','db','localhost:3306');
 
