@@ -20,7 +20,7 @@ Log on to the computers. user: collect pass: collabor812534?
 
 Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 
-The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should never change within a single experiment.
+Use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the configuration file. This should never change within a single experiment.
 
 The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
 
@@ -54,7 +54,7 @@ Ask them to place their chair in the middle of the room so they are squarely in 
 Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time:
 > If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.
 
-Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up Clearview (there should be a shortcut on the desktop) and, when the participant is ready, run the Subjects program. 
+Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up Clearview (there should be a shortcut on the desktop). Select the option to open the existing study called "Calibration". Then select/highlight Subject as the name and click on the movie cut. When the subject is ready to calibrate click on Calibrate when the subject is ready to run. 
 
 Before you run the calibration, tell the subject what they’re about to see:
 
