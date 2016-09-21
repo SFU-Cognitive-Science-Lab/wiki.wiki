@@ -69,16 +69,18 @@ or silently:
 Note that if you saved 'new_creds' to 'default', 'default' will still contain the credentials you saved 
 for 'new_creds'.
 
-As CREDPATH is an environment variable you can set it explicitly either from matlab with **setenv** or from
-the Mac command line:
+As CREDPATH is an environment variable you can set it explicitly from matlab with **setenv**:
 
-     >> setenv('CREDPATH','/new/path/to/credentials');
+    >> setenv('CREDPATH','/new/path/to/credentials');
 
 or via the terminal:
 
     bash> export CREDPATH="/new/path/to/credentials"
  
 If CREDPATH is changed then any settings files in the old CREDPATH directory will no longer work for db access. 
-In general this step should only happen once. The **copyfrom** subcommand can be used to copy files from an 
-old credentials directory to a new one - although there are much easier ways to do this.
+In general, define CREDPATH once and use distinct names for credentials files. The **copyfrom** subcommand can be used to copy files from an old credentials directory to a new one - although there are much easier ways to do this:
+
+    >> [ u p d h ] = setSQL('copy_of_creds','copyfrom','/path/to/old/credsSQLsettings.mat');
+
+ 
 
