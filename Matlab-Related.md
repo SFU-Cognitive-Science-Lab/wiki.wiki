@@ -50,8 +50,9 @@ The **localhost:3306** is not strictly necessary when the db is on the main db s
 
     >> [u p d h] = setSQL('new_creds','create','user','password','db');
 
-Many script use MaybeOpenMySQL with no arguments. It may be necessary to change the 'default' credentials
-file to make these scripts work. Use the **copyfrom** subcommand:
+Many scripts use **MaybeOpenMySQL** with no arguments. Sometimes these scripts won't work if 'default'
+refers to the wrong credentials. It may be necessary to change the 'default' credentials
+file to make these scripts work. Use the **copyfrom** subcommand to do this:
 
     >> [u p d h] = setSQL('default', 'copyfrom', 'new_creds');
 
