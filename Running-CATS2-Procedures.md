@@ -54,11 +54,11 @@ Ask them to place their chair in the middle of the room so they are squarely in 
 Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain, so before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time:
 > If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.
 
-Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up Clearview (there should be a shortcut on the desktop). Select the option to open the existing study called "Calibration". Then select/highlight Subject as the name and click on the movie cut. When the subject is ready to calibrate click on Calibrate when the subject is ready. A pop up with a black box will appear. Make sure the eye tracker is picking up both of their eyes.  
+Since CATS2 is in E-Prime we'll calibrate it using Clearview. To do this open up Clearview (there should be a shortcut on the desktop). Select the option to open the existing study called "Calibration". Then select/highlight Subject as the name and click on the movie cut. When the subject is ready to calibrate click on Calibrate. A pop up with a black box will appear. Make sure the eye tracker is picking up both of their eyes.  
 
 Before you run the calibration, tell the subject what they’re about to see:
 
-> I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a blue circle with a black centre moving around the screen. Please keep your head still, but follow the little red black around with your eyes.
+> I'm about to calibrate the eye tracker so that it can tell what you are looking at. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a blue circle with a black centre moving around the screen. Please keep your head still, but follow the little black dot around with your eyes.
 
 Once the participant is ready press "Start" to begin the calibration. 
 
