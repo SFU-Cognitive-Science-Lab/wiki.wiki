@@ -1,6 +1,6 @@
-[[OpenFrequencyMar14.jpg]]
+[[File:OpenFrequencyMar14.jpg]]
 
-[[ClosingFrequencyMar14.jpg]]
+[[File:ClosingFrequencyMar14.jpg]]
 
 
 
