@@ -77,7 +77,10 @@ REMEMBER: We run with lights on high!
 Open up the experiment shortcut from the desktop called "CATS2". This will open right to the E-Prime experiment and ask for the subject number.
 
 Tell the participant what to expect:
-> This experiment should take around 50 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door X (1 for booth 3, 2 for booth 7 and 3 for booth 9) so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.
+> This experiment should take around 50 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door X (1 for booth 3, 2 for booth 7 and 3 for booth 9) so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. 
+
+Hand them the game controller:
+> Please use this game controller to make your responses in the experiment. The instructions will talk you through how to use that too. Any questions? Thank you.
 
 ##7. General while-the-participant-is-in-the-booth instructions
 
