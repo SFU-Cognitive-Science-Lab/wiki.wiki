@@ -33,7 +33,7 @@ Make them feel like they're doing something valuable rather than something simpl
 * Have the participant fill out an informed consent form. Make sure it's for the right study.
 * While they are looking at the informed consent form, write down the participants' arrival time and what booth you'll have them run in. Also award them their credit on the RPS site.
 
-### 5. Seating and calibrating the participant [Eye tracking only]
+### 5. Seating and calibrating the participant 
 
 1. Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time. 
 
