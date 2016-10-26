@@ -92,7 +92,7 @@ Enter the subject number.
 
 3. Tell the participant what to expect: 
 
-`This experiment will take just over 40 minutes. Please read the simple instructions, and be sure to maintain your sitting position for the duration of the experiment.  You'll be looking at famous artistic images.  If you knock rhythmically on the door behind you, without looking away from the screen, I'll be able to find which booth you're in and come to answer any questions you may have; but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
+`This experiment will take just over 40 minutes. Please read the simple instructions, and be sure to maintain your sitting position for the duration of the experiment.  You'll be looking at famous artistic images.  If you knock rhythmically on the door behind you, without looking away from the screen, I'll be able to find which booth you're in and come to answer any questions you may have; but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.  You may begin.`
 
 
 ## 7. General while-the-participant-is-in-the-booth instructions
