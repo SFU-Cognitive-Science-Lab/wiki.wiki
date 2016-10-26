@@ -22,7 +22,7 @@ These are very precise running procedures for using the RPS system to run subjec
 
 1. Get your subject numbers handy from the paper/wiki log.
 2. Put on a lab coat and assume your most professorial demeanour.
-3. (bonus) If you are between groups of subjects, you can quickly affirm that the eyetrackers and monitors are still in their correct positions.
+3. (Second Round) If you are between groups of subjects, quickly affirm that the eyetrackers and monitors are still in their correct positions.
 
 ### 4. Welcome the participant
 
@@ -34,24 +34,27 @@ These are very precise running procedures for using the RPS system to run subjec
 * Confirm the participant's booking on RPS. 
 * Have the participant fill out an informed consent form.
 * While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Award the participant credit on the RPS site.
+* BEFORE RUNNING, EXPLAIN THE FOLLOWING: `"If you have to use the washroom, get a drink, etc, please do so before we start.  You'll be sitting still for a while, and we want you to get into a 'mode' as though you're going to an art gallery."`  ((Please be sure to say "as though you're going" as opposed to "pretend you're going"))
 
 ### 5. Seating and calibrating the participant
 
 1. Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time. 
 2.  Ask them to place their chair in the middle of the room so they are squarely in front of the screen. Make sure they are seated comfortably -- they'll be in this position for a while.
-3. Measure the participant's eyes so that they are 60cm from the eye tracker. ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain; before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time: 
+3. Measure the participant's eyes so that they are 60cm from the screen.  **Measure at level**.  ALWAYS USE THE MEASURING TAPE! Ask the participant to move their seat up/down/forward/backward as necessary. If the subject has bangs, ask them to keep them out of their eyes. We have had previous participants report eye strain; before you calibrate the participant, make sure that they are comfortable and that they know they are free to exit the experiment at any time: 
 
 `If you find that your eyes are straining, or if you're experiencing any other discomfort, it's completely fine for you to stop the experiment at any time. You'll still receive your research credit, and you won't receive any penalties.`
 
 
-4. DO NOT use Clearview to calibrate Matlab experiments. Right-click the shortcut for the experiment, choose 'Run' (if an error pops up, close it and open the experiment again) and wait for it to load. Running the experiment will immediately start the calibration. A "gaze check" window will open so that you can ensure the participant is seated centrally. 
+4. DO NOT use Clearview to calibrate Matlab experiments. 
+1. Right-click and 'Run' the experiment shortcut on the desktop called "ArtViewPilot.m".  This will open Matlab and take you to the beginning of the calibration section (if an error pops up, close it and open the experiment again). Running the experiment will open a "gaze check" image of a mirror.  Try to centre the participants' eyes on the mirror. Adjust the participants' seating position if necessary.
+
  
-5. Before you run the calibration, hand the subject the gamepad, and explain the calibration procedure: 
+5. Before you run the calibration, hand the subject the gamepad and explain the calibration procedure: 
 
-`I'm about to calibrate the eye tracker so that it can tell where you are looking. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue centre moving around the screen. Please keep your head still, but follow the little blue dot around with your eyes.`
+`I'm about to calibrate the eye tracker so that it can tell where you are looking. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue centre moving around the screen. Please keep your head still, but follow the little red dot around with your eyes.`
 
 
-6. Ask the participant to press the "2" button on the gamepad to close the "gaze check" window and start the calibration. A 5-point calibration will take place. A window will open with the calibration results: determine their quality.  The Matlab window will ask if you want to accept the calibration.  If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return. Once you have typed 'y', Matlab will ask for the subject number.
+6. Ask the participant to press the "2" button on the gamepad to close the "gaze check" window and start the calibration. A 5-point calibration will take place. A window will open with the calibration results: determine their quality.  The Matlab window will ask if you want to accept the calibration.  If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return.  In case of multiple failures, adjust seating height/position first, then the eyetracker's tilt only if absolutely necessary (be sure to double-check 60cm screen-to-eye distance if changes are made).  Once you have typed 'y', Matlab will ask for the subject number.
 
 
 ### 5a. Gaze Quality coding (Calibration examples)
@@ -77,7 +80,9 @@ These are very precise running procedures for using the RPS system to run subjec
 
 1. As soon as the calibration is finished, talk to the participant about the importance of sitting still: 
 
-`The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.`
+`The eye-tracker was calibrated to the position your head is in right now: this means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around the screen, but please keep your body and head in this position. This will help us to collect good, clean data. If the calibration breaks, we will likely lose all data after that point.`
+
+Enter the subject number.
 
 2. Talk to the participant about the importance of being a good participant: 
 
@@ -85,12 +90,9 @@ These are very precise running procedures for using the RPS system to run subjec
 
 * REMEMBER: We run with lights on high!
 
+3. Tell the participant what to expect: 
 
-1. Right-click and 'Run' the experiment shortcut on the desktop called "ArtViewPilot.m".  This will open Matlab.  This takes you to the beginning of the calibration section
-2. Tell the participant what to expect: 
-
-`This experiment will take just over 50 minutes. Read the simple instructions carefully, and be sure to maintain your sitting position for the duration of the experiment.  You'll be looking at famous artistic images.  If you knock on the door 'X times' (once for Booth 3, twice for Booth 7, and thrice for Booth 9), I'll know which booth you're in, and come to answer any questions you may have; but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
-
+`This experiment will take just over 40 minutes. Please read the simple instructions, and be sure to maintain your sitting position for the duration of the experiment.  You'll be looking at famous artistic images.  If you knock rhythmically on the door behind you, without looking away from the screen, I'll be able to find which booth you're in and come to answer any questions you may have; but try to move as little as possible so that we can maintain the eye tracker calibration. Thank you.`
 
 
 ## 7. General while-the-participant-is-in-the-booth instructions
@@ -111,6 +113,6 @@ These are very precise running procedures for using the RPS system to run subjec
 
 ## 9. Are you the last person to run subjects today?
 
-1. Unplug the eyetrackers(!) and turn off the lights in each room.
+1. **Unplug the eyetrackers(!)** and turn off the lights in each room.
 2. Please clean up the running room station before you leave. Make sure the clipboards have consent forms on them, and that papers are not randomly strewn. 
 3. Log out of RPS and github: [[https://github.com/logout]]
