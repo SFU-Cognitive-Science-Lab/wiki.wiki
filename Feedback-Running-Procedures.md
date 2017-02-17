@@ -74,7 +74,7 @@ Talk to the participant about the importance of being a good participant:
 
 REMEMBER: We run with lights on high!
 
-Open up the experiment shortcut from the desktop called "CATS2". This will open right to the E-Prime experiment and ask for the subject number.
+Open up the experiment shortcut from the desktop called "FIBOD20". This will open right to the E-Prime experiment and ask for the subject number.
 
 Tell the participant what to expect:
 > This experiment should take around 50 minutes. There are lots of instructions before the experiment begins explaining what will be expected of you. These instructions are thorough and will tell you everything that you need to know. Pay close attention to them so you can complete the task to the best of your ability. If you start the experiment and don't understand what is happening, please let me know -- knock on the door X (1 for booth 3, 2 for booth 7 and 3 for booth 9) so that I know for sure which booth you're in, but try to move as little as possible so that we can maintain the eye tracker calibration. 
@@ -91,7 +91,7 @@ If you haven't done so already, mark down on the recording sheet the subject num
 Get some administrative stuff out of the way while the subject runs (award the credit, update the running log etc).
 Take the subject’s consent form to the back room and add it to the giant pile of consent forms.
 
-Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (e.g. POFEB24). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
+Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (e.g. FIBOD20). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
 
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
 
