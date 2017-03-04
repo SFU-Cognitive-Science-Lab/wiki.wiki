@@ -18,3 +18,42 @@ Fall 2016
 * Investigate stimulus presentation glitch; all files from the Fall 2016 participants have the same presentation order except 714, 716, 717, 725, 729.  See if there's a pattern somehow for those particular participants (who was running?  which computer?  method of startup?).  They all start with image 22; check the randomising inside ArtViewPilot.m.  Remember to mention that ordering is a limitation and PLEASE solve before running a manipulation follow-up.
 
 * When 'flagbadgazetrials' was run (input; experimentname, trialphase, tolerable bad%; 'artview', 2, .25) all output values were zero ("kept").  It seems unlikely that no participants got above 25% bad gaze, especially given the inspected appearance of the GazeLvl tables.  Robin and Caitlyn ran about 75-80% good gaze back in the testing phase, and only Robin did the full hour.
+
+**Future Experiment Ideas**
+
+_Scott's Lit Review_
+
+> Hey, here are some great articles for developing a theoretical framework to put the data (and future research in). David, the handbook of hallucinations has an article on top down and bottom up involvement during hallucination which I believe discusses the model I was mentioning. Got caught up researching this running late, sorry guys will be there noonish.
+
+> Since we should have pupil size data from the eyetrackers this study could be highly relevant going forward:
+
+https://www.researchgate.net/publication/46295359_Pupillary_Responses_in_Art_Appreciation_Effects_of_Aesthetic_Emotions
+
+
+> Highly relevant within context of the relationship of hallucination/brain injury/mental illness to art abstraction, as well as including models of cognitive art perception and creation:
+
+https://www.researchgate.net/profile/Roumen_Kirov/publication/231894077_Monoamines_in_RCVH_Implications_from_sleep_neurophysiologic_and_clinical_research/links/556575f408ae06101abe072b.pdf
+
+https://pdfs.semanticscholar.org/42c1/ffdd301f39684450f78e2d77a57437fc6e80.pdf
+
+https://pdfs.semanticscholar.org/4e41/ec8878d958feaea50724ca7b03391b4a6f6a.pdf
+
+http://www.economics.rpi.edu/public_html/ruiz/AdvancedDigitalImaging/ReadingsADI/Solso%20Visual%20Perspective.pdf
+
+https://www.researchgate.net/profile/Matthew_Pelowski/publication/247091159_A_model_of_art_perception_evaluation_and_emotion_in_transformative_aesthetic_experience/links/552e71ad0cf2acd38cb98c31.pdf
+
+http://maineartsassessment.pbworks.com/w/file/fetch/57940369/Cognition%20and%20emotions%20in%20the%20Creative%20Process.pdf
+
+https://www.researchgate.net/profile/Joshua_Mell/publication/10739736_Art_and_the_brain_The_influence_of_frontotemporal_dementia_on_an_accomplished_artist/links/0deec5351464c14990000000.pdf
+
+http://ppcms.univie.ac.at/fileadmin/usermounts/lederh7/2014/HL___NAD_bjop12084.pdf
+
+https://www.researchgate.net/profile/Helmut_Leder/publication/26514488_Mastering_style_-_Effects_of_explicit_style-related_information_art_knowledge_and_affective_state_on_appreciation_of_abstract_paintings/links/0fcfd50b8a1463ea7a000000.pdf
+
+https://www.researchgate.net/profile/Nicholas_Davis7/publication/221629406_Computing_harmony_with_PerLogicArt_perceptual_logic_inspired_collaborative_art/links/54a588360cf257a63608d375.pdf
+
+> Whole books which contain many articles, some relevant, some less so:
+
+http://dl.umsu.ac.ir/bitstream/Hannan/7216/1/9781461441205.pdf#page=125  (models of hallucination)
+
+http://www.allcreativeliving.com/wp-content/uploads/2016/02/Handbook-of-Art-Therapy.pdf#page=428  (on Art therapy but contains relevant info on cognition and emotion)
