@@ -16,6 +16,7 @@ Fall 2016
 **Concerns**
 
 * Investigate stimulus presentation glitch; all files from the Fall 2016 participants have the same presentation order except 714, 716, 717, 725, 729.  See if there's a pattern somehow for those particular participants (who was running?  which computer?  method of startup?).  They all start with image 22; check the randomising inside ArtViewPilot.m.  Remember to mention that ordering is a limitation and PLEASE solve before running a manipulation follow-up.
+EDIT: All but 716 were run on the comp in Room 7.
 
 * When 'flagbadgazetrials' was run (input; experimentname, trialphase, tolerable bad%; 'artview', 2, .25) all output values were zero ("kept").  It seems unlikely that no participants got above 25% bad gaze, especially given the inspected appearance of the GazeLvl tables.  Robin and Caitlyn ran about 75-80% good gaze back in the testing phase, and only Robin did the full hour.
 
