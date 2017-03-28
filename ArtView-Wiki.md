@@ -1,4 +1,4 @@
-#**ArtView Progess Record**
+**ArtView Progess Record**
 
 ***
 **Running History**
