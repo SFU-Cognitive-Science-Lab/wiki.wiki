@@ -15,7 +15,10 @@ Fall 2016
 
 **Concerns**
 
-* Investigate stimulus presentation glitch; all files from the Fall 2016 participants have the same presentation order except (714, 717, 725; Comp 7), (716; Comp 3), (729; Comp 9 - sign up sheet is incorrect, and the file is a 'complete' size too).  See if there's a pattern somehow for those particular participants (method of startup?).  They all start with image 22; check the randomising inside ArtViewPilot.m.  Remember to mention that ordering is a limitation and PLEASE solve before running a manipulation follow-up.
+* All files from the Fall 2016 participants have the same presentation order except (714, 717, 725; Comp 7), (716; Comp 3), (729; Comp 9 - sign up sheet is incorrect, and the file is a 'complete' size too).  Remember to mention that ordering is a limitation and PLEASE solve before running a manipulation follow-up.
+
+SOLUTION TO ABOVE: Randperm needs a seed to give a different output for 'Randperm(27)'; every time matlab starts it begins with the same defaults, perhaps takes its own settings as input.  The five different sequences were caused by Randperm(27) being run twice without matlab shutting off - i.e. two experiments in a day on the same comp, no matlab reset.  Get it to use a seed like a new rng value every time, or the system time:
+http://www.mathworks.com/help/matlab/examples/controlling-random-number-generation.html?requestedDomain=au.mathworks.com
 
 * When 'flagbadgazetrials' was run (input; experimentname, trialphase, tolerable bad%; 'artview', 2, .25) all output values were zero ("kept").  It seems unlikely that no participants got above 25% bad gaze, especially given the inspected appearance of the GazeLvl tables.  Robin and Caitlyn ran about 75-80% good gaze back in the testing phase, and only Robin did the full hour.
 
