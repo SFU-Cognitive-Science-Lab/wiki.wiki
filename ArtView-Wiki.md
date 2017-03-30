@@ -5,7 +5,9 @@
 Fall 2016
 * ~45 participants
 * Session takes ~45min
-(transcribe running form, or upload scans at later date)
+Upload Running Form Images here (finish record keeping)
+
+***
 
 **Current Goals**
 
@@ -17,9 +19,11 @@ Fall 2016
 
 **Programs**
 
-ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
-ArtViewHeatMap.m (WIP) - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation.  Alphamap (i.e. transparency) values not yet determined.
-fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
+-ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
+
+-ArtViewHeatMap.m (WIP) - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation.  Alphamap (i.e. transparency) values not yet determined.
+
+-fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
 
 **Changes**
 
