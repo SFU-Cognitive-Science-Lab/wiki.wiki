@@ -5,6 +5,7 @@
 Fall 2016
 * ~45 participants
 * Session takes ~45min
+
 Upload Running Form Images here (finish record keeping)
 
 ***
