@@ -7,11 +7,25 @@ Fall 2016
 * Session takes ~45min
 (transcribe running form, or upload scans at later date)
 
+**Current Goals**
+
+1. Run a saliency checker on an image to generate a heatmap representing salience, then subtract it from the fixation heatmap of all subjects together.  Edit ArtViewHeatMap.m as necessary to make transparent heatmaps.
+
+2. Having accomplished that, have ArtViewHeatMap.m reviewed and verified.
+
+3. Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
+
+**Programs**
+
+ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
+ArtViewHeatMap.m (WIP) - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation.  Alphamap (i.e. transparency) values not yet determined.
+fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
+
 **Changes**
 
-* In the Sequel Pro 'experiments' database, the TrialNumber column of TrialLvl was changed to 'TrialID' for compatibility with other scripts.  This is why the output instructions in ArtViewPilot.m doesn't match the uploaded tables.
+*Since Running*
 
-* Currently, 'fixLvlToTrialLvl' is being developed so the image a participant was viewing can be known at any point.
+* In the Sequel Pro 'experiments' database, the TrialNumber column of TrialLvl was changed to 'TrialID' for compatibility with other scripts.  This is why the output instructions in ArtViewPilot.m doesn't match the uploaded tables.
 
 **Concerns**
 
