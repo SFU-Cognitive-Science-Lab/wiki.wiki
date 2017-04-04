@@ -23,3 +23,7 @@
 * 64-bit
 ** Windows Vista (Why?)
 ** Windows 7
+
+
+
+These links are all dead, but you can find precompiled connectors here: https://github.com/Francois-Bergeron/matlab-mysql
