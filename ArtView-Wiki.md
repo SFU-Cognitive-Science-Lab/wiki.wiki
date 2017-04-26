@@ -12,13 +12,13 @@ Upload Running Form Images here (finish record keeping)
 
 **Current Goals**
 
-1. Examine the currently available fixation-minus-salience maps produced by the salienceVsObserved and dependent scripts.
+1. Produce new fixation-minus-salience images using the correctly sized screenshots from ArtView.
 
 2. Have ArtViewHeatMap.m and other relevant files reviewed and verified.
 
 3. Develop a 'first-X-fixations' modification to see which features guide the early scanpath of participants.
 
-4. Learn how to upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html)
+4. Learn how to upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
 
 X. Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
 
@@ -31,6 +31,10 @@ ArtViewHeatMap.m - A modified CSLabHeatMap.m with edits to relevant values, with
 salienceVsObserved, saliencyMapByImage, heatMapByImage - As the titles imply, the latter two scripts create either heat (using fixations) or salience maps for a given image in ArtView.  salienceVsObserved performs a subtraction of salience from the fixation map, allowing us to see the fixation areas of interest independent of salience.
 
 fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
+
+**Poster References (Links):**
+
+(fill out with bookmarked papers here)
 
 **Changes**
 
