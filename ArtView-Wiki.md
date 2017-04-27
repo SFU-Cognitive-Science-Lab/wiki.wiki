@@ -39,6 +39,14 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172132
 
 http://journal.frontiersin.org/article/10.3389/fpsyg.2017.00418/full?utm_source=S-TWT&utm_medium=SNET&utm_campaign=ECO_FPSYG_XXXXXXXX_auto-dlvrit
 
+http://jov.arvojournals.org/article.aspx?articleid=2276780
+
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023552
+
+https://link.springer.com/article/10.3758%2Fs13414-014-0688-1
+
+http://psycnet.apa.org/?&fa=main.doiLanding&doi=10.1037/0033-295X.113.4.766
+
 ### **Changes**
 
 *Since Running*
