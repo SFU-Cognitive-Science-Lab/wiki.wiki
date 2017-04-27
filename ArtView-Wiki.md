@@ -1,16 +1,15 @@
-**ArtView Progess Record**
+# **ArtView Progess Record**
 
 ***
-**Running History**
+
+## **Running History**
 Fall 2016
 * ~45 participants
 * Session takes ~45min
 
-Upload Running Form Images here (finish record keeping)
-
 ***
 
-**Current Goals**
+## **Current Goals**
 
 1. Produce new fixation-minus-salience images using the correctly sized screenshots from ArtView.
 
@@ -22,7 +21,7 @@ Upload Running Form Images here (finish record keeping)
 
 X. Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
 
-**Programs**
+## **Programs**
 
 ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
 
@@ -32,11 +31,15 @@ salienceVsObserved, saliencyMapByImage, heatMapByImage - As the titles imply, th
 
 fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
 
-**Poster References (Links):**
+## **Poster References (Links):**
 
-(fill out with bookmarked papers here)
+http://www.sciencedirect.com/science/article/pii/S0042698999001637
 
-**Changes**
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172132
+
+http://journal.frontiersin.org/article/10.3389/fpsyg.2017.00418/full?utm_source=S-TWT&utm_medium=SNET&utm_campaign=ECO_FPSYG_XXXXXXXX_auto-dlvrit
+
+### **Changes**
 
 *Since Running*
 
@@ -51,7 +54,7 @@ http://www.mathworks.com/help/matlab/examples/controlling-random-number-generati
 
 * When 'flagbadgazetrials' was run (input; experimentname, trialphase, tolerable bad%; 'artview', 2, .25) all output values were zero ("kept").  It seems unlikely that no participants got above 25% bad gaze, especially given the inspected appearance of the GazeLvl tables.  Robin and Caitlyn ran about 75-80% good gaze back in the testing phase, and only Robin did the full hour.
 
-**Future Experiment Ideas**
+## **Future Experiment Ideas**
 
 _Scott's Lit Review_
 
