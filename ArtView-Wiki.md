@@ -11,13 +11,13 @@ Fall 2016
 
 ## **Current Goals**
 
-1. Produce new fixation-minus-salience images using the correctly sized screenshots from ArtView (see 'ArtViewScreenshotter').
+1. Have ArtViewHeatMap.m and others verified.
 
-2. Have ArtViewHeatMap.m and other relevant files reviewed and verified.
+2. When verification is complete, send Mark the completed mock-intro lit review and set up meeting with Art Prof.
 
-3. Learn how to upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
+X. Learn how to upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
 
-X. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
+X2. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
 
 ## **Programs**
 
@@ -28,6 +28,8 @@ ArtViewHeatMap.m - A modified CSLabHeatMap.m with edits to relevant values, with
 salienceVsObserved, saliencyMapByImage, heatMapByImage - As the titles imply, the latter two scripts create either heat (using fixations) or salience maps for a given image in ArtView.  salienceVsObserved performs a subtraction of salience from the fixation map, allowing us to see the fixation areas of interest independent of salience.
 
 Notes for salienceVsObserved, now modded to use first X fixations: "This is working on the powerhouse now. For reference: I had to install the gbvs in MATLAB on the machine. Now it's totally fine. We can run salienceVsObserved(imgNum, fixRange) on the Powerhouse machine where imgNum is the integer of what we want to graph and fixRange is the fixations we want to look at. Note that you need to be in the Artview directory. "
+
+heatMapWrapper - calls salienceVSObserved and its sub-parts to draw the first or last 50 fixations.
 
 fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
 
