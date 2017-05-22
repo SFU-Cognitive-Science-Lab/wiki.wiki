@@ -6,7 +6,7 @@ These are very precise running procedures for using the RPS system to run subjec
 
 There should be a hard copy of the instructions -- print out these instructions at the running station desk.
 
-Load up Firefox. Your default tabs should be: this page, RPS Login, and the HomeostaticLearning running log. There are links to these pages in Firefox if they do not open. You will need to log in to view the pages.
+Log in to the RPS researcher login on your phone/laptop. 
 
 Expect as many subjects as allowed for with 3 eye trackers running at any given time. Each subject comes in staggered by 5 minutes. i.e. 8:00, 8:05, 8:10, 9:00, 9:05, 9:10 ---> 4:00, 4:05, 4:10
 
@@ -16,7 +16,7 @@ Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 
 Plug in the eye trackers.
 
-Log on to the computers. user: collect pass: collabor812534?
+Log on to the computers. user: collect pass: "collabor812534?" (no quotes)
 
 Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 
