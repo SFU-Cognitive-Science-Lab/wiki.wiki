@@ -13,9 +13,7 @@ Fall 2016
 
 1. Have ArtViewHeatMap.m and others verified.
 
-2. When verification is complete, send Mark the completed mock-intro lit review and set up meeting with Art Prof.
-
-X. Learn how to upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
+X. Upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
 
 X2. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
 
@@ -23,7 +21,7 @@ X2. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for mo
 
 ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
 
-ArtViewHeatMap.m - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation.  Alphamap (i.e. transparency) values not yet determined.
+ArtViewHeatMap.m - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation, using 'gbell' to produce a bell-curve gradient.
 
 salienceVsObserved, saliencyMapByImage, heatMapByImage - As the titles imply, the latter two scripts create either heat (using fixations) or salience maps for a given image in ArtView.  salienceVsObserved performs a subtraction of salience from the fixation map, allowing us to see the fixation areas of interest independent of salience.
 
