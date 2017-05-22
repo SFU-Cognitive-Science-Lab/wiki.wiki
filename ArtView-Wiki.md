@@ -21,7 +21,7 @@ X2. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for mo
 
 ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
 
-ArtViewHeatMap.m - A modified CSLabHeatMap.m with edits to relevant values, with a provision to cut off fixations that run over the side of the screen (prevents errors).  Uses fixation duration to scale the heat spread around the radius of a fixation, using 'gbell' to produce a bell-curve gradient.
+ArtViewHeatMap.m - A modified CSLabHeatMap.m, with new provisions to detect and adjust fixations that run over the side of the defined heatmap/screen dimensions (prevents errors; see 'truncate' in the script).  Uses 'gbell' to produce a radius of heat around each fixation, resulting in a bell-curve gradient.  Each fixation is scaled (see 'transform') according to its fixation duration.  See 'alphamap' (e.g. 'alph') in the script to see the definition of transparency.
 
 salienceVsObserved, saliencyMapByImage, heatMapByImage - As the titles imply, the latter two scripts create either heat (using fixations) or salience maps for a given image in ArtView.  salienceVsObserved performs a subtraction of salience from the fixation map, allowing us to see the fixation areas of interest independent of salience.
 
