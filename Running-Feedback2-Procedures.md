@@ -6,7 +6,7 @@ These are very precise running procedures for using the RPS system to run subjec
 
 There should be a hard copy of the instructions -- print out these instructions at the running station desk.
 
-Load up Firefox. Your default tabs should be: this page, RPS Login, and the HomeostaticLearning running log. There are links to these pages in Firefox if they do not open. You will need to log in to view the pages.
+Log in to the RPS researcher login on your phone/laptop. 
 
 Expect as many subjects as allowed for with 3 eye trackers running at any given time. Each subject comes in staggered by 5 minutes. i.e. 8:00, 8:05, 8:10, 9:00, 9:05, 9:10 ---> 4:00, 4:05, 4:10
 
@@ -16,7 +16,7 @@ Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 
 Plug in the eye trackers.
 
-Log on to the computers. user: collect pass: collabor812534?
+Log on to the computers. user: collect pass: "collabor812534?" (no quotes)
 
 Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 
@@ -91,7 +91,7 @@ If you haven't done so already, mark down on the recording sheet the subject num
 Get some administrative stuff out of the way while the subject runs (award the credit, update the running log etc).
 Take the subject’s consent form to the back room and add it to the giant pile of consent forms.
 
-Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (e.g. POFEB24). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
+Give the participant his or her credit on the RPS system. While doing this, fill out a Research Participant Verification Form – you can get all of the participant’s information from the RPS site. Where it says Project name this is the confusing name that RPS gives our project (DIPUK9). Check off 2 credits since the current experiment is 60 minutes long. Where it says Signature this is YOUR signature, not the subject’s – this is in case RPS dies so the subject has confirmation that yes, they did come run in your experiment. This goes to the participant when they completely finish the experiment.
 
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
 
