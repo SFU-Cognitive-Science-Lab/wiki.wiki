@@ -1,6 +1,12 @@
 # **ArtView Progess Record**
 
 ***
+## **Specifications**
+
+* Sitting Distance: 60cm eye-to-screen
+* Screen Resolution: 1650x1050px (Width by Height)
+* Image Dimensions: Various; never stretched, presented on pure black background at actual size.
+* Conditions/Randomization: Only one condition containing all images; RandPerm not a true randomizer (see 'Concerns').
 
 ## **Running History**
 Fall 2016
@@ -12,6 +18,8 @@ Fall 2016
 ## **Current Goals**
 
 1. Have ArtViewHeatMap.m and others verified.
+
+2. Determine appropriate radius-based measure to check for center bias to each image.
 
 X. Upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
 
@@ -34,24 +42,32 @@ fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing 
 ArtViewScreenshotter (WIP) - A reduced version of ArtView that skips calibration and the fixation cross phase: on record because it was used to produce the 1680 x 1050 images to feed into salienceVSObserved (so mapped images match what participants saw).
 
 ## **Poster References (Links):**
+**Round 1:**
+Feb 2017:
+1. http://www.sciencedirect.com/science/article/pii/S0042698999001637
+2. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172132
+3. http://journal.frontiersin.org/article/10.3389/fpsyg.2017.00418/full?utm_source=S-TWT&utm_medium=SNETutm_campaign=ECO_FPSYG_XXXXXXXX_auto-dlvrit
+4. http://jov.arvojournals.org/article.aspx?articleid=2276780
+5. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023552
+6. https://link.springer.com/article/10.3758%2Fs13414-014-0688-1
+7. https://bop.unibe.ch/index.php/JEMR/article/view/2260
+8. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0041792
+9. http://psycnet.apa.org/?&fa=main.doiLanding&doi=10.1037/0033-295X.113.4.766
 
-http://www.sciencedirect.com/science/article/pii/S0042698999001637
+**Round 2:**
+June 2017 (Object-based center bias, early-late differences, salience models and judgements)
 
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172132
-
-http://journal.frontiersin.org/article/10.3389/fpsyg.2017.00418/full?utm_source=S-TWT&utm_medium=SNET&utm_campaign=ECO_FPSYG_XXXXXXXX_auto-dlvrit
-
-http://jov.arvojournals.org/article.aspx?articleid=2276780
-
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023552
-
-https://link.springer.com/article/10.3758%2Fs13414-014-0688-1
-
-https://bop.unibe.ch/index.php/JEMR/article/view/2260
-
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0041792
-
-http://psycnet.apa.org/?&fa=main.doiLanding&doi=10.1037/0033-295X.113.4.766
+10. https://arxiv.org/pdf/1503.08853.pdf
+11. http://jov.arvojournals.org/article.aspx?articleid=2193975
+12. http://jov.arvojournals.org/article.aspx?articleid=2276780
+13. http://ieeexplore.ieee.org/abstract/document/7293685/?reload=true
+14. http://www.sciencedirect.com/science/article/pii/S0010027711002150
+15. http://jov.arvojournals.org/article.aspx?articleid=2191656
+16. http://jov.arvojournals.org/article.aspx?articleid=2191873
+17. http://www.sciencedirect.com/science/article/pii/S0042698913001910
+18. http://jov.arvojournals.org/article.aspx?articleid=2121306
+19. http://jov.arvojournals.org/article.aspx?articleid=2121275
+(Most screen-based center bias and some social features refs still just bookmarked).
 
 ### **Changes**
 
@@ -72,41 +88,27 @@ http://www.mathworks.com/help/matlab/examples/controlling-random-number-generati
 
 _Scott's Lit Review_
 
-> Hey, here are some great articles for developing a theoretical framework to put the data (and future research in). David, the handbook of hallucinations has an article on top down and bottom up involvement during hallucination which I believe discusses the model I was mentioning. Got caught up researching this running late, sorry guys will be there noonish.
-
-> Since we should have pupil size data from the eyetrackers this study could be highly relevant going forward:
+> Hey, here are some great articles for developing a theoretical framework to put the data (and future research in). David, the handbook of hallucinations has an article on top down and bottom up involvement during hallucination which I believe discusses the model I was mentioning. Since we should have pupil size data from the eyetrackers this study could be highly relevant going forward:
 
 https://www.researchgate.net/publication/46295359_Pupillary_Responses_in_Art_Appreciation_Effects_of_Aesthetic_Emotions
 
-
 > Highly relevant within context of the relationship of hallucination/brain injury/mental illness to art abstraction, as well as including models of cognitive art perception and creation:
 
-https://www.researchgate.net/profile/Roumen_Kirov/publication/231894077_Monoamines_in_RCVH_Implications_from_sleep_neurophysiologic_and_clinical_research/links/556575f408ae06101abe072b.pdf
-
-https://pdfs.semanticscholar.org/42c1/ffdd301f39684450f78e2d77a57437fc6e80.pdf
-
-https://pdfs.semanticscholar.org/4e41/ec8878d958feaea50724ca7b03391b4a6f6a.pdf
-
-http://www.economics.rpi.edu/public_html/ruiz/AdvancedDigitalImaging/ReadingsADI/Solso%20Visual%20Perspective.pdf
-
-https://www.researchgate.net/profile/Matthew_Pelowski/publication/247091159_A_model_of_art_perception_evaluation_and_emotion_in_transformative_aesthetic_experience/links/552e71ad0cf2acd38cb98c31.pdf
-
-http://maineartsassessment.pbworks.com/w/file/fetch/57940369/Cognition%20and%20emotions%20in%20the%20Creative%20Process.pdf
-
-https://www.researchgate.net/profile/Joshua_Mell/publication/10739736_Art_and_the_brain_The_influence_of_frontotemporal_dementia_on_an_accomplished_artist/links/0deec5351464c14990000000.pdf
-
-http://ppcms.univie.ac.at/fileadmin/usermounts/lederh7/2014/HL___NAD_bjop12084.pdf
-
-https://www.researchgate.net/profile/Helmut_Leder/publication/26514488_Mastering_style_-_Effects_of_explicit_style-related_information_art_knowledge_and_affective_state_on_appreciation_of_abstract_paintings/links/0fcfd50b8a1463ea7a000000.pdf
-
-https://www.researchgate.net/profile/Nicholas_Davis7/publication/221629406_Computing_harmony_with_PerLogicArt_perceptual_logic_inspired_collaborative_art/links/54a588360cf257a63608d375.pdf
+* https://www.researchgate.net/profile/Roumen_Kirov/publication/231894077_Monoamines_in_RCVH_Implications_from_sleep_neurophysiologic_and_clinical_research/links/556575f408ae06101abe072b.pdf
+* https://pdfs.semanticscholar.org/42c1/ffdd301f39684450f78e2d77a57437fc6e80.pdf
+* https://pdfs.semanticscholar.org/4e41/ec8878d958feaea50724ca7b03391b4a6f6a.pdf
+* http://www.economics.rpi.edu/public_html/ruiz/AdvancedDigitalImaging/ReadingsADI/Solso%20Visual%20Perspective.pdf
+* https://www.researchgate.net/profile/Matthew_Pelowski/publication/247091159_A_model_of_art_perception_evaluation_and_emotion_in_transformative_aesthetic_experience/links/552e71ad0cf2acd38cb98c31.pdf
+* http://maineartsassessment.pbworks.com/w/file/fetch/57940369/Cognition%20and%20emotions%20in%20the%20Creative%20Process.pdf
+* https://www.researchgate.net/profile/Joshua_Mell/publication/10739736_Art_and_the_brain_The_influence_of_frontotemporal_dementia_on_an_accomplished_artist/links/0deec5351464c14990000000.pdf
+* http://ppcms.univie.ac.at/fileadmin/usermounts/lederh7/2014/HL___NAD_bjop12084.pdf
+* https://www.researchgate.net/profile/Helmut_Leder/publication/26514488_Mastering_style_-_Effects_of_explicit_style-related_information_art_knowledge_and_affective_state_on_appreciation_of_abstract_paintings/links/0fcfd50b8a1463ea7a000000.pdf
+* https://www.researchgate.net/profile/Nicholas_Davis7/publication/221629406_Computing_harmony_with_PerLogicArt_perceptual_logic_inspired_collaborative_art/links/54a588360cf257a63608d375.pdf
 
 > Whole books which contain many articles, some relevant, some less so:
 
 http://dl.umsu.ac.ir/bitstream/Hannan/7216/1/9781461441205.pdf#page=125  (models of hallucination)
-
 http://www.allcreativeliving.com/wp-content/uploads/2016/02/Handbook-of-Art-Therapy.pdf#page=428  (on Art therapy but contains relevant info on cognition and emotion)
 
-_Other Refs_
-
+_Art and Brain Disorder_
 http://www.radiolab.org/story/unraveling-bolero_podmash/
