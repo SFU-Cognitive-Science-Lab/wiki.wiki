@@ -8,6 +8,8 @@ This page is a directory of all current and past user wiki page, used to store w
 
 [[MarkBlair]]
 
+[[Robin C. A. Barrett]]
+
 ### Past User Pages
 
 [[AaronAncell]]
