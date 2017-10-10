@@ -15,7 +15,7 @@ These are very precise running procedures for using the RPS system to run subjec
 3. Log on to the computers. user: collect pass: collabor812534? 
 4. Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 5. The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should *never* change within a single experiment.
-6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.  , NEVER ADJUST THE EYE TRACKERS.
+6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.  For most R.A.'s this means NEVER ADJUST THE EYE TRACKERS.
 7. Be sure that every booth's lights are on and pushed up to max.
 
 ### 3. Before participants arrive
