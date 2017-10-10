@@ -15,7 +15,7 @@ These are very precise running procedures for using the RPS system to run subjec
 3. Log on to the computers. user: collect pass: collabor812534? 
 4. Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 5. The red dot helps you centre the eye tracker, but always use the measuring tape to ensure that the distance from the eye tracker to the base of the monitor is consistent with what's in the the configuration file. This should *never* change within a single experiment.
-6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
+6. The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.  , NEVER ADJUST THE EYE TRACKERS.
 7. Be sure that every booth's lights are on and pushed up to max.
 
 ### 3. Before participants arrive
@@ -54,7 +54,7 @@ These are very precise running procedures for using the RPS system to run subjec
 `I'm about to calibrate the eye tracker so that it can tell where you are looking. Once the calibration is finished, it is going to be very important for you to keep your head and body still in order to maintain the calibration. You will see a red dot with a blue centre moving around the screen. Please keep your head still, but follow the little red dot around with your eyes.`
 
 
-6. Ask the participant to press the "2" button on the gamepad to close the "gaze check" window and start the calibration. A 5-point calibration will take place. A window will open with the calibration results: determine their quality.  The Matlab window will ask if you want to accept the calibration.  If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return.  In case of multiple failures, adjust seating height/position first, then the eyetracker's tilt only if absolutely necessary (be sure to double-check 60cm screen-to-eye distance if changes are made).  Once you have typed 'y', Matlab will ask for the subject number.
+6. Ask the participant to press the "2" button on the gamepad to close the "gaze check" window and start the calibration. A 5-point calibration will take place. A window will open with the calibration results: determine their quality.  The Matlab window will ask if you want to accept the calibration.  If the calibration looks good, type 'y' and then Return. If the calibration is bad, type 'n', press Return, then specify that number of points to recalibrate and hit Return.  In case of multiple complete failures to calibrate with a participant wearing glasses, ask whether the glasses are for long-distance viewing or reading (or both).  If the participant can comfortably read without their glasses (ask them if it will cause discomfort), it is acceptable AS A LAST RESORT to remove their glasses for the experiment (make a note on the sign-in sheet about the calibration difficulties and your solution).  **This should not happen more than about once per thirty participants**  Once you have typed 'y', Matlab will ask for the subject number.
 
 
 ### 5a. Gaze Quality coding (Calibration examples)
