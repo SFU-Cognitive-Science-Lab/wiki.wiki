@@ -4,6 +4,8 @@ Key details: gives the potential applicant an overview of what we do in the lab,
 
 Feel free to personalize this template as you feel necessary, but be sure not to remove any essential details
 
+> SUBJECT: SFU Cognitive Science Lab Application
+> 
 > ​​​​​Hello there,
 >
 > You're receiving this email because you showed interest learning more about the SFU Cognitive Science Lab.
