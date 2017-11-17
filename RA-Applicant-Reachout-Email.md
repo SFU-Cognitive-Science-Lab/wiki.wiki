@@ -15,7 +15,7 @@ relationship affects expert performance in a wide range of activities, from in-l
 as the Real-time Strategy game, StarCraft 2. Our approach is multidisciplinary, and our team is comprised of people 
 from numerous faculties, including Psychology, Philosophy, Computer Science, Linguistics, Health Science, as well as Cognitive Science)
 >
-> As this is a teaching lab, research assistants are encouraged to take part in as many aspects of the research process. Research assistants collaborate with graduate students to design experiments, analyze data, and interpret results. All members of the lab will be involved in the drafting of manuscripts, the writing of computer code, reviewing and verifying the code of others, and presenting lab research findings at scientific conferences. Ultimately, we are looking for people who exhibit the growth mindset, and are comfortable being in charge of their own learning process, and are unafraid to challenge themselves to learn skills outside of their domain. 
+> As this is a teaching lab, research assistants are encouraged to take part many aspects of the research process. Research assistants collaborate with graduate students to design experiments, analyze data, and interpret results. All members of the lab will be involved in the drafting of manuscripts, the writing of computer code, reviewing and verifying the code of others, and presenting lab research findings at scientific conferences. Ultimately, we are looking for people who exhibit the growth mindset, and are comfortable being in charge of their own learning process, and are unafraid to challenge themselves to learn skills outside of their domain. 
 >
 > If this sounds like you, we'd love to hear more from you!
 >
