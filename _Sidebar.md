@@ -11,15 +11,17 @@
 
 #### Supplementary Pages
 
+[[Troubleshooting the GitHub Wiki]]
+
 [[Lab Maintenance]]
 
 [[LabPrinting]]
 
 [[LabWireless]]
 
-[[User Pages]]
+[[Recruitment Onboarding Management and Resource Page]]
 
-[[Troubleshooting the GitHub Wiki]]
+[[User Pages]]
 
 [[Matlab Tips]]
 
