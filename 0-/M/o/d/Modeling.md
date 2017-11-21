@@ -12,10 +12,12 @@
  - http://akosiorek.github.io/ml/2017/10/14/visual-attention.html - one take on "attentional networks".  
  - https://www.reddit.com/r/MachineLearning/comments/7dk945/n_a_user_friendly_editor_based_on_tensorflow_ai/ - "AI blocks" with TensorFlow.  
  - https://github.com/jiajunwu/3dinn - interpreting depth of features from 2d images.  
+ - https://www.reddit.com/r/MachineLearning/comments/7bz5x9/d_eli5_capsule_networks_how_are_they_unique_and/ - What are capsule networks?  
 
 ## Reading/tutorials  
-
+ - http://varianceexplained.org/r/empirical_bayes_baseball/ - "understanding empirical Bayes estimation"  
  - https://www.reddit.com/r/MachineLearning/comments/7dd45h/d_a_cookbook_for_machine_learning_a_list_of_ml/ - common ML transformations.  
  - https://distill.pub/2017/feature-visualization/ - visualizing features of neural networks.  
+   - https://dashee87.github.io/data%20science/deep%20learning/visualising-activation-functions-in-neural-networks/ - visualizing different squashing functions.  
  - http://www.ai-junkie.com/ann/som/som1.html - in depth explanation of self-organizing maps.  
  - http://blog.otoro.net/2017/10/29/visual-evolution-strategies/ - visualizing evolutionary fitting algorithms.  
