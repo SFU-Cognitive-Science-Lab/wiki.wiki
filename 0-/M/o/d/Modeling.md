@@ -13,8 +13,14 @@
  - https://www.reddit.com/r/MachineLearning/comments/7dk945/n_a_user_friendly_editor_based_on_tensorflow_ai/ - "AI blocks" with TensorFlow.  
  - https://github.com/jiajunwu/3dinn - interpreting depth of features from 2d images.  
  - https://www.reddit.com/r/MachineLearning/comments/7bz5x9/d_eli5_capsule_networks_how_are_they_unique_and/ - What are capsule networks?  
+ - https://github.com/donnemartin/data-science-ipython-notebooks  
+ - https://github.com/nlintz/TensorFlow-Tutorials
+
+### Modeling mouse movements  
+ - https://github.com/Peter92/MouseTrack
 
 ## Reading/tutorials  
+ - https://github.com/sbrugman/deep-learning-papers  
  - https://developers.google.com/machine-learning/glossary/ - ML glossary of terms.  
  - http://varianceexplained.org/r/empirical_bayes_baseball/ - "understanding empirical Bayes estimation"  
  - https://www.reddit.com/r/MachineLearning/comments/7dd45h/d_a_cookbook_for_machine_learning_a_list_of_ml/ - common ML transformations.  
