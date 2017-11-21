@@ -1,10 +1,21 @@
-As you go about using this wiki, you may come across a number of issues, or have some questions about how to create pages. This page will seek to provide possible solutions to frequently encountered problems.
+# Git repository management and SVN transfer  
 
-### Markdown help:
+## Privacy  
+ - https://24ways.org/2013/keeping-parts-of-your-codebase-private-on-github/ - public/private git trade-offs.  
 
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+## Branches, subtrees or sub-modules?  
+ - https://gist.github.com/kvnsmth/4688345  
 
-### Problem: Broken Links (Red text Appears)
+## Sub-module of a Mercurial repository?  
+ - example: https://bitbucket.org/sschneegans/cosivina/  
+   - solution: https://stackoverflow.com/questions/9067283/is-there-a-way-to-use-a-mercurial-repository-as-git-submodule - git-hg  
+
+## Large files, binaries  
+ - https://github.com/git-lfs/git-lfs/wiki/Tutorial - git-lfs  
+
+## Troubleshooting    
+
+### Broken Links (Red text Appears)
 For the most part, a broken link will be the result of an oversight having been made during the transfer from our old domain to GitHub. In other cases, the broken link has been carried over from where it was broken previously.
 
 Possible Solution: Check if the page being linked to actually exists and correct the link accordingly.
