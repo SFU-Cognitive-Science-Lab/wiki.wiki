@@ -15,6 +15,7 @@
  - https://www.reddit.com/r/MachineLearning/comments/7bz5x9/d_eli5_capsule_networks_how_are_they_unique_and/ - What are capsule networks?  
 
 ## Reading/tutorials  
+ - https://developers.google.com/machine-learning/glossary/ - ML glossary of terms.  
  - http://varianceexplained.org/r/empirical_bayes_baseball/ - "understanding empirical Bayes estimation"  
  - https://www.reddit.com/r/MachineLearning/comments/7dd45h/d_a_cookbook_for_machine_learning_a_list_of_ml/ - common ML transformations.  
  - https://distill.pub/2017/feature-visualization/ - visualizing features of neural networks.  
