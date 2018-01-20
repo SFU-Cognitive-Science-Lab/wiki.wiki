@@ -1,6 +1,3 @@
-# **ArtView Progess Record**
-
-***
 ## **Specifications**
 
 * Sitting Distance: 60cm eye-to-screen
@@ -9,22 +6,15 @@
 * Conditions/Randomization: Only one condition containing all images; RandPerm not a true randomizer (see 'Concerns').
 
 ## **Running History**
-Fall 2016
+Fall 2016 (ArtViewPilot)
 * ~45 participants
 * Session takes ~45min
 
+Fall 2017 (ArtView)
+* ~30 participants
+* Session takes ~40min
+
 ***
-
-## **Current Goals**
-
-1. Have ArtViewHeatMap.m and others verified.
-
-2. Determine appropriate radius-based measure to check for center bias to each image.
-
-X. Upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
-
-X2. Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
-
 ## **Programs**
 
 ArtViewPilot.m - Main experiment file, used when participants ran the experiment.
@@ -39,7 +29,7 @@ heatMapWrapper - calls salienceVSObserved and its sub-parts to draw the first or
 
 fixLvlToTrialLvl (WIP) - Being developed so the image a participant was viewing can be known at any point.
 
-ArtViewScreenshotter (WIP) - A reduced version of ArtView that skips calibration and the fixation cross phase: on record because it was used to produce the 1680 x 1050 images to feed into salienceVSObserved (so mapped images match what participants saw).
+ArtViewScreenshotter - A reduced version of ArtView (previously of ArtViewPilot) that skips calibration and the fixation cross phase: on record because it was used to produce the 1680 x 1050 images to feed into salienceVSObserved (so mapped images match what participants saw).
 
 ## **Poster References (Links):**
 **Round 1:**
@@ -73,7 +63,7 @@ June 2017 (Object-based center bias, early-late differences, salience models and
 
 *Since Running*
 
-* In the Sequel Pro 'experiments' database, the TrialNumber column of TrialLvl was changed to 'TrialID' for compatibility with other scripts.  This is why the output instructions in ArtViewPilot.m doesn't match the uploaded tables.
+* In the Sequel Pro 'experiments' database, the TrialNumber column of TrialLvl was changed to 'TrialID' for compatibility with other scripts.  This is why the output instructions in ArtViewPilot.m don't match the uploaded tables.
 
 **Concerns**
 
@@ -112,3 +102,10 @@ http://www.allcreativeliving.com/wp-content/uploads/2016/02/Handbook-of-Art-Ther
 
 _Art and Brain Disorder_
 http://www.radiolab.org/story/unraveling-bolero_podmash/
+
+## **Old Notes**:
+*Determine appropriate radius-based measure to check for center bias to each image.
+
+*Upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
+
+*Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
