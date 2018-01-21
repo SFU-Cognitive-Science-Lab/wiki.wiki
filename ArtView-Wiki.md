@@ -4,6 +4,8 @@
 * Screen Resolution: 1650x1050px (Width by Height)
 * Image Dimensions: Various; never stretched, presented on pure black background at actual size.
 * Conditions/Randomization: Only one condition containing all images; RandPerm not a true randomizer (see 'Concerns').
+* Response Device: Logitech Dual Action G-UF13a gamepad
+* Eyetracker Model: Tobii X120
 
 ## **Running History**
 Fall 2016 (ArtViewPilot)
@@ -109,3 +111,5 @@ http://www.radiolab.org/story/unraveling-bolero_podmash/
 *Upload Running Form images from comp + display on this page (http://mikehadlow.blogspot.ca/2014/03/how-to-add-images-to-github-wiki.html; impossible without uploading to the 'whole git' =()
 
 *Use 'by participant' mod to salienceVsObserved.  Use fixLvlToTrialLvl for more in-depth, image-by-image analyses(?).
+
+*According to Screendim (Psychophysics toolbox), [0,0] is the top-left of the screen; screenDim(1,1,1680,1050).  Tobii manual also suggests 0,0 is top left.
