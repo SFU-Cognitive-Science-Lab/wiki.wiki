@@ -11,7 +11,7 @@
 Fall 2016 (ArtViewPilot)
 * ~45 participants
 * Session takes ~45min
-* Note: duplicate subject names; subj22 was input as '21' during the run - gazedata and other file contents edited to be '22'.
+* Note: duplicate subject names; subj22 was input as '821' during the run - gazedata and other file contents edited to be '822'.
 
 Fall 2017 (ArtView)
 * ~30 participants
