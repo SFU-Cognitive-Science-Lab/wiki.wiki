@@ -1,7 +1,7 @@
 ## [[Home]]
 
 #### Main Research Pages
-[[ContactInformation]]
+[[Contact-Information]]
 
 [[BlairResearchPage]]
 
