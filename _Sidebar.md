@@ -1,6 +1,8 @@
 ## [[Home]]
 
 #### Main Research Pages
+[[ContactInformation]]
+
 [[BlairResearchPage]]
 
 [[SubjectRunningProcedures]]
