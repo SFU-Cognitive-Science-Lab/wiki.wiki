@@ -33,7 +33,7 @@
 * Anita Wang (Jan 2014-Aug 2014)
 * Jeremy Hartmann (2014) PhD CS Waterloo
 * Shawn Dhawan (2014)
- * Thomas Ho (2014)
+* Thomas Ho (2014)
 * Victor Siu (Feb 2013-May 2014)
 * Nicole Gieraths (Feb 2014-March 2014) went back to Germany (U Bonn)
 * Beau Wallbridge (Jan 2013-May 2013) grad student experimental psych SFU
