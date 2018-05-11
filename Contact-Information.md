@@ -38,7 +38,8 @@
 * Nicole Gieraths (Feb 2014-March 2014) went back to Germany (U Bonn)
 * Beau Wallbridge (Jan 2013-May 2013) grad student experimental psych SFU
 * Adam Thompson (May 2013-Dec 2013) VR game dev (LADDER)
-* Leo Long (May 2013-Dec 2013) Borealis AI * Cory Stevens (June 2013-Dec 2013)
+* Leo Long (May 2013-Dec 2013) Borealis AI 
+* Cory Stevens (June 2013-Dec 2013)
 * Daniel McVeigh (Jan 2013-Feb 2013)
 
 * Erica Mulder () thoughtexchange
