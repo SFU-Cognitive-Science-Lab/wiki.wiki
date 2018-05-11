@@ -44,7 +44,7 @@
 * Erica Mulder () thoughtexchange
 * Ruth Jen (Jan 2012-) graduated
 * Adam Bignell () co-op
-* Katerina Stepanova cat.step.ru@gmail.com (Jan 2013-) iSpace lab SIAT (MA)
+* Katerina Stepanova (Jan 2013-) iSpace lab SIAT (MA)
 * Huan Wang (Jan 2013-)
 * Ekaterina Piskunov (May 2014-)
 * Joy McLeod (Dec 2014-)
