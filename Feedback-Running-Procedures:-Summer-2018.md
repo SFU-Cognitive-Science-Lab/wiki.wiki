@@ -1,7 +1,7 @@
 # Subject Running Procedures
 These are very precise running procedures for using the RPS system to run subjects. If you need help using the RPS system, there are detailed instructions [here](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/Using-RPS)
 
-##1. General Starting Instructions
+## 1. General Starting Instructions
 
 There should be a hard copy of the instructions at the running station, either on the desk, or up behind it with the paper running logs.
 
@@ -9,7 +9,7 @@ Make sure you have a laptop (or phone, but laptop is probably better). Your defa
 
 Expect as many subjects as allowed for with 3 eye trackers running at any given time. Each subject comes in staggered by 5 minutes. i.e. 8:00, 8:05, 8:10, 9:00, 9:05, 9:10 ---> 4:00, 4:05, 4:10
 
-###2. Are you the first person to run subjects today?
+## 2. Are you the first person to run subjects today?
 
 Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 
@@ -25,13 +25,13 @@ The eye trackers' angles should never change within an experiment (and ideally s
 
 Make sure there are enough consent forms, debrief forms, and RPS receipts at the running station.
 
-###3. Before participants arrive
+## 3. Before participants arrive
 
 Get your subject numbers handy from the log.
 
 Put on a lab coat and assume your most professorial demeanour. Wear a science hat if you must.
 
-###4. Welcome the participant
+## 4. Welcome the participant
 
 THANK the participant first and foremost:
 
@@ -50,7 +50,7 @@ While they are looking at the informed consent form, write down the participant'
 TAKE NOTE OF the "Exp" column of the running log!!
 
 
-###5. Seating and calibrating the participant
+## 5. Seating and calibrating the participant
 
 Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time.
 
@@ -70,7 +70,7 @@ Once the participant is ready press "Start" to begin the calibration.
 
 Once the participant has finished, Clearview will  show you the calibration for you to decide whether to accept it. If the calibration is bad (Clearview wasn't able to find a point, or the points seem to be off), run the calibration again. If Clearview's only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number.
 
-###6. After calibration
+## 6. After calibration
 
 As soon as the calibration is finished, talk to the participant about the importance of sitting still:
 
@@ -92,7 +92,7 @@ Hand them the game controller:
 
 >Please use this game controller to make your responses in the experiment. The instructions will talk you through how to use that too. Any questions? Thank you.
 
-##7. General while-the-participant-is-in-the-booth instructions
+## 7. General while-the-participant-is-in-the-booth instructions
 
 Ensure the participant's running room door is shut tight.
 
@@ -104,7 +104,7 @@ Give the participant his or her credit on the RPS system. While doing this, fill
 
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
 
-##8. General closing instructions
+## 8. General closing instructions
 
 If you have not done so already, ask the participant if they are wearing contacts.
 
@@ -114,7 +114,7 @@ Ask them if they have any questions about the experiment or our research. We wan
 
 Update the log with information such as how long it took them -- don't forget your initials!
 
-###9. Are you the last person to run subjects today?
+## 9. Are you the last person to run subjects today?
 
 Unplug the eyetrackers and turn off the lights in each box.
 
