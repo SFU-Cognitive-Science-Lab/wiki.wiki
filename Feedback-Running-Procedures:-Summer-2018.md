@@ -5,7 +5,7 @@ These are very precise running procedures for using the RPS system to run subjec
 
 There should be a hard copy of the instructions at the running station, either on the desk, or up behind it with the paper running logs.
 
-Make sure you have a laptop (or phone, but laptop is probably better). Your default tabs should be: this page, RPS Login, and the [running log](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/FB-Summer-2018-Running-Log). You will need to log in to view the pages.
+Make sure you have a laptop (or phone, but laptop is probably better). Your default tabs should be: this page, [RPS Login](https://www.psyc.sfu.ca/rps/res/res_login.htm), and the [running log](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/FB-Summer-2018-Running-Log). You will need to log in to view the pages.
 
 Expect as many subjects as allowed for with 3 eye trackers running at any given time. Each subject comes in staggered by 5 minutes. i.e. 8:00, 8:05, 8:10, 9:00, 9:05, 9:10 ---> 4:00, 4:05, 4:10
 
