@@ -4,6 +4,7 @@
 * status (ongoing? on hold? super old?)
 * important measures and/or columns in SQL table (name & description)
 * publication (if applicable)
+* anything else of note
 
 
 ## Category Learning
