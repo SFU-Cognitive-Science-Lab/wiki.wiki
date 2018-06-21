@@ -1,26 +1,9 @@
-
-
-## StarCraft
-
-### StarSequence
-
-
-### TLO
-
-
-### Tw00
-
-
-### BFL
-
-
-### StarTrak/Skillcraft
-
-
-### StarChat
-
-
-### StarChron
+## TEMPLATE:
+* quick description (eg. category structure, stimuli)
+* main manipulation
+* status (ongoing? on hold? super old?)
+* important measures and/or columns in SQL table (name & description)
+* publication (if applicable)
 
 
 ## Category Learning
@@ -92,6 +75,30 @@
 
 
 ### SSHRC_IF
+
+
+
+## StarCraft
+
+### StarSequence
+
+
+### TLO
+
+
+### Tw00
+
+
+### BFL
+
+
+### StarTrak/Skillcraft
+
+
+### StarChat
+
+
+### StarChron
 
 
 
