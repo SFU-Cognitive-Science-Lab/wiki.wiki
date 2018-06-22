@@ -19,12 +19,13 @@
 
 
 ### asset
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
+* ET3 category structure (feature relevance depends on f1 value), 4 categories
+* (no manipulation?)
+* status: old
+* important measures and/or columns in SQL table:
+* * Strength of Temporal Pattern (STP)
+* * 
+* McColeman 2014 (exp. 8), Chen et al. 2013 (exp. 1??)
 
 
 ### caki
