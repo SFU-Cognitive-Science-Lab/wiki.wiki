@@ -9,6 +9,8 @@
 
 ## Category Learning
 
+### general category learning measures/variables
+
 ### 5 to 1
 * quick description (eg. category structure, stimuli)
 * main manipulation
@@ -23,8 +25,8 @@
 * (no manipulation?)
 * status: old
 * important measures and/or columns in SQL table:
-* * Strength of Temporal Pattern (STP)
-* * 
+  * Strength of Temporal Pattern (STP): has to do with when (within a single trial) people look at which features
+  * 
 * McColeman 2014 (exp. 8), Chen et al. 2013 (exp. 1??)
 
 
@@ -268,7 +270,7 @@
 ### StarChat
 * quick description (eg. category structure, stimuli)
 * main manipulation
-* status (ongoing? on hold? super old?)
+* status: old (I think?)
 * important measures and/or columns in SQL table (name & description)
 * publication (if applicable)
 * anything else of note
@@ -287,18 +289,12 @@
 ## Other 
 
 ### ArtView
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
+* free viewing of art in front of an eyetracker. was originally a collaboration with an art history professor
+* status: on hold
 
 
 ### Tempus/LAG-1
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
+* probably talk to Jordan if you need or want to know more about this 
+* model of attention (eye movements) and category learning  (LAG-1 = **L**earning, **A**ttention, **G**aze)
+* status: ongoing
+* Barnes et al. (in press)
