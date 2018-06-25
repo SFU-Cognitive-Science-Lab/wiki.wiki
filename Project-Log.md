@@ -10,14 +10,10 @@
 ## Category Learning
 
 ### general category learning measures/variables
-
-### 5 to 1
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
+* learning criterion is the number of trials in a row a participant needs to get right for us to consider them a learner
+* CP = criterion point. it is the number of the first of the x in a row, where x is the learning criterion. non-learners are generally assigned a CP of 0
+* LP = learning point. similar to CP, but separated out by category. so we can determine on which trial they have learned each individual category.
+* EP = exposure point. separated out by category (like LP), but instead of trial number, it is the number of trials of that particular category that the participant has encountered at the point that they've learned the category.
 
 
 ### asset
@@ -26,35 +22,14 @@
 * status: old
 * important measures and/or columns in SQL table:
   * Strength of Temporal Pattern (STP): has to do with when (within a single trial) people look at which features
-  * 
 * McColeman 2014 (exp. 8), Chen et al. 2013 (exp. 1??)
 
 
-### caki
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
-
-
-### candles
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
-
-
 ### CaRS
-* quick description (eg. category structure, stimuli)
+* two categorty structure (I think). looked at knowledge transfer. trained participants on a set of changing features
 * main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
+* status: old
 * publication (if applicable)
-* anything else of note
 
 
 ### CaTS
@@ -153,7 +128,7 @@
 * status (ongoing? on hold? super old?)
 * important measures and/or columns in SQL table (name & description)
 * publication (if applicable)
-* anything else of note
+* same thing as 5 to 1
 
 
 ### Hover
@@ -211,12 +186,13 @@
 
 
 ### SSHRC_IF
-* quick description (eg. category structure, stimuli)
-* main manipulation
-* status (ongoing? on hold? super old?)
-* important measures and/or columns in SQL table (name & description)
-* publication (if applicable)
-* anything else of note
+* simple category structure (one feature is always irrelevant). looks at category learning with imperfect feedback
+* people get accurate feedback 100%, 87.5%, or 62.5% of the time
+* status: old
+* important measures:
+  * participant estimate: participants were asked at the end of the experiment how accurate they thought the feedback was (basically, asked to estimate which condition they were in)
+  * Response Congruency = ?
+* McColeman et al. 2014 (exp. 1), McColeman, Ancell, & Blair 2011
 
 
 
@@ -298,3 +274,19 @@
 * model of attention (eye movements) and category learning  (LAG-1 = **L**earning, **A**ttention, **G**aze)
 * status: ongoing
 * Barnes et al. (in press)
+
+### caki
+* quick description (eg. category structure, stimuli)
+* main manipulation
+* status (ongoing? on hold? super old?)
+* important measures and/or columns in SQL table (name & description)
+* publication (if applicable)
+* anything else of note
+
+### candles
+* quick description (eg. category structure, stimuli)
+* main manipulation
+* status (ongoing? on hold? super old?)
+* important measures and/or columns in SQL table (name & description)
+* publication (if applicable)
+* anything else of note
