@@ -74,7 +74,7 @@ Once the participant has finished, Clearview will  show you the calibration for 
 
 As soon as the calibration is finished, talk to the participant about the importance of sitting still:
 
-The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.
+> The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.
 
 Talk to the participant about the importance of being a good participant:
 
