@@ -16,9 +16,24 @@ Subject numbers start at 5200.
 
 ## LOG
 
-### 06/25/18
+### 07/03/18
 
-### 06/26/18
+### 07/04/18
 
-(will add actual dates once we figure out when we're running -Kat)
+### 07/05/18
+
+### 07/06/18
+
+### 07/09/18
+
+### 07/10/18
+
+### 07/11/18
+
+### 07/12/18
+
+### 07/13/18
+
+
+
 
