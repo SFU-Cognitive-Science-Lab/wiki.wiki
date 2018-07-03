@@ -19,7 +19,7 @@ Subject numbers start at 5200.
 ### 07/03/18
 * 5200 FB2 3 G M 60 KD had to move further back than 60 cm to register eyes on eye tracker
 * 5201 FB2 3 G F 56 KD 
-* 5202 FB2 7 N M 0 KD couldn't open fb2 on the computer in booth 7 or 9, working on fixing it
+* 5202 FB2 7 N M 0 KD couldn't open fb2 on the computer in booth 7 or 9, working on fixing it **FIXED -KD**
 * 5203 FB2 3 G F 39 KD 
 
 ### 07/04/18
