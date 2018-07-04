@@ -19,13 +19,17 @@ Subject numbers start at 5200.
 ### 07/03/18
 * 5200 FB2 3 G M 60 KD had to move further back than 60 cm to register eyes on eye tracker
 * 5201 FB2 3 G F 56 KD 
-* 5202 FB2 7 N M 0 KD couldn't open fb2 on the computer in booth 7 or 9, working on fixing it **FIXED -KD**
+* 5202 FB2 7 N M 12 KD couldn't open fb2 on the computer in booth 7 or 9, working on fixing it **FIXED -KD**
 * 5203 FB2 3 G F 39 KD 
 
 ### 07/04/18
 * 5204 FB2 3 N F 60 KD didn't get through all trials
 * 5205 FB2 7 N F 24 KD eyetracker crashed (sigh)
-* 
+* 5206 FB3 3 N F 38 KD eyetracker crash (ugh) but still got through a decent number of trials I think
+* 5207 FB2 7 N M 41 KD 
+* 5208 FB3 9 G F 60 KD didn't get through all trials
+* 5209 FB2 7 N F 36 KD
+* 5210 FB3 3 N M 60 KD didn't get through all trials
 
 ### 07/05/18
 
