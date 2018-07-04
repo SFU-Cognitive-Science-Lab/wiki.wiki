@@ -23,6 +23,9 @@ Subject numbers start at 5200.
 * 5203 FB2 3 G F 39 KD 
 
 ### 07/04/18
+* 5204 FB2 3 N F 60 KD didn't get through all trials
+* 5205 FB2 7 N F 24 KD eyetracker crashed (sigh)
+* 
 
 ### 07/05/18
 
