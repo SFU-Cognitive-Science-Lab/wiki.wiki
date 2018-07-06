@@ -38,6 +38,9 @@ Subject numbers start at 5200.
 * 5214 FB2 9 N F 60 NB didn't get through all trials
 
 ### 07/06/18
+* 5215 FB3 3 G M 39 KD
+* 5216 FB3 9 N M 60 KD didn't get through all trials
+* 5217 FB2 7 G M 45 KD
 
 ### 07/09/18
 
