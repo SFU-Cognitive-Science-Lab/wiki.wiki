@@ -43,6 +43,13 @@ Subject numbers start at 5200.
 * 5217 FB2 7 G M 45 KD
 
 ### 07/09/18
+* 5218 FB3 3 N M 50 KD got tired and left
+* 5219 FB3 3 N F 46 KD  
+* 5220 FB2 7 G F 60 KD calibration issues, didn't get through all trials
+* 5221 FB2 9 G F 39 KD
+* 5222 FB2 3 N F 60 KD didn't get through all trials
+* 5223 FB2 9 G M 49 KD
+* 5224 FB3 3 N M 60 KD didn't get through all trials
 
 ### 07/10/18
 
