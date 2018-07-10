@@ -52,7 +52,13 @@ Subject numbers start at 5200.
 * 5224 FB3 3 N M 60 KD didn't get through all trials
 
 ### 07/10/18
-
+* 5225 FB2 3 G F 33 YC moved around a lot，head moves，door opened
+* 5226 FB2 7 N M 56 YC door opened half way，eye tracker crashed 4 mins before an hour
+* 5227 FB2 3 G F 37 YC
+* 5228 FB2 9 G M 60 YC did not finish
+* 5229 FB2 3 G M 59 YC
+* 5230 FB2 9 G F 37 YC how to category，eye tracker crashed
+* 5231 FB2 7 N F
 ### 07/11/18
 
 ### 07/12/18
