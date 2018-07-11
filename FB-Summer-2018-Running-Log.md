@@ -62,6 +62,14 @@ Subject numbers start at 5200.
 * 5232 FB3 3 G M 60 KD didn't get through all trials
 
 ### 07/11/18
+* 5233 FB3 9 N F 42 NB eye tracker crashed
+* 5234 FB2 9 C F 47 NB DNF neck pain
+* 5235 FB2 7 C F 34 NB
+* 5236 FB3 3 N F 60 NB/KD DNF
+* 5237 FB2 9 N M 38 NB
+* 5238 FB2 7 G F 59 NB DNF headache
+* 5239 FB2 3 N M 21 NB/KD experiment crashed
+* 5240 FB2 9 G F 55 NB eye tracker crashed
 
 ### 07/12/18
 
