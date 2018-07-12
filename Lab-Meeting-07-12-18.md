@@ -5,21 +5,21 @@ go back and review each of these scripts again, make sure we are plotting what w
 
 ## NEEDS TO BE DONE ASAP
 
-* PAC--rollin pacDurationMediansAnalysis.r
+* PAC--rollin pacDurationMediansAnalysis.r []
 
-* fix rate--robin FixationRateAnalysis.r
+* fix rate--robin FixationRateAnalysis.r []
 
-* saccade amplitude--cal saccadeAmplitude.r 
+* saccade amplitude--cal saccadeAmplitude.r []
 
-* FAL--alex FALAnalysis.r
+* FAL--alex FALAnalysis.r []
 
-* BAL--joe betweenActionLatencyAnalysis.r
+* BAL--joe betweenActionLatencyAnalysis.r []
 
-* NVC--yue NVCANalysis.r
+* NVC--yue NVCANalysis.r []
 
-* O/S--kat offScreenProduction.r
+* O/S--kat offScreenProduction.r [X]
 
-* map/HK--ximin & ruilin mapAbilitiesAnalysis.r
+* map/HK--ximin & ruilin mapAbilitiesAnalysis.r []
 
 ## outline of the process
 * check units!! (timestamp vs milliseconds)
