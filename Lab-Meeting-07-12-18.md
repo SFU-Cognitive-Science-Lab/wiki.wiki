@@ -17,7 +17,7 @@ go back and review each of these scripts again, make sure we are plotting what w
 
 * NVC--yue NVCANalysis.r []
 
-* O/S--kat offScreenProduction.r [X]
+* O/S--kat offScreenProduction.r [ X ]
 
 * map/HK--ximin & ruilin mapAbilitiesAnalysis.r []
 
