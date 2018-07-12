@@ -1,9 +1,9 @@
-## Lab Meeting July 12
+# Lab Meeting July 12
 
 (see DigitEyes/analyses)
 go back and review each of these scripts again, make sure we are plotting what we say we are
 
-# NEEDS TO BE DONE ASAP
+## NEEDS TO BE DONE ASAP
 
 *PAC--rollin pacDurationMediansAnalysis.r
 
@@ -21,7 +21,8 @@ go back and review each of these scripts again, make sure we are plotting what w
 
 *map/HK--ximin & ruilin mapAbilitiesAnalysis.r
 
-units!! (check timestamp vs milliseconds)
+## outline of the process
+* check units!! (timestamp vs milliseconds)
 
 *start with R script, work backwards
 
