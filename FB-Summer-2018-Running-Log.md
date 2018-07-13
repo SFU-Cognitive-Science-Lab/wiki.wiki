@@ -72,9 +72,17 @@ Subject numbers start at 5200.
 * 5240 FB2 9 G F 55 NB eye tracker crashed
 
 ### 07/12/18
+* 5241 FB2 3 G F 42 RB
+* 5242 FB2 3 N F 65 RB DNF
 
 ### 07/13/18
-
+* 5243 FB2 9 G M 36 YC ask how
+* 5244 FB2 3 G F 61 YC ask how + calibration + DNF time up
+* 5245 FB3 7 N M 53 YC ask how
+* 5246 FB2 9 N F    YC
+* 5247 FB2 7 G M    YC ask how at 2nd block
+* 5248 FB3 3 G M    YC 
+* 5249 FB3
 
 
 
