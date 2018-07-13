@@ -77,7 +77,7 @@ Subject numbers start at 5200.
 
 ### 07/13/18
 * 5243 FB2 9 G M 36 YC ask how
-* 5244 FB2 3 G F 61 YC ask how + calibration + DNF time up
+* 5244 FB2 3 C F 61 YC ask how + calibration + DNF time up
 * 5245 FB3 7 N M 53 YC ask how
 * 5246 FB2 9 N F 65 YC DNF cos time out 
 * 5247 FB2 7 G M 57 YC ask how at 2nd block
