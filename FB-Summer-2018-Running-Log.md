@@ -83,6 +83,7 @@ Subject numbers start at 5200.
 * 5247 FB2 7 G M 57 YC ask how at 2nd block
 * 5248 FB3 3 G M 62 YC DNF cos time out
 * **5249(5248) FB3 7 G M 47 YC I gave him a wrong subject # as 5248 but they are in different booth+ DNF eye straining**
+* 5250 FB2 9 G F YC Calibration eyes not find
 
 
 
