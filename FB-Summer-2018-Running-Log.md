@@ -88,6 +88,15 @@ Subject numbers start at 5200.
 ### 07/16/18
 * 5251 FB2 3 N M 40 KD
 * 5252 FB3 9 G F 60 KD dnf
+* 5253 FB2 3 N F 30 KD 
+* 5254 FB2 7 N M 59 KD eyetracker crash at very end
+* 5255 FB2 9 C F 45 KD 
+* 5256 FB3 3 N F 56 KD eyetracker crash
+* 5257 FB2 9 C M 32 KD
+* 5258 FB2 7 C F 
+* 5259 FB3 3 G F 43 KD
+* 5260 FB2 7 G F 60 KD DNF
+* 5261 FB3 9 G M 33 KD
 
 ### 07/17/18
 
