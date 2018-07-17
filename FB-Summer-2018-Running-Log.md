@@ -104,7 +104,9 @@ Subject numbers start at 5200.
 * 5264 FB2 9 N M 60 YC DNF time's up
 * 5265 FB2 7 C F 38 YC 
 * 5266 FB3 3 N F 26 YC DNF eye discomfort
-* 5267 FB2 9 G F    YC eye-tracker crashed 1st time & ask how
+* 5267 FB2 9 G F 36 YC eye-tracker crashed 1st time & ask how
+* 5268 FB2 3 G M 49 KD was actually super interested in the experiment! yay science!!
+* 5269 FB3 7 N F 36 KD 
 
 ### 07/18/18
 
