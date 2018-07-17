@@ -99,8 +99,12 @@ Subject numbers start at 5200.
 * 5261 FB3 9 G M 33 KD
 
 ### 07/17/18
-* 5262 FB2 3 N F     YC I gave her instruction in Chinese
-
+* 5262 FB2 3 N F 67 YC I gave her instruction in Chinese + DNF time's up
+* 5263 FB2 7 C F 27 YC
+* 5264 FB2 9 N M 60 YC DNF time's up
+* 5265 FB2 7 C F 38 YC 
+* 5266 FB3 3 N F 26 YC DNF eye discomfort
+* 5267 FB2 9 G F    YC eye-tracker crashed 1st time & ask how
 
 ### 07/18/18
 
