@@ -99,6 +99,7 @@ Subject numbers start at 5200.
 * 5261 FB3 9 G M 33 KD
 
 ### 07/17/18
+* 5262 FB2 3 N F     YC I gave her instruction in Chinese
 
 
 ### 07/18/18
