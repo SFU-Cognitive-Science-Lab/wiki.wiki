@@ -93,7 +93,7 @@ Subject numbers start at 5200.
 * 5255 FB2 9 C F 45 KD 
 * 5256 FB3 3 N F 56 KD eyetracker crash
 * 5257 FB2 9 C M 32 KD
-* 5258 FB2 7 C F 
+* 5258 FB2 7 C F 60 KD DNF
 * 5259 FB3 3 G F 43 KD
 * 5260 FB2 7 G F 60 KD DNF
 * 5261 FB3 9 G M 33 KD
@@ -109,6 +109,19 @@ Subject numbers start at 5200.
 * 5269 FB3 7 N F 36 KD 
 
 ### 07/18/18
+* 5270 FB2 3 G M 60 KD DNF
+* 5271 FB3 7 N M 45 KD possibly calibration issues
+* 5272 FB2 3 G M 60 KD DNF
+* 5273 FB2 7 N M 32 KD
+* 5274 FB3 9 G F 60 KD DNF
+* 5275 FB2 7 G F 48 KD 
+* 5276 FB2 3 N M 60 KD DNF
+* 5277 FB3 9 N F 38 KD experiment crashed (?). apparently pressed space to go on to next trial and experiment closed.
+* 5278 FB2 7 C M 50 KD eye strain
+* 5279 FB2 3 N F 34 KD
+* 5280 FB2 3 G F [] KD so I couldn't calibrate with her glasses on (it wouldn't even let me finish the calibration). I calibrated with her glasses off and then got her to put them back on for the experiment (sketchy, I know, but she needs them to complete it). also DNF|
+* 5281 FB3 7 N M 43 KD
+* 5282 FB2 9 G M 
 
 
 
