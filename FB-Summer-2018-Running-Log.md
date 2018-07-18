@@ -121,7 +121,8 @@ Subject numbers start at 5200.
 * 5279 FB2 3 N F 34 KD
 * 5280 FB2 3 G F [] KD so I couldn't calibrate with her glasses on (it wouldn't even let me finish the calibration). I calibrated with her glasses off and then got her to put them back on for the experiment (sketchy, I know, but she needs them to complete it). also DNF|
 * 5281 FB3 7 N M 43 KD
-* 5282 FB2 9 G M 
+* 5282 FB2 9 G M 60 KD DNF
+* 5283 FB2 3 N M 44 KD
 
 
 
