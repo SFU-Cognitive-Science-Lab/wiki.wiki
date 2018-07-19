@@ -119,7 +119,7 @@ Subject numbers start at 5200.
 * 5277 FB3 9 N F 38 KD experiment crashed (?). apparently pressed space to go on to next trial and experiment closed.
 * 5278 FB2 7 C M 50 KD eye strain
 * 5279 FB2 3 N F 34 KD
-* 5280 FB2 3 G F [] KD so I couldn't calibrate with her glasses on (it wouldn't even let me finish the calibration). I calibrated with her glasses off and then got her to put them back on for the experiment (sketchy, I know, but she needs them to complete it). also DNF|
+* 5280 FB2 3 G F 60 KD so I couldn't calibrate with her glasses on (it wouldn't even let me finish the calibration). I calibrated with her glasses off and then got her to put them back on for the experiment (sketchy, I know, but she needs them to complete it). also DNF|
 * 5281 FB3 7 N M 43 KD
 * 5282 FB2 9 G M 60 KD DNF
 * 5283 FB2 3 N M 44 KD
