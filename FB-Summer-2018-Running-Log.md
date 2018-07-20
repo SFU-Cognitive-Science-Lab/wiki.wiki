@@ -135,5 +135,12 @@ Subject numbers start at 5200.
 * 5291 FB2 9 N M 49 NB 
 * 5292 FB2 9 N F 60 NB DNF
 
+### 07/20/18
+* 5293 FB2 3 G M 59 YC Ask How & Very confuse
+* 5294 FB2 7 G M 60 YC late + DNF time's up
+* 5295 FB3 9 N M 41 YC
+* 5296 FB2 3 N M   YC
+* 5297 FB2 7 G M   YC
+
 
 
