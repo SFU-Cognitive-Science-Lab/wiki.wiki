@@ -141,7 +141,12 @@ Subject numbers start at 5200.
 * 5295 FB3 9 N M 41 YC
 * 5296 FB2 3 N M 60 YC DNF cos time's up
 * 5297 FB2 7 G M 30 YC
-* 5298 FB2 9 G M    YC
+* 5298 FB2 9 G M 15 YC "eye strain"
+* 5299 FB3 3 N F 32 KD
+* 5300 FB2 3 N M 60 KD DNF, also asked how to make categorizations
+* 5301 FB2 7 G M 53 KD
+* 5302 FB2 9 N M 60 KD DNF, asked how to categorize right at the beginning, asked if we could turn down the screen brightness (possibly a consideration for future experiments? He isn't the first one to have asked this)
+* 5303 FB2 7 G M 53 KD 
 
 
 
