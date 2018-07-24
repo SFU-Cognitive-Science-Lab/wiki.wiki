@@ -160,3 +160,22 @@ Subject numbers start at 5200.
 * 5312 FB2 3 N M 60 KD DNF, turned around when asking question
 * 5313 FB2 9 N F 40 KD 
 
+### 07/24/18
+* 5314 FB3 3 G F 60 KD asked how to categorize, also DNF and turned all the way  around when asking question 
+* 5315 FB3 7 N M 50 KD
+* 5316 FB2 9 G M 60 KD DNF
+* 5317 FB2 3 G F 43 KD eye tracker wasn't picking up eyes between blocks at one point but I had her continue anyway
+* 5318 FB2 7 N F 38 KD experiment crashed (overload error...uh oh)
+* 5319 FB3 9 G F 44 KD
+* 5320 FB3 3 N M 60 KD DNF
+* 5321 FB2 7 G F 41 KD had to move back partway through to pick up eyes in experiment (weird bc it worked fine in calibration). also asked how to make categorizations. I'm thinking we should put something in the instructions about this next time...
+* 5322 FB2 9 C F 60 KD DNF
+* 5323 FB2 3 C F 44 KD asked how to categorize
+* 5324 FB2 9 N M 60 KD DNF
+* 5325 FB2 7 G F 47 KD eyetracker stopped picking up her eyes between blocks, but I had her continue anyway
+* 5326 FB2 3 N F 60 KD DNF, calibration missed one point in upper corner
+* 5327 FB2 9 C F 35 KD moved around a lot
+
+### 07/25/18
+* 
+
