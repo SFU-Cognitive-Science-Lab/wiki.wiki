@@ -148,5 +148,15 @@ Subject numbers start at 5200.
 * 5302 FB2 9 N M 60 KD DNF, asked how to categorize right at the beginning, asked if we could turn down the screen brightness (possibly a consideration for future experiments? He isn't the first one to have asked this)
 * 5303 FB2 7 G M 53 KD 
 
-
+### 07/23/18
+* 5304 FB3 9 N M 60 KD DNF
+* 5305 FB2 7 N F 33 KD
+* 5306 FB2 9 C M 60 KD DNF, trouble calibrating top corner points, was listening to music when I went to kick him out after an hour was up (sigh)
+* 5307 FB2 7 N M 40 KD
+* 5308 FB3 3 G F 60 KD turned around when asking a question, also DNF
+* 5309 FB3 7 G M 41 KD 
+* 5310 FB3 9 N M 60 KD DNF
+* 5311 FB3 7 N M 33 KD 
+* 5312 FB2 3 N M 60 KD DNF, turned around when asking question
+* 5313 FB2 9 N F 40 KD 
 
