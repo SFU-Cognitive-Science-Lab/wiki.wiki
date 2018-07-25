@@ -177,5 +177,5 @@ Subject numbers start at 5200.
 * 5327 FB2 9 C F 35 KD moved around a lot
 
 ### 07/25/18
-* 
+* 5328 FB2 3 G F 60 KD took important phone call at 1:35, eyes not found afterwards but had her continue anyway, also DNF
 
