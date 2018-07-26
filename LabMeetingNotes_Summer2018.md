@@ -1,4 +1,6 @@
-## Thursday, July 26th 
+## August 2nd
+
+## July 26th 
 
 ### StarTrack Discussion. 
 FAL means, or medians? (Again). 
