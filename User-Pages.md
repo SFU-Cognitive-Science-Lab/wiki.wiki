@@ -12,19 +12,12 @@ This page is a directory of all current and past user wiki page, used to store w
 
 ### Past User Pages
 
-[[AaronAncell]]
-
-[[AdamBurnett]]
-
-[[AdamThompson]]
 
 [[BillChen]]
 
 [[FilMaj]]
 
 [[GordonPang]]
-
-[[Isaacy]]
 
 [[KimMeier]]
 
