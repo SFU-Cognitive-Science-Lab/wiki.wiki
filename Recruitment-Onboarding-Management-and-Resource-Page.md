@@ -9,4 +9,5 @@ Once a hopeful applicant has sent in their resume and application form to the ap
 * Meet Requirements; schedule an interview: [TEMPLATE TO BE CREATED]
 * Does not meet requirements; turn down: [TEMPLATE TO BE CREATED]
 
-
+## Link To Rookie Page
+(will be added once page is complete)
