@@ -3,17 +3,23 @@
 Attendees: Kat, Mark, Caitlyn, Jordan, Neda, Joe, Alex
 
 ### StarTrack
-Kat is doing the median calculations.
-Mark fill in descriptions for SC things. 
-Neda will check over this when done.
-Caitlyn is sorting out the SM. 
-Need to check the numbers compared to the R code (when finalized). Raj? Judi? 
-Joe and Cal will sort out the possible games with only one player.
-
+* Kat is doing the median calculations.
+* Mark fill in descriptions for SC things. 
+* Neda will check over this when done.
+* Caitlyn is sorting out the SM. 
+* Need to check the numbers compared to the R code (when finalized). Raj? Judi? 
+* Joe and Cal will sort out the possible games with only one player.
 
 ### Feedback
+Working through the data cleaning. 
 
 ### VR
+Working on getting experiment coded. 
+
+### Sequinsing
+Still need to sort out objection-response - No Rabbit Holes!
+Simulations still need work. 
+
 
 ## July 26th 
 
