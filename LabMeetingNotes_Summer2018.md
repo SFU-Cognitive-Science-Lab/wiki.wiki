@@ -1,4 +1,19 @@
-## August 2nd
+## July 31st
+
+Attendees: Kat, Mark, Caitlyn, Jordan, Neda, Joe, Alex
+
+### StarTrack
+Kat is doing the median calculations.
+Mark fill in descriptions for SC things. 
+Neda will check over this when done.
+Caitlyn is sorting out the SM. 
+Need to check the numbers compared to the R code (when finalized). Raj? Judi? 
+Joe and Cal will sort out the possible games with only one player.
+
+
+### Feedback
+
+### VR
 
 ## July 26th 
 
@@ -25,7 +40,6 @@ Cal - VR vs. 3D seems fine.
 Ximin - spawning and categorization? 
 Alex - Data extraction? 
 Mark - I'll do a cool dissolve for when spawning and removing objects.
-
 
 
 
