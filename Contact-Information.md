@@ -2,7 +2,6 @@
 * Jordan Barnes (Jan 2009-)
 * Scott Harrison smh29@sfu.ca (Sept 2011-)
 * Rajan Hayre rhayre@sfu.ca  (Sept 2013-Summer 2018)
-* David McIntyre dlmcinty@sfu.ca ()
 * Robin Barrett rcbarret@sfu.ca (July 2014-)
 * Yue Chen yca229@sfu.ca (Fall 2016-)
 * Kat Dolguikh kdolguik@sfu.ca (Spring 2017-)
@@ -11,12 +10,13 @@
 * Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
 * Ruilin Zhang ruilinz@sfu.ca (Spring 2016)
 * Ximin Zhang ximinz@sfu.ca (Fall 2017-)
-* Natasha Boorman nboorman5@gmail.com (Fall 2017–)
 * Cal Woodruff calvert_woodruff@sfu.ca (2015)
 * Alex Volkanov avolkano@sfu.ca (Spring 2017-)
 * Romanos Byliris rbyliris@sfu.ca (Spring 2017-)
 
 ## Past Five Years
+* David McIntyre dlmcinty@sfu.ca ()
+* Natasha Boorman nboorman5@gmail.com (Fall 2017–Summer 2018)
 * Judi Azmand (Fall 2016-Spring 2018) graduated, going to work in Japan
 * Nathan Hutchinson (Fall 2018-Spring 2018) finishing undergrad @ SFU, phil/cogs
 * Neda Anvari (Spring 2016-Fall 2017) moved to San Francisco, studying linguistics
