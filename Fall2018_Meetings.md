@@ -17,11 +17,11 @@
 ## Oct 11
 
 ### VR
--textures for stimuli are made now
--need to figure out how to counterbalance
-(-Kat will check feedback code for counterbalancing)
--fixed weird line (skybox)
--data extraction: Robin working on raycasting bug
+-- textures for stimuli are made now
+-- need to figure out how to counterbalance
+-- (-Kat will check feedback code for counterbalancing)
+-- fixed weird line (skybox)
+-- data extraction: Robin working on raycasting bug
 
 ### Mark on LAG-1
--(if you missed this, that's unfortunate)
+-- (if you missed this, that's unfortunate)
