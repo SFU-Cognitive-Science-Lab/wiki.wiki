@@ -286,7 +286,7 @@
 ### candles
 * quick description (eg. category structure, stimuli)
 * main manipulation
-* status (ongoing? on hold? super old?)
+* old--Caitlyn's diss
 * important measures and/or columns in SQL table (name & description)
 * publication (if applicable)
 * anything else of note
