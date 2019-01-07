@@ -2,12 +2,12 @@ Welcome to the Simon Fraser University Cognitive Science Lab Wiki Page!
 
 
 
-### Fall Semester 2018
-Meetings will be held on Thursdays at 3:30 PM
+### Spring Semester 2019
+Meetings will be held on Wednesdays at 5:00 PM
 
 Please give Raj (rhayre@sfu.ca) at least a 24 hour notice if you are unable to attend any meetings. If you are unable to make this meeting time, be sure to check in with someone who can make it in order to stay up to date on lab tasks.
 
 
 
 ## Meeting Notes
-[[Fall2018_Meetings]]
+[[Spring2019_Meetings]]
