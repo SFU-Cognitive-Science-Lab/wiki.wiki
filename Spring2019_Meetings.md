@@ -2,31 +2,31 @@
 
 ## VR
 ### plans for this semester:
---collect data
+- collect data
 
---plan out next step (to be run in summer?)
+- plan out next step (to be run in summer?)
 ### counterbalancing
---prioritize things you are counterbalancing
+- prioritize things you are counterbalancing
 
---make sure equal representation across conditions (eg. first in each gets same conditions, second in each.....etc.)
+- make sure equal representation across conditions (eg. first in each gets same conditions, second in each.....etc.)
 
---irrelevant feature
+- irrelevant feature
 
---irrelevant location
+- irrelevant location
 ### 3D/ matlab versions
---ready to alpha test next week (hopefully)
+- ready to alpha test next week (hopefully)
 
 ## feedback 
 ### plans for this semester:
---figure out new experiment
+- figure out new experiment
 
---move to matlab
+- move to matlab
 
---collect data
+- collect data
 
 # Jan 16
 ## going through all versions of VR experiment (ET, 3D, VR)
--troubleshooting guide for VR...things you need to have set up before running participants for the day
+- troubleshooting guide for VR...things you need to have set up before running participants for the day
 - (test mode?) make sure all is ok with room before beginning
 - (changes to ET version...see vrTest.m code)
 - make features smaller in ET version 
