@@ -25,5 +25,16 @@
 --collect data
 
 # Jan 16
+## going through all versions of VR experiment (ET, 3D, VR)
+-troubleshooting guide for VR...things you need to have set up before running participants for the day
+- (test mode?) make sure all is ok with room before beginning
+- (changes to ET version...see vrTest.m code)
+- make features smaller in ET version 
+
+## participant running things
+-set text for instructions
+-electronic informed consent? or multiple people per page to save paper
+-Kat will compile procedures document/put together procedures video
+
 
 # Jan 23
