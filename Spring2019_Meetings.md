@@ -32,9 +32,9 @@
 - make features smaller in ET version 
 
 ## participant running things
--set text for instructions
--electronic informed consent? or multiple people per page to save paper
--Kat will compile procedures document/put together procedures video
+- set text for instructions
+- electronic informed consent? or multiple people per page to save paper
+- Kat will compile procedures document/put together procedures video
 
 
 # Jan 23
