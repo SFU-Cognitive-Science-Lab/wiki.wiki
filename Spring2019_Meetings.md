@@ -38,3 +38,12 @@
 
 
 # Jan 23
+## feedback
+- (see to do list on vault)
+- lots of discussion about paper
+
+## vr
+- (make e/t features smaller again 2/3 the size) (KD)
+- for vr: get instructions to come up one step at a time? (pull from 3D version)
+- instructions for 3d version
+- (use mouse for matlab version? and add button for next trial) check homeostatic learning experiment
