@@ -1,20 +1,22 @@
 ## Currently Active
-* Jordan Barnes (Jan 2009-)
+* Mark Blair mblair@sfu.ca
+* Jordan Barnes jordanb@sfu.ca (Jan 2009-)
 * Scott Harrison smh29@sfu.ca (Sept 2011-)
 * Rajan Hayre rhayre@sfu.ca  (Sept 2013-Summer 2018)
 * Robin Barrett rcbarret@sfu.ca (July 2014-)
-* Yue Chen yca229@sfu.ca (Fall 2016-)
 * Kat Dolguikh kdolguik@sfu.ca (Spring 2017-)
 * Rollin Poe rpoe@sfu.ca (Spring 2017-)
 * Kayla Fischler kfischle@sfu.ca (Spring 2017-)
 * Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
 * Ruilin Zhang ruilinz@sfu.ca (Spring 2016)
-* Ximin Zhang ximinz@sfu.ca (Fall 2017-)
-* Cal Woodruff calvert_woodruff@sfu.ca (2015)
+* Cal Woodruff cwoodruff@sfu.ca (2015)
 * Alex Volkanov avolkano@sfu.ca (Spring 2017-)
-* Romanos Byliris rbyliris@sfu.ca (Spring 2017-)
+
 
 ## Past Five Years
+* Yue Chen yca229@sfu.ca (Fall 2016-Fall 2018)
+* Ximin Zhang ximinz@sfu.ca (Fall 2017-Fall 2018)
+* Romanos Byliris rbyliris@sfu.ca (Spring 2017-Fall 2018)
 * David McIntyre dlmcinty@sfu.ca ()
 * Natasha Boorman nboorman5@gmail.com (Fall 2017–Summer 2018)
 * Judi Azmand (Fall 2016-Spring 2018) graduated, going to work in Japan
