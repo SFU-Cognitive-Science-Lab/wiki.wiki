@@ -47,3 +47,17 @@
 - for vr: get instructions to come up one step at a time? (pull from 3D version)
 - instructions for 3d version
 - (use mouse for matlab version? and add button for next trial) check homeostatic learning experiment
+
+# Feb 6
+## feedback
+- new experiment?
+- will talk next week
+
+## startrak
+- will consider time lag measure
+
+## vr
+- 3d version feels most difficult...need to address this as 3d version is meant to be "in the middle"
+- we are using the game controller for 3d version (yay)
+- red/green adjustment (for colour blind participants) ??
+- determining condition/counterbalancing
