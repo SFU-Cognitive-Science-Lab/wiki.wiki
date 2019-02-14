@@ -61,3 +61,32 @@
 - we are using the game controller for 3d version (yay)
 - red/green adjustment (for colour blind participants) ??
 - determining condition/counterbalancing
+
+# Feb 13
+## vr
+- cal will check ptb thing
+- tyrus fixing instructions in VR version
+- instructions in 3d version?
+- kat will change subject number/counterbalancing stuff input in matlab version
+- counterbalancing: "reverse"...enter cb condition, generate number from this? ...cal will do 
+- (number is literally just expCond-cube-mapping)
+- kat will make list (eventually)
+
+## running participants
+- kat will send out script soon
+- pls try to memorize before training!
+- "pls turn off your phone (or put on silent) & put it in your bag" in script - kat will fix
+- keep booth doors closed? 
+- kat will post video 
+
+## feedback
+- kat will clean folder (oops)
+- simple visual features....will adapt from matlab version vr exp
+
+## startrak
+- for time lag measure
+- (older starcraft stuff (lewis 2011, cogsci society) may have used this sort of measure...we can probs replicate this sort of thing)
+- can definitely find instances of no overlap, but more difficult to find definite overlap
+
+## misc
+- jordan will look into gitlab
