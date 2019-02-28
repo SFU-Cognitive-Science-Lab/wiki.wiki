@@ -2,84 +2,91 @@ Welcome to the SFU Cognitive Science Lab. This page is a doorway into all the re
 
 On this page, we will attempt to assist new members become adjusted to life at the lab by directing them to the programs available for them to install on their own personal computers (sometimes the lab gets busy, and you won't always be able to grab any of the macs in the main area)
 
-### Learning to use GitHub
+# Learning to use GitHub
 If you have never used GitHub before, it will become important for you to learn how to navigate and operate a GitHub repository properly. 
 
 Here is an online resource that will help you get started in pushing, pulling, and git-ting it together: https://guides.github.com/activities/hello-world/
 
-### Background Knowledge
+# Background Knowledge
 If you have not already, there are two papers upon which our current projects our primarily founded:
 
-[Thompson J.J., Blair M.R., Chen L., Henrey A.J. (2013) Video Game Telemetry as a Critical Tool in the Study of Complex Skill Learning. PLoS ONE 8(9): e75129. doi:10.1371/journal.pone.0075129](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0075129&type=printable)
+* [Thompson J.J., Blair M.R., Chen L., Henrey A.J. (2013) Video Game Telemetry as a Critical Tool in the Study of Complex Skill Learning. PLoS ONE 8(9): e75129. doi:10.1371/journal.pone.0075129](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0075129&type=printable)
 
-[Chen, L., Meier K.M., Blair, M.R., Watson, M.R., Wood, M.J.(2013). Temporal characteristics of overt attentional behaviour during category learning. Attention Perception & Psychophysics, 75 (2), 244-256.](http://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/Chen2013_Article_TemporalCharacteristicsOfOvert.pdf)
+* [Chen, L., Meier K.M., Blair, M.R., Watson, M.R., Wood, M.J.(2013). Temporal characteristics of overt attentional behaviour during category learning. Attention Perception & Psychophysics, 75 (2), 244-256.](http://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/Chen2013_Article_TemporalCharacteristicsOfOvert.pdf)
 
-[McColeman, C. M., Barnes, J., Chen, L., Meier, K., Walshe, R. C., & Blair, M. (2014). Learning-induced changes in attentional allocation during categorization: a sizable catalog of attention change as measured by eye movements. PLoS ONE (9)1. doi: 10.1371/journal.pone.0083302](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083302)
+* [McColeman, C. M., Barnes, J., Chen, L., Meier, K., Walshe, R. C., & Blair, M. (2014). Learning-induced changes in attentional allocation during categorization: a sizable catalog of attention change as measured by eye movements. PLoS ONE (9)1. doi: 10.1371/journal.pone.0083302](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083302)
 
 
 Once you have read these papers, approach any of the current lab members to talk about how to interpret the findings, and ensure that you have a working knowledge of how these papers inform our current work.
 
-### Running Participants
+## Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
 
-Step 1: Read and memorize the scripts for each experiment
+1. Read and memorize the scripts for each experiment
 	- List of Current Scripts (Until this page is complete, reach out to Kat if you need a copy of the most recent scripts)
 
-Step 2: Work with an experienced lab member to confirm that you have memorized the process sufficiently
+2. Work with an experienced lab member to confirm that you have memorized the process sufficiently
 
-Step 3: Shadow an experienced lab member during a live experimental trial to see how to compose yourself when you do this on your own. 
+3. Shadow an experienced lab member during a live experimental trial to see how to compose yourself when you do this on your own. 
 
-### MATLAB
+# MATLAB
 A large part of this lab's code is done in Matlab. 
 
 If you have never coded before, this is not a problem! You are not alone, and by applying a growth mindset, you will find that this valuable skills fits neatly into your toolkit!
 
-Step 1: Get a lab member to show you where you can find Matlab on the computers in-lab. 
+**1. Get a lab member to show you where you can find Matlab on the computers in-lab. **
 
-Step 2: Install Matlab on your computer
-	- SFU students need an activation key to get it on their computers
+**2. Install Matlab on your computer**
+
+SFU students need an activation key to get it on their computers
 		
 * [Get an activation key](https://www.sfu.ca/itservices/technical/software/matlab.html)
 
-Step 3: For an intro to Matlab, we recommend the following sources:
-	- [Matlab for Psychologists](http://www.antoniahamilton.com/matlab_for_psychologists.pdf)
-	- [Matlab's Online Training Modules](https://matlabacademy.mathworks.com/)
+**3. For an intro to Matlab, we recommend the following sources:**
 
-Step 3.5 (Optional): Learn more advanced MATLAB techniques
+* [Matlab for Psychologists](http://www.antoniahamilton.com/matlab_for_psychologists.pdf)
+
+* [Matlab's Online Training Modules](https://matlabacademy.mathworks.com/)
+
+**4. (Optional): Learn more advanced MATLAB techniques**
 
 We acquired some online courses for lab members to use with regards to conducting data analysis in MATLAB
-THe courses are available at: https://stackskills.com/
+The courses are available at: https://stackskills.com/
 
 The account information for this website is below:
-Username: csl.sfu@gmail.com
-Password: Collabor8
+
+`Username: csl.sfu@gmail.com`
+
+`Password: Collabor8`
 
 NOTE: The email used here is an unofficial lab email and is not monitored. Feel free to ask Robin if you have any other resources you would like to contribute using these credentials
 
 
 
-Step 4: Attend a Matlab Tutorial
-	- Throughout the semester, we may host workshops on how to best go about using Matlab in the CSL. Be sure to do your best to be at these, as they will be integral not only to learning how to code, but in how to code as part of a team.
+**5. Attend a Matlab Tutorial**
 
-Step 5: Learn how to Review and Verify Code
+Throughout the semester, we may host workshops on how to best go about using Matlab in the CSL. Be sure to do your best to be at these, as they will be integral not only to learning how to code, but in how to code as part of a team.
+
+**6. Learn how to Review and Verify Code**
+
 * The most common coding-related task assigned to lab members of all skill ranges is the review and verification of code. We want to ensure that our code maintains a level of quality fit for scientific research, and so it is imperative that we follow strict guidelines of peer-review to make sure our code is free of logic errors and bugs.
 * Review our procedures for Reviewing and Verifying Code
 
-### Literature Reviews
+## Literature Reviews
 Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
 
 When writing a literature review, consider:
 
-#####Experimental Question
+**Experimental Question**
 	- Conceptual Idea or main point of the investigation. What main idea is being tested?
 
-#####Method
+**Method**
 	- How did they test the Question above? What were the main manipulations?
 
-#####Key Results
+**Key Results**
 	- What are the main findings (no more than 3).
 
-#####Citations
+**Citations**
 	- How would we cite it? What specific or general ideas does this paper support? 
 	- How is this article relevant to the proposing author who assigned this article to be reviewed?
 	- Please, speak to that individual when you have done everything but this section and discuss the relevancy in order to fill this section out appropriately. 
@@ -89,16 +96,27 @@ When writing a literature review, consider:
 Provide a Link to the Article Being Reviewed
 	- If using OneNote to take notes, I recommend using the Researcher Feature under the insert tab
 
-Some Examples
+* Some Examples
 
 
 NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
 
-Here is a full example for your reference:
+### Here is a full example for your reference:
+
 http://web.uvic.ca/psyc/braincoglab/papers/2006_KrigolsonHolroyd.pdf 
 Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error processing in the human brain. Neuroscience, 137, 13-17.
-Experimental Question: To test whether there is a functional relationship between between the posterior and frontal error systems.
-Method: 15 participants performed a computer tracking task, using a joystick. Their goal was to keep a cursor between two moving barriers, sometimes the task became difficult (difficult corners), leading to errors. On half of the difficult corners the cursor was locked by the computer so that no errors occurred. Participants were monitored via EEG.
-Key Results: It was found that on unlocked difficult corners, the frontal error system detected errors in advance of their actually occurring, and in advance of the posterior error system. Researchers felt that this was evidence not only for the two systems working in parallel, but also for communication between the two systems. The idea is that the posterior system monitors and controls the adjustments to be made by the motor system, while the frontal system monitors the overall goal of the task: keeping the cursor inside the boundaries.
-Citation: There is evidence for hierarchical error processing in the human brain.
+
+**Experimental Question:** To test whether there is a functional relationship between between the posterior and frontal error systems.
+
+**Method:** 15 participants performed a computer tracking task, using a joystick. Their goal was to keep a cursor between two moving barriers, sometimes the task became difficult (difficult corners), leading to errors. On half of the difficult corners the cursor was locked by the computer so that no errors occurred. Participants were monitored via EEG.
+
+**Key Results:** It was found that on unlocked difficult corners, the frontal error system detected errors in advance of their actually occurring, and in advance of the posterior error system. Researchers felt that this was evidence not only for the two systems working in parallel, but also for communication between the two systems. The idea is that the posterior system monitors and controls the adjustments to be made by the motor system, while the frontal system monitors the overall goal of the task: keeping the cursor inside the boundaries.
+
+**Citation:** There is evidence for hierarchical error processing in the human brain.
 Also, it seems like their may be some relation between this research and the research that John McDonald is doing.
+
+
+## Final Steps
+Following your trial period, you will be made a full member of the SFU CSL. Hooray!
+
+You will need to at this point provide us with a profile picture, and a small blurb describing yourself and your interests. Our lab webpage has numerous examples, such as the ones below:
