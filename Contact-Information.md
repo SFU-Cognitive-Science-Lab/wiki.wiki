@@ -8,7 +8,7 @@
 * Rollin Poe rpoe@sfu.ca (Spring 2017-)
 * Kayla Fischler kfischle@sfu.ca (Spring 2017-)
 * Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
-* Ruilin Zhang ruilinz@sfu.ca (Spring 2016)
+* Ruilin Zhang ruilinz@sfu.ca (Spring 2016-)
 * Cal Woodruff cwoodruff@sfu.ca (2015)
 * Alex Volkanov avolkano@sfu.ca (Spring 2017-)
 
