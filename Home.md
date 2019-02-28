@@ -11,3 +11,8 @@ Please give Raj (rhayre@sfu.ca) at least a 24 hour notice if you are unable to a
 
 ## Meeting Notes
 [[Spring2019_Meetings]]
+
+ ## Running Participants
+log: [[VR Running Log Spring 2019]]
+procedures: [[VR Running Procedures]]
+
