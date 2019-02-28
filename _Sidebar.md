@@ -11,6 +11,8 @@
 
 [[Review and Verify Code]]
 
+[[VR Running Procedures Spring 2019]]
+
 #### Supplementary Pages
 
 [[Troubleshooting the GitHub Wiki]]
