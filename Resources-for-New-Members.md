@@ -3,5 +3,5 @@ On this page, we will attempt to assist new members become adjusted to life at t
 ### Getting Matlab on your computer
 Matlab is the programming software we use to create a lot of our experiments with, and is a really helpful program for handling/visualizing data as well.
 
-Matlab is free to SFU students to download; just follow this link and follow the instructions contained therein: https://www.sfu.ca/itservices/technical/software/matlab/NamedUserLicense.html 
+Matlab is free to SFU students to download; just follow this link and follow the instructions contained [here](https://www.sfu.ca/itservices/technical/software/matlab/NamedUserLicense.html ): 
 
