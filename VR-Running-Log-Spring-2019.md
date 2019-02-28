@@ -13,4 +13,6 @@ eg.:
 * (total time in minutes)
 * (notes is anything extra there is to say...use your judgement) 
 
+check out this running log (from the summer) for a real example 
+
 Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR (CHECK THIS!!!)
