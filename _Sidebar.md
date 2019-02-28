@@ -11,7 +11,7 @@
 
 [[Review and Verify Code]]
 
-[[VR Running Procedures Spring 2019]]
+[[VR Running Log Spring 2019]]
 
 #### Supplementary Pages
 
