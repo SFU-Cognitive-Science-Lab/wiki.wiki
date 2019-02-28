@@ -2,6 +2,14 @@ Welcome to the SFU Cognitive Science Lab. This page is a doorway into all the re
 
 On this page, we will attempt to assist new members become adjusted to life at the lab by directing them to the programs available for them to install on their own personal computers (sometimes the lab gets busy, and you won't always be able to grab any of the macs in the main area)
 
+Table of Contents for this Page
+* [Background Knowledge](#background-knowledge)
+* [Current Projects](#current-projects)
+* [Running Participants](#running-participants)
+* [MATLAB](#matlab)
+* [Literature Reviews](#literature-reviews)
+* [Final Steps](#final-steps)
+
 # Learning to use GitHub
 If you have never used GitHub before, it will become important for you to learn how to navigate and operate a GitHub repository properly. 
 
@@ -18,6 +26,12 @@ If you have not already, there are two papers upon which our current projects ou
 
 
 Once you have read these papers, approach any of the current lab members to talk about how to interpret the findings, and ensure that you have a working knowledge of how these papers inform our current work.
+
+## Current Projects
+
+At the current moment, there are a number of ongoing projects, each related to cognition and attention in different ways. You can find an introduction to our current work at the following page
+
+----inserts link to current projects page here---
 
 ## Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
