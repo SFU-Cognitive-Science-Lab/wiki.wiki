@@ -27,13 +27,13 @@ If you have not already, there are two papers upon which our current projects ou
 
 Once you have read these papers, approach any of the current lab members to talk about how to interpret the findings, and ensure that you have a working knowledge of how these papers inform our current work.
 
-## Current Projects
+# Current Projects
 
 At the current moment, there are a number of ongoing projects, each related to cognition and attention in different ways. You can find an introduction to our current work at the following page
 
 ----inserts link to current projects page here---
 
-## Running Participants
+# Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
 
 1. Read and memorize the scripts for each experiment
@@ -86,7 +86,7 @@ Throughout the semester, we may host workshops on how to best go about using Mat
 * The most common coding-related task assigned to lab members of all skill ranges is the review and verification of code. We want to ensure that our code maintains a level of quality fit for scientific research, and so it is imperative that we follow strict guidelines of peer-review to make sure our code is free of logic errors and bugs.
 * Review our procedures for Reviewing and Verifying Code
 
-## Literature Reviews
+# Literature Reviews
 Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
 
 When writing a literature review, consider:
@@ -108,12 +108,8 @@ When writing a literature review, consider:
 
 
 Provide a Link to the Article Being Reviewed
-	- If using OneNote to take notes, I recommend using the Researcher Feature under the insert tab
 
-* Some Examples
-
-
-NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
+> NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
 
 ### Here is a full example for your reference:
 
@@ -130,7 +126,7 @@ Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error proces
 Also, it seems like their may be some relation between this research and the research that John McDonald is doing.
 
 
-## Final Steps
+# Final Steps
 Following your trial period, you will be made a full member of the SFU CSL. Hooray!
 
 You will need to at this point provide us with a profile picture, and a small blurb describing yourself and your interests. Our lab webpage has numerous examples, such as the ones below:
