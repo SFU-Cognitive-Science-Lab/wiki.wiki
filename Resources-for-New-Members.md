@@ -84,7 +84,7 @@ Throughout the semester, we may host workshops on how to best go about using Mat
 **6. Learn how to Review and Verify Code**
 
 * The most common coding-related task assigned to lab members of all skill ranges is the review and verification of code. We want to ensure that our code maintains a level of quality fit for scientific research, and so it is imperative that we follow strict guidelines of peer-review to make sure our code is free of logic errors and bugs.
-* [Review our procedures for Reviewing and Verifying Code](Review and Verify Code)
+* [[Review our procedures for Reviewing and Verifying Code|Review and Verify Code]]
 
 # Literature Reviews
 Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
