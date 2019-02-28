@@ -90,3 +90,22 @@
 
 ## misc
 - jordan will look into gitlab
+
+# Feb 27
+## vr
+- training still need to finish
+- robin will look over matlab version data: compare to older exp stuff, vr data output, etc...
+- cal/jordan can do dummy analysis for matlab version
+- 3d version issues, vr version issues sorted out
+- to do:
+1. kat will make minor changes/fixes to script, running procedures
+2. kat will open rps slots (starting for next thursday/friday!!)
+3. need to print out running logs, figure out c/b order
+4. finish training
+
+- cap on # trials?? (currently 360...but...??) 240? time for 240 AND 360 (??)
+- new people going to run through all versions (and practice running while they're at it!) BY next meeting!!
+
+## startrak
+- robin did eye tracking + gaming expertise paragraph
+- robin still looking at yue's scripts
