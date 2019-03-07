@@ -109,3 +109,23 @@
 ## startrak
 - robin did eye tracking + gaming expertise paragraph
 - robin still looking at yue's scripts
+
+# March 6
+## startrak
+- tyrus still working on his thing
+- (revision deadline april 15)
+- lme issues (jordan): categorical fixed effect (league) 
+
+## vr
+- vr version (320 trials) took 30 mins (+ intro and stuff)
+- e/t version (360 trials) took 30 mins (incl intro part)
+
+- cut down to 240 trials (ALL versions!!!!!!!!!!!!!!!!!!!)
+- tyrus did instructions for 3d version and made cube printing smoother
+- kat will open slots for next week 
+- robin (and kat? and sean, and whoever else wants to) will look over data/processing for e/t version
+
+- # fixations/trial or time/trial as measure of cost/difficulty ? in case 3d version turns out to be harder than vr one 
+- raw data from unity versions??? no, probably don't need this
+- speed threshold for "fixations" in vr version?? (cut short 'fixations'...but note that speeds can approach the threshold as people get better at tasks)
+- diff thresholds for diff levels of expertise?
