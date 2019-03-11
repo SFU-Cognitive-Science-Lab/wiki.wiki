@@ -15,6 +15,8 @@ eg.:
 
 check out [this](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/FB-Summer-2018-Running-Log) running log (from the summer) for a real example 
 
-Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR (CHECK THIS!!!)
+Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR 
 
 ### March 11
+1 5 3D 100105 3D [] M [] KD
+1 5 VR 300105 VR N M [] IS/KD couldn't calibrate him on the eye tracker so moved to VR version
