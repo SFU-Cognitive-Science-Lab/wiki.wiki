@@ -1,1 +1,0 @@
-1 5 VR 300105 VR N M IS Unity seemed to lag a bit on the computer sometimes even freeze, I took a screenshot of what was happening. Participant said that sometimes the screen would go black for a few seconds and then white and then the cube would appear for him again. 
