@@ -34,7 +34,7 @@ Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR
 | 3 | 9 | 30309 | VR | N | M | 11:45 | 12:20 | Teleported away from the cube, had to guide him back | Robin and Thomas |
 | 4 | 12 | 20412 | 3D | N | F | 11:36 | 12:38 |  | Robin and Thomas |
 | 4 | 12 | 10412 | E/T | N | M | 11:31 | 11:40 | Experiment crashed | Robin and Thomas |
-| 4 | 12 | 20513 | VR | N | F | 12:40 | 1:05 | Swapped from Eyetracking condition after exp crashed in trial1 | Robin |
+| 4 | 12 | 20513 | VR | N | F | 12:40 | 1:25 | Swapped from Eyetracking condition after exp crashed in trial1 | Robin |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
