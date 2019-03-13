@@ -23,16 +23,18 @@ Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR
 - 1 5 100105 E/T G M 6 KD couldn't pick up sufficient data on the eye tracker so I just let him leave. I then figured there must be an issue with either the eye tracker or the code, so I tried to calibrate myself...but that worked fine. so I don't know what is going on with that.
 - 2 7 200207 3D N F 31 KD 
 
-|                            Mar 13th                               |
-| ----------------------------------------------------------------- |
-| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Note | Experimenter |
-| ------------------------------------------------------------------------------------------------- |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
-|      |     |       |      |        |                   |         |          |      |              |
+### March 13th
+
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 2 | 7 | 300207 | VR | Y - But did not wear during exp | M | 10:55 | 11:45 | Was good! Spent lots of time thinking that the first trials were real though | Robin and Thomas |
+| 3 | 9 | 20309 | 3D | N | M | 10:38 | 11:01 | Finished Suspiciously early and did not seem engaged during intro |   Robin and Thomas   |
+| 3 | 9 | 30309 | VR | N | M | 11:45 |  |  | Robin and Thomas |
+| 4 | 12 | 20412 | 3D | N | F | 11:36 |  |  | Robin and Thomas |
+| 4 | 12 | 10412 | E/T | N | M | 11:31 | 11:40 | Experiment crashed | Robin and Thomas |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
