@@ -22,3 +22,17 @@ Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR
 - 1 5 300105 VR N M [] IS/KD couldn't calibrate him on the eye tracker so moved to VR version. IN Unity seemed to lag a bit on the computer sometimes even freeze, I took a screenshot of what was happening. Participant said that sometimes the screen would go black for a few seconds and then white and then the cube would appear for him again. 
 - 1 5 100105 E/T G M 6 KD couldn't pick up sufficient data on the eye tracker so I just let him leave. I then figured there must be an issue with either the eye tracker or the code, so I tried to calibrate myself...but that worked fine. so I don't know what is going on with that.
 - 2 7 200207 3D N F 31 KD 
+
+|                            Mar 13th                               |
+| ----------------------------------------------------------------- |
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Note | Experimenter |
+| ------------------------------------------------------------------------------------------------- |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
+|      |     |       |      |        |                   |         |          |      |              |
