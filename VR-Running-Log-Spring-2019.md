@@ -37,6 +37,6 @@ Subject numbers start at 100000 for eyetracking, 200000 for 3D, 300000 for VR
 | 4 | 12 | 30513 | VR | N | F | 12:40 | 1:25 | Swapped from Eyetracking condition after exp crashed in trial1 | Robin |
 | 0 | 14 | 20014 | 3D | N | F | 1:28 | 1:50 | didn't learn it | KD |
 | 5 | 13 | 30513 | VR | G | F | 1:33 | 2:10 | Froze briefly | Thomas |
-| 0 | 14 |  | VR | F | 2:29 |  |  |  |  |
-| 1 | 5 |  | ET | M | 2:29 |  |  |  |  |
+| 0 | 14 |  | VR |  | F | 2:29 |  |  |  |
+| 1 | 5 |  | ET | G | M |  |  |  |  |
 | 5 | 13 |  | 3D | G | F | 2:35 |  |  |  |
