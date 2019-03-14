@@ -18,16 +18,16 @@ check out [this](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/FB-Summe
 Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR 
 
 ### March 11
-- 1 5 300105 3D N M 60 KD asked how to use controller/make responses. maybe we should double check the instructions for this version...
-- 1 5 200105 VR N M [] IS/KD couldn't calibrate him on the eye tracker so moved to VR version. IN Unity seemed to lag a bit on the computer sometimes even freeze, I took a screenshot of what was happening. Participant said that sometimes the screen would go black for a few seconds and then white and then the cube would appear for him again. 
-- 1 5 100105 E/T G M 6 KD couldn't pick up sufficient data on the eye tracker so I just let him leave. I then figured there must be an issue with either the eye tracker or the code, so I tried to calibrate myself...but that worked fine. so I don't know what is going on with that.
-- 2 7 300207 3D N F 31 KD 
+- 1 5 30105 3D N M 60 KD asked how to use controller/make responses. maybe we should double check the instructions for this version...
+- 1 5 20105 VR N M [] IS/KD couldn't calibrate him on the eye tracker so moved to VR version. IN Unity seemed to lag a bit on the computer sometimes even freeze, I took a screenshot of what was happening. Participant said that sometimes the screen would go black for a few seconds and then white and then the cube would appear for him again. 
+- 1 5 10105 E/T G M 6 KD couldn't pick up sufficient data on the eye tracker so I just let him leave. I then figured there must be an issue with either the eye tracker or the code, so I tried to calibrate myself...but that worked fine. so I don't know what is going on with that.
+- 2 7 30207 3D N F 31 KD 
 
 ### March 13th
 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 2 | 7 | 200207 | VR | Y - But did not wear during exp | M | 10:55 | 11:45 | Was good! Spent lots of time thinking that the first trials were real though | Robin and Thomas |
+| 2 | 7 | 20207 | VR | Y - But did not wear during exp | M | 10:55 | 11:45 | Was good! Spent lots of time thinking that the first trials were real though | Robin and Thomas |
 | 2 | 7 | 10207 | E/T | Y | F | 12:38 | 12:50 | Eyetracking crashed after first trial. Swapped to 3D condition. | Robin |
 | 3 | 9 | 30309 | 3D | N | M | 10:38 | 11:01 | Finished Suspiciously early |   Robin and Thomas   |
 | 3 | 9 | 10309 | E/T | N | M | 1:05 | 1:34 | initial e/t crash but restarted & it worked | Robin/Kat |
