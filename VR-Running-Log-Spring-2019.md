@@ -43,3 +43,25 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 3 | 20103 | 3D | G | F | 3:22 | 4:07 |  | KD |
 | 1 | 3 | 30103 | VR |  |  | 2:29 |  |  |  | 
 | 5 | 13 | 10513 | ET | N | F | 3:40 | 4:19 | asked me how to categorize | KD |
+
+### March 14
+
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 2 | 7 | 10207 | ET | N | F | 10:38 | 11:02 |  | KD |
+| 2 | 5 | 30205 | 3D | N | F | 11:08 | 11:40? |  | KD & PL |
+| 3 | 2 | 30302 | 3D | G | M | 11:20 | 11:50? |  | KD & PL |
+| 1 | 3 | 10103 | ET | N | F | 11:26 | 11:58 |  | KD |
+| 4 | 10 | 30410 | 3D | G | M | 12:00 | 12:40 | left before going through all trials (we had a bunch of issues at the start so he was here for an hour total) | KD & PL |
+| 2 | 5 | 20205 | VR | N | F | 12:21 | 1:10? | exp lagging on fb but at least it worked!!! | RB |
+| 5 | 11 | 30511 | 3D | G | F | 12:25 | 1:02 |  | KD |
+| 0 | 14 | 10014 | ET | N | F | 12:37 | 1:25 | exp lagging (but this went away for next participants) | KD |
+| 3 | 2 | 10302 | ET | N | F | 1:26 | 1:59 |  | KD |
+| 0 | 16 | 20016 | 3D | N | M | 1:35 | 1:59 |  | KD |
+| 3 | 2 | 20302 | VR | N | M | 1:35 | 2:15 | hand resting on 'next' button (sat too close), skipped fb phase sometimes (sometimes bc clicked 'next' too fast??), a bunch of same answer in a row (weeeeeeird!!) --> AAAAAAABDBBCCCCCC and then pulled out of exp | RB |
+| 1 | 18 | 30118 | 3D | G | F | 2:23 | 2:53 |  | KD |
+| 4 | 10 | 10410 | ET | G | F | 2:29 | 3:06 |  | KD |
+| 2 | 22 | 30222 | 3D | N | M | 2:32 | 3:30 | waited a while for a booth to free up before he started so he actually started the task around 2:55. came in at 2:32 | KD |
+| 4 | 10 | 20410 | VR | N | F | 3:28 | 4:00 | trouble with controllers (not appearing in game), 10 in a row of same cube right at the start, so pulled from exp | RB |
+| 3 | 10 | 30310 | 3D | N | F | 3:33 | 4:18 |  | KD |
+| NA | NA | NA | ET | G | F | 3:36 | 3:40 | classic 'insufficient calibration data' problem. tried a million times then let her leave | KD |
