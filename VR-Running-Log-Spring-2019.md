@@ -81,6 +81,6 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 5 | 11 | 10511 | ET | N | F | 12:28 | 12:50 |  | KD |
 |  |  |  | VR | N | F | 1:21 |  |  | Sean |
 | 0 | 16 | 10016 | ET | G | M | 1:22 | 1:52 |  | KD |
-| 1 | 8 | 30108 | 3D | N | M | 1:40 |  |  | KD |
-|  |  |  | ET | N | F | 1:57 |  |  | KD/ |
+| 1 | 8 | 30108 | 3D | N | M | 1:40 | 2:03 |  | KD |
+| 1 | 18 | 10118 | ET | N | F | 1:57 |  | difficulty calibrating | KD/ |
 
