@@ -85,4 +85,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 18 | 10118 | ET | N | F | 1:57 | 2:29 | difficulty calibrating | KD |
 | 2 | 7 | 20217 | 3D | N | M | 2:35 | 3:02 |  | IS |
 | 3 | 19 | 20319 | 3D | C | F | 3:30 | 3:50 |Computer, said out of bounds not sure if she had finished the expirement, she asked for help several times and then she said she had finished the expirement. It seemed like she did not read the instructions.| IS |
-| 2 | 22 | 10222| ET | G | F | 3:30 | 3:53 |Participant started the expirement and then asked for help, and got up. So I restarted MATLAB to recalibrate. The Eyetracker however was not calibrating when started. We tried several times to get the program to work | IS |
+| 2 | 22 | 10222| ET | G | F | 3:30 | 3:53 |Participant started the expirement and then asked for help, and got up. So I restarted MATLAB to recalibrate. The Eyetracker however was not calibrating when restarted. We tried several times to get the program to work. Let her leave | IS |
