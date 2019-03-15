@@ -65,3 +65,11 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 10 | 20410 | VR | N | F | 3:28 | 4:00 | trouble with controllers (not appearing in game), 10 in a row of same cube right at the start, so pulled from exp | RB |
 | 3 | 10 | 30310 | 3D | N | F | 3:33 | 4:18 |  | KD |
 | NA | NA | NA | ET | G | F | 3:36 | 3:40 | classic 'insufficient calibration data' problem. tried a million times then let her leave | KD |
+
+### March 15
+
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 5 | 11 | 30511 | VR | C | F |  | 11:25 | Had issues at first with the controller not appearing | Thomas |
+| 0 | 16 | 30016 | VR | N | M |  | 11:55 |  | Thomas |
+| 1 | 18 | 30118 | VR | N | F | 12:00 |  |  | Thomas |
