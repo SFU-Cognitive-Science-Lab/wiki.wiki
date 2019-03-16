@@ -79,7 +79,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 18 | 20118 | VR | N | F | 12:00 | 12:41 |  | Thomas |
 | 0 | 6 | 30006 | 3D | G | F | 12:27 | 12:52 | didn't finish all trials...got bored (?) and left | KD |
 | 5 | 11 | 10511 | ET | N | F | 12:28 | 12:50 |  | KD |
-| 2 | 22 | 30222(?) | VR | N | F | 1:21 | 2:04 | Restarted experiment from practice trials. First 15 trials started slightly to the left of cube. Participant focused solely on the insignificant symbol almost the entire time. | Sean |
+| 2 | 22 | 30222(?) | VR | N | F | 1:21 | 2:04 | Restarted training phase. First 15 trials started slightly to the left of cube. Participant focused solely on the insignificant symbol almost the entire time. | Sean |
 | 0 | 16 | 10016 | ET | G | M | 1:22 | 1:52 |  | KD |
 | 1 | 8 | 30108 | 3D | N | M | 1:40 | 2:03 |  | KD |
 | 1 | 18 | 10118 | ET | N | F | 1:57 | 2:29 | difficulty calibrating | KD |
