@@ -89,4 +89,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 3 | 10 | 30310 | VR | C | F | 3:40 |4:10|Teleported due to presing down on the button| PL|
 | 4 | 20 | 20420 | 3D | N | F | 4:25 |4:54|  | IS |
 | NA | NA | NA | ET | N | F | 4:35 | 4:45 | Couldnt Calibrate the Eye tracker tried several times. | IS |
-| 4 | 11 | 30411 | VR | N | M | 4:30 |  |Very serioius, about the expirement. Taking a long time.| PL |
+| 4 | 11 | 30411 | VR | N | M | 4:30 | 5:30 |Very serioius, about the expirement. Taking a long time.| PL |
