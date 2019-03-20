@@ -108,3 +108,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 |  |  |  | VR |  | M | 2:25 |  |  |  |
 | 3 | 15 | 30315 | 3D | N | F | 2:27 | 2:55 |  | KD |
 | 2 | 22 | 20222 | ET | G | F | 2:32 | 2:52 | initially didn't work, switched out for other eye tracker and got it to work. also lagging. left early bc lagging too much | KD |
+|  |  |  | VR |  | F |  |  |  |  |
+| 4 | 3 | 30403 | 3D | G | M | 3:40 |  |  | KD |
