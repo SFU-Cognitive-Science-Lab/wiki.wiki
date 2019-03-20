@@ -101,3 +101,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 0 | 17 | 30017 | 3D | N | F | 11:33  |12:00| Participant had trouble making category choices. Restarted the experiment. the controller is working now.| IS |
 | 0 | 6  | 20006 | VR | N | M | 11:40 |11:50 | **Let participant leave early** due to frequent freezing | TN |
 | 1 | 8  | 20108 | VR | N | M | 12:35 | | TN |
+| NA | NA | NA | ET | N | F | 12:35 | 12:51 | Calibration did not work at all. Tried several times | IS |
+| 1 | 19 | 30119 | 3D | N | F | 12:33  | 12:52 | No issues with this version. Participant finished pretty fast  | IS |
