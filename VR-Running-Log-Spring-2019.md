@@ -95,3 +95,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 5 | 21 | 20521 | 3D | N | F | 10:37  |-| I tried the participant on the ET first didnt calibrate so I moved her to the 3D condition.  | IS |
