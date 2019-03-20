@@ -99,4 +99,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 5 | 16 | 20516 | VR | G | F | 10:40 | 11:20 | Froze many times, every couple minutes or so. Trying to find a pattern by watching the console, I think maybe it's when the "Data Moving to File!" and "save result: OK" messages appear, but not always. **Let the participant leave early** because the frequent freezing and she was up to trial 96 with only 20 mins left, I think the freezing was slowing her down | TN |
 | 3 | 10 | 10310 | ET | N | M | 11:23 | - | Initially, calibration did not work. I had the participant move his chair up and down until he was sitting up straight it finally worked. | IS |
 | 0 | 17 | 20017 | 3D | N | F | 11:33  |-| Participant had trouble making category choices. Restarted the experiment. the controller is working now.| IS |
-| 0 | 6  | 20006 | VR | N | M | 11:40 | | | TN |
+| 0 | 6  | 20006 | VR | N | M | 11:40 |11:50 | **Let participant leave early** due to frequent freezing | TN |
