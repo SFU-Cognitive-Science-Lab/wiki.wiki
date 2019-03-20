@@ -83,20 +83,20 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 0 | 16 | 10016 | ET | G | M | 1:22 | 1:52 |  | KD |
 | 1 | 8 | 30108 | 3D | N | M | 1:40 | 2:03 |  | KD |
 | 1 | 18 | 10118 | ET | N | F | 1:57 | 2:29 | difficulty calibrating | KD |
-| 2 | 7 | 20217 | 3D | N | M | 2:35 | 3:02 |  | IS |
-| 3 | 19 | 20319 | 3D | C | F | 3:30 | 3:50 |Computer, said out of bounds not sure if she had finished the expirement, she asked for help several times and then she said she had finished the expirement. It seemed like she did not read the instructions.| IS |
+| 2 | 7 | 30217 | 3D | N | M | 2:35 | 3:02 |  | IS |
+| 3 | 19 | 30319 | 3D | C | F | 3:30 | 3:50 |Computer, said out of bounds not sure if she had finished the expirement, she asked for help several times and then she said she had finished the expirement. It seemed like she did not read the instructions.| IS |
 | 2 | 22 | 10222 ??| ET | G | F | 3:30 | 3:53 |Participant started the expirement and then asked for help, and got up. So I restarted MATLAB to recalibrate. The Eyetracker however was not calibrating when restarted. We tried several times to get the program to work. Let her leave | IS |
-| 3 | 10 | 30310 | VR | C | F | 3:40 |4:10|Teleported due to presing down on the button| PL|
-| 4 | 20 | 20420 | 3D | N | F | 4:25 |4:54|  | IS |
+| 3 | 10 | 20310 | VR | C | F | 3:40 |4:10|Teleported due to presing down on the button| PL|
+| 4 | 20 | 30420 | 3D | N | F | 4:25 |4:54|  | IS |
 | NA | NA | NA | ET | N | F | 4:35 | 4:45 | Couldnt Calibrate the Eye tracker tried several times. | IS |
-| 4 | 11 | 30411 | VR | N | M | 4:30 | 5:30 |Very serioius, about the expirement. Taking a long time.| PL |
+| 4 | 11 | 20411 | VR | N | M | 4:30 | 5:30 |Very serioius, about the expirement. Taking a long time.| PL |
 
 ### March 20th
 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 5 | 21 | 20521 | 3D | N | F | 10:37  |11:29| I tried the participant on the ET first did not calibrate so I moved her to the 3D condition.  | IS |
+| 5 | 21 | 30521 | 3D | N | F | 10:37  |11:29| I tried the participant on the ET first did not calibrate so I moved her to the 3D condition.  | IS |
 | 5 | 16 | 20516 | VR | G | F | 10:40 | 11:20 | Froze many times, every couple minutes or so. Trying to find a pattern by watching the console, I think maybe it's when the "Data Moving to File!" and "save result: OK" messages appear, but not always. **Let the participant leave early** because the frequent freezing and she was up to trial 96 with only 20 mins left, I think the freezing was slowing her down | TN |
-| 3 | 10 | 10310 | ET | N | M | 11:23 | 11:51 | Initially, calibration did not work. I had the participant move his chair up and down until he was sitting up straight it finally worked. | IS |
-| 0 | 17 | 20017 | 3D | N | F | 11:33  |-| Participant had trouble making category choices. Restarted the experiment. the controller is working now.| IS |
+| 3 | 10 | 10310 | ET | N | M | 11:23 | 11:51 | Initially, calibration did not work. I had the participant move his chair up and down until he was sitting up straight it finally worked. The program turned off so experiment completed? | IS |
+| 0 | 17 | 30017 | 3D | N | F | 11:33  |12:00| Participant had trouble making category choices. Restarted the experiment. the controller is working now.| IS |
 | 0 | 6  | 20006 | VR | N | M | 11:40 |11:50 | **Let participant leave early** due to frequent freezing | TN |
