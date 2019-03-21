@@ -130,3 +130,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 |  |  |  | VR | G | M | 2:25 | |  |  |
 | 2 | 17 | 10217 | ET | N | F | 2:30 | 3:13 |  | KD |
 | 3 | 1 | 30301 | 3D | N | F | 2:30 | 3:16 | ALMOST got the second eye tracker to work in time, but not quite. def will work tomorrow. asked how to make categorizations several times. also, got distracted by the 'next' arrow....maybe  we should remove it? also, eye strain and decided to leave. but got through a good chunk of it I think | KD |
+| 3 | 21 | 20321 | VR | N | M | 2:30 | 2:53 | Learned the categories and was confidently pressing correct buttons by trial 35 | RB |
