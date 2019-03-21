@@ -118,6 +118,6 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 |5  | 21 | 20521 | VR | G | F | 10:30 | 10:54| She said the headset was too heavy and decided to leave early - got through 200 trials | PL|
 | 5 | 16 |  10516| ET | G | M | 10:30 | 10:52 |  |EH |
 | 5 | 23 | 30523 | 3D | G | M | 10:30 | 11:00 | Didn't solve the pattern |EH |
-|| |  | VR | G | M | 11:38 | | | PL|
-| 0| 6 |  10006| ET | | F| 11:35 |  |  |EH |
+|0| 17|  20017| VR |  | M | 11:38 | 12:07| | PL|
+| 0| 6 |  10006| ET | | F| 11:35 | 12:05 |  |EH |
 | 0 | 12 | 30012 | 3D |  | F | 11:45 | | |EH |
