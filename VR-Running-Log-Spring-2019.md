@@ -105,8 +105,9 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 19 | 30119 | 3D | N | F | 12:33  | 12:52 | No issues with this version. Participant finished pretty fast  | IS |
 | 2 | 20 | 30220 | 3D | N | F | 1:23  |2:02| I tried the participant on the ET first did not calibrate so I moved her to the 3D condition. Had trouble, initially understanding what to do.  | IS |
 | 4 | 11 | 10411 | ET | G | M | 1:41 | 2:13 | Experiment worked fine | IS |
-|  |  |  | VR |  | M | 2:25 |  |  |  |
+| 2 | 17 | 20217 | VR | Y - But did not wear during exp | F | 1:40 | 2:05 | Learned Successfully :) | RCAB |
 | 3 | 15 | 30315 | 3D | N | F | 2:27 | 2:55 |  | KD |
 | 2 | 22 | 20222 | ET | G | F | 2:32 | 2:52 | initially didn't work, switched out for other eye tracker and got it to work. also lagging. left early bc lagging too much | KD |
-|  |  |  | VR |  | F |  |  |  |  |
+| 3 | 19 | 20319 | VR | N | M | 2:30 | 3:22 | Rested at one point and looked away during Trial | TT |
+| 4 | 20 | 20420 | VR | N | M | 3:37 |  | Headache after 60 trials and left | TT |
 | 4 | 3 | 30403 | 3D | G | M | 3:40 |  |  | KD |
