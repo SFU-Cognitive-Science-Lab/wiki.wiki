@@ -111,3 +111,10 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 3 | 19 | 20319 | VR | N | M | 2:30 | 3:22 | Rested at one point and looked away during Trial | TT |
 | 4 | 20 | 20420 | VR | N | M | 3:37 |  | Headache after 60 trials and left | TT |
 | 4 | 3 | 30403 | 3D | G | M | 3:40 |  |  | KD |
+
+
+
+##march 21, 2019
+|  |  |  | VR | G | F | 10:30 |  |  | |
+| 5 | 16 |  10516| ET |  | M | 10:30 |  |  |EH |
+| 5 | 23 | 30523 | 3D |  | M | 10:30 |  |  |EH |
