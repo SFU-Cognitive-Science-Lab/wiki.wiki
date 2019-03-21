@@ -129,3 +129,9 @@
 - raw data from unity versions??? no, probably don't need this
 - speed threshold for "fixations" in vr version?? (cut short 'fixations'...but note that speeds can approach the threshold as people get better at tasks)
 - diff thresholds for diff levels of expertise?
+
+# March 20
+## vr
+- usable data limited (esp in e/t, vr versions)
+- unplug eye trackers when participants finish (they get tired @ end of day??)
+
