@@ -116,5 +116,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 
 ##march 21, 2019
 |  |  |  | VR | G | F | 10:30 |  |  | |
-| 5 | 16 |  10516| ET |  | M | 10:30 |  |  |EH |
+| 5 | 16 |  10516| ET | G | M | 10:30 | 10:52 |  |EH |
 | 5 | 23 | 30523 | 3D |  | M | 10:30 |  |  |EH |
