@@ -127,7 +127,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 19 | 200219 | VR | N | F | 12:21 | | Was pretty much just randomly guessing up until trial 100, when, because of a misunderstanding of the UI, they asked for help and I was able to explain the feedback UI - Participant though the pattern was random up until this point - still had difficulty learning, and only ever could confidently guess a couple categories by the end | PL RCAB |
 | 2 | 20 | 20220 | VR | N | M | 1:40 |  | Had previous xp with vr, Figured it out at trial 25 (Said: "I think I figured it out - the blue one doesn't matter!!!! | RB |
 | 1 | 7| 30017 | 3D |  | F |2:30| 3:30 | definitely not fully present...probably didn't learn. and didn't finish |EH |
-|  |  |  | VR | G | M | 2:25 | |  |  |
 | 2 | 17 | 10217 | ET | N | F | 2:30 | 3:13 |  | KD |
 | 3 | 1 | 30301 | 3D | N | F | 2:30 | 3:16 | ALMOST got the second eye tracker to work in time, but not quite. def will work tomorrow. asked how to make categorizations several times. also, got distracted by the 'next' arrow....maybe  we should remove it? also, eye strain and decided to leave. but got through a good chunk of it I think | KD |
 | 3 | 21 | 20321 | VR | N | M | 2:30 | 2:53 | Learned the categories and was confidently pressing correct buttons by trial 35 | RB |
+| 3 | 19 | 10319 | ET | N | F | 3:24 |  |  | KD |
