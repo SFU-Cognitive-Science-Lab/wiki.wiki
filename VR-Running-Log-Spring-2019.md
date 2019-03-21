@@ -121,4 +121,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 |0| 17|  20017| VR |  | M | 11:38 | 12:07| | PL|
 | 0| 6 |  10006| ET | | F| 11:35 | 12:05 |  |EH |
 | 0 | 12 | 30012 | 3D |  | F | 11:45 | | |EH |
-|| | | VR |  | F | 12:21 | | | PL|
+| 1 | 19 | 200219 | VR | N | F | 12:21 | | Was pretty much just randomly guessing up until trial 100, when, because of a misunderstanding of the UI, they asked for help and I was able to explain the feedback UI - Participant though the pattern was random up until this point - still had difficulty learning, and only ever could confidently guess a couple categories by the end | PL RCAB |
