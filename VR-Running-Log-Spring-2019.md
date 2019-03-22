@@ -143,4 +143,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 19 | 20419 | VR | N | M | 11:34 | 12:10 | Participant is speaking alot, saying symbol names like "square" and "triple". Around trial 50 he told me he found the pattern, and he seems to have learned it | TN |
 | 0 | 17 | 10017 | ET | N | M | 12:21 | 1:00 | Participant claims experiment abruptly ended. I think he completed the experiment.  | KD |
 | 0 | 1 | 30001 | 3D | N | F | 12:30 | 1:05 | participant claims she never figured out the categories. | KD/SN |
-| 0 | 1  | 20001 | VR | N | M | 12:30 | 1:07 | Took a while to figure out pattern, but got it in the end. Somewhat impatient throughout | TN
+| 0 | 1  | 20001 | VR | N | M | 12:30 | 1:07 | Took a while to figure out pattern, but got it in the end. Somewhat impatient throughout | TN |
+| 1 | 19 | 10119 | ET | G | M | 1:20 | | SN | 
+| 2 | 20 | 10220 | ET | G | F | 1:35 | | SN |
+| | | | VR | Contacts | F | 1:46 | | SN |
