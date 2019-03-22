@@ -140,4 +140,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
 | 1 | 8 | 10108 | ET | G | M | 11:29 | 11:48 |  | KD |
 | 5 | 21 | 10521 | ET | N | M | 11:31 |  |  | KD |
-| 4 | 19 | 20419 | VR | N | M | 11:34 |  |  | KD |
+| 4 | 19 | 20419 | VR | N | M | 11:34 |  | Participant is speaking alot, saying symbol names like "square" and "triple" | KD |
