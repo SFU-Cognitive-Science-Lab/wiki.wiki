@@ -139,5 +139,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
 | 1 | 8 | 10108 | ET | G | M | 11:29 | 11:48 |  | KD |
-| 5 | 21 | 10521 | ET | N | M | 11:31 |  |  | KD |
-| 4 | 19 | 20419 | VR | N | M | 11:34 |  | Participant is speaking alot, saying symbol names like "square" and "triple". Around trial 50 he told me he found the pattern, and he seems to have learned it | KD |
+| 5 | 21 | 10521 | ET | N | M | 11:31 | 11:59 |  | KD |
+| 4 | 19 | 20419 | VR | N | M | 11:34 |  | Participant is speaking alot, saying symbol names like "square" and "triple". Around trial 50 he told me he found the pattern, and he seems to have learned it |  |
