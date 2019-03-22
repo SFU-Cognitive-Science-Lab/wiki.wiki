@@ -148,4 +148,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 2 | 20 | 10220 | ET | G | F | 1:35 | 2:08 | participant asked for explanation | SN |
 |1 |4 | 20104| VR | C | F | 1:46 |2:32 | | Peter |
 | 3 | 15 | 10315 | ET | C | M | 2:33 |  |  | IS |
-| 4 | 3 | 10403 | ET | C | F | 2:33 |  | ET in booth 6 | IS |
+| 4 | 3 | 10403 | ET | C | F | 2:33 | 3:03  | ET in booth 6. No problems she finished very quick. Also said that the room was very hot so she wanted to finish as fast as she could.| IS |
