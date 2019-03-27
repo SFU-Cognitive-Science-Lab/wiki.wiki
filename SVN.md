@@ -1,5 +1,7 @@
 ## What's an SVN and Why Do I Need To Learn About It? 
 
+**NOTE Mar 2019: Before GitHub, our lab primarily used SVN to share code to lab members so that all of our computers could stay up-to-date with the most recent version of any piece of code. It may be necessary for us to use some of its**
+
 If you know what an SVN is and you're cool with the fact that you're being asked to learn to use an SVN you can skip this part.
 
 An SVN is a kind of "source control." Source control let's a group of people keep a kind "master copy" of a bunch of code (or any kind of text file) that they're working on on some central computer. Then, everyone working on the code can download a "working copy" to their local machine, edit that code, and then upload the code they've changed back into the "master copy."
@@ -102,8 +104,8 @@ Where the URL is given above. (It either is or has a form similar to svn://rcb74
 As of April 13, 2010, the directory structure is this:
 * individual
 * public
-** library
-** project
+* library
+* project
 
 
 As of Feb 20, 2008, the directory structure is this:
