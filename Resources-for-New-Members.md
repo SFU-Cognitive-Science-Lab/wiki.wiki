@@ -60,6 +60,8 @@ SFU students need an activation key to get it on their computers
 
 * [Matlab for Psychologists](http://www.antoniahamilton.com/matlab_for_psychologists.pdf)
 
+* [MATLAB Documentation and Tutorials](https://www.mathworks.com/help/matlab/index.html;jsessionid=0a36aa0033b7de6a2a54f690fb0c?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html=&http://www.google.com/search%3fclient=safari&rls=en&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8)
+
 * [Matlab's Online Training Modules](https://matlabacademy.mathworks.com/)
 
 **4. (Optional): Learn more advanced MATLAB techniques**
