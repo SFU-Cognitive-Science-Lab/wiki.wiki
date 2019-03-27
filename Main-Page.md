@@ -45,13 +45,3 @@ This wiki holds all kinds of information regarding the systems in place in the C
 * [[SubmitToSummit|Submit to SFU's Summit IR]] - The steps you need to take to submit complete data to SFU's Institutional Repository (http://summit.sfu.ca/
 
 * [[Troubleshooting the Eye Tracker]]
-
-* Create new wiki account: http://cslab.psyc.sfu.ca/wiki/index.php?title=Special:UserLogin&type=signup
-
-== Useful Links for Newbies and Wiki Use ==
-* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [http://meta.wikimedia.org/wiki/Help:Editing | Basic Formatting Help] - Bold, italics, and more!
-* [http://cslab.psyc.sfu.ca/lab/ The Cognitive Science Lab Public Web Page]
-* [[AddingEvents|Adding Events to the Wiki Calendar]]
-* Wiki-related pages can usually be found in [[Special:SpecialPages|Special pages]]
-* How to use the [http://www.mediawiki.org/wiki/Extension:Todo_Tasks#Usage_Instructions to-do list formatting].
