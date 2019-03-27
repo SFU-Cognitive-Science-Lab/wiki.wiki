@@ -1,1 +1,0 @@
-I think this page needs some major revision g-coppola, there is no mention about importing and stuff. Maybe a reader's digest version of the SVN documentation?
