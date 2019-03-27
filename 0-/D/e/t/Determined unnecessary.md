@@ -1,1 +1,0 @@
-The model utilizes covert attention as a way of canceling a saccade. If a subject covertly attends to the next word in the queue and finishes processing it with covert attention then the labile saccadic program to that word will be cancelled because it is no longer necessary. If the world n+1 has already been processed covertly n+2 is then covertly attended.
