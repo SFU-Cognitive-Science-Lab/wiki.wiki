@@ -50,7 +50,7 @@ A large part of this lab's code is done in Matlab.
 
 If you have never coded before, this is not a problem! You are not alone, and by applying a growth mindset, you will find that this valuable skills fits neatly into your toolkit!
 
-**1. Get a lab member to show you where you can find Matlab on the computers in-lab. **
+**1. Get a lab member to show you where you can find Matlab on the computers in-lab.**
 
 **2. Install Matlab on your computer**
 
