@@ -1,6 +1,6 @@
 # Subject Running Procedures
 
-These are very precise running procedures for using the RPS system to run subjects. If you need help using the RPS system, there are detailed instructions here: [[Using_RPS]] and further help here: [[FAQ & Troubleshooting]]
+These are very precise running procedures for using the RPS system to run subjects. If you need help using the RPS system, there are detailed instructions here: [[Using RPS]]
 
 ## 1. General Starting Instructions
 
