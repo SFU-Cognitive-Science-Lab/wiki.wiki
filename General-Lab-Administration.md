@@ -1,5 +1,5 @@
 == General stuff ==
-* When a new person comes or an old person leaves, keep the list of RAs up to date - [[Lab Members]]. if people don't flake out then keep them on the lab website on the alumni page. You can see the email blurb sent to new lab members on the [[Lab Members]] page - keep it up to date and it'll be easy to copy/paste info for other folks
+* When a new person comes or an old person leaves, keep the list of RAs up to date - [[Contact Information]]. if people don't flake out then keep them on the lab website on the alumni page. You can see the email blurb sent to new lab members on the [[Contact Information]] page - keep it up to date and it'll be easy to copy/paste info for other folks
 
 === Important contacts ===
 
