@@ -10,4 +10,4 @@ Once a hopeful applicant has sent in their resume and application form to the ap
 * Does not meet requirements; turn down: [TEMPLATE TO BE CREATED]
 
 ## Link To Rookie Page
-(will be added once page is complete)
+[[Resources for New Members]]
