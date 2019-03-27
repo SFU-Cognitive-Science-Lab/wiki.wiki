@@ -2,7 +2,7 @@
 
 These are very precise running procedures for using the RPS system to run subjects. If you need help using the RPS system, there are detailed instructions here: Using_RPS and further help here: FAQ & Troubleshooting
 
-##1. General Starting Instructions
+## General Starting Instructions
 
 There should be a hard copy of the instructions -- print out these instructions at the running station desk.
 
@@ -10,7 +10,7 @@ Load up Firefox. Your default tabs should be: this page, RPS Login, and the Home
 
 Expect as many subjects as allowed for with 3 eye trackers running at any given time. Each subject comes in staggered by 5 minutes. i.e. 8:00, 8:05, 8:10, 9:00, 9:05, 9:10 ---> 4:00, 4:05, 4:10
 
-###2. Are you the first person to run subjects today?
+### Are you the first person to run subjects today?
 
 Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 
@@ -24,13 +24,13 @@ Use the measuring tape to ensure that the distance from the eye tracker to the b
 
 The eye trackers' angles should never change within an experiment (and ideally stay consistent if there are multiple experiments underway); check the angle on the right of the eye tracker and ensure that it matches the configuration file.
 
-###3. Before participants arrive
+### Before participants arrive
 
 Get your subject numbers handy from the paper/wiki log.
 
 Put on a lab coat and assume your most professorial demeanour. Wear a science hat if you must.
 
-###4. Welcome the participant
+### Welcome the participant
 
 THANK the participant first and foremost:
 > We really appreciate your participation in this experiment. Thank you for taking the time to help out science!
@@ -45,7 +45,7 @@ Have the participant fill out an informed consent form.
 
 While they are looking at the informed consent form, write down the participant's sex, the booth they will be running in, arrival time, and glasses/contacts/neither on the log sheet. Also award them their credit on the RPS site.
 
-###5. Seating and calibrating the participant
+### Seating and calibrating the participant
 
 Bring the subject to the appropriate booth and have them sit down. If it is busy, you may seat multiple subjects at the same time.
 
@@ -64,7 +64,7 @@ Once the participant is ready press "Start" to begin the calibration.
 
 Once the participant has finished Clearview will then show you the calibration for you to decide whether to accept it. If the calibration is bad (Clear view wasn't able to find a point, or the points seem to be off), run the calibration again. If Clearview's only missed data on a few points it will only redo those points. When the calibration looks good, accept it and save the file under the subject number. 
 
-###6. After calibration
+### After calibration
 
 As soon as the calibration is finished, talk to the participant about the importance of sitting still:
 > The eye-tracker was calibrated to the position your head is in right now. This means you cannot move your chair closer to the screen or side-to-side. Please keep your back aligned with the back of the chair. You are completely free to move your eyes around and look at whatever you want, but please keep your body in this position. This will help us to collect good, clean data.
@@ -82,7 +82,7 @@ Tell the participant what to expect:
 Hand them the game controller:
 > Please use this game controller to make your responses in the experiment. The instructions will talk you through how to use that too. Any questions? Thank you.
 
-##7. General while-the-participant-is-in-the-booth instructions
+## General while-the-participant-is-in-the-booth instructions
 
 Ensure the participant's running room door is shut tight.
 
@@ -95,7 +95,7 @@ Give the participant his or her credit on the RPS system. While doing this, fill
 
 Pull out a debriefing form (from the wall behind you) and put it with the RPS receipt to give to the subject when they’re done. We are required by RPS to debrief all participants, so they all need to get one. We also want more people to think attention and category learning is interesting, so they should know more about this stuff.
 
-##8. General closing instructions
+## General closing instructions
 
 If you have not done so already, ask the participant if they are wearing contacts.
 
@@ -105,7 +105,7 @@ Ask them if they have any questions about the experiment or our research. We wan
 
 Update the wiki with information such as how long it took them -- don't forget your initials!
 
-###9. Are you the last person to run subjects today?
+### Are you the last person to run subjects today?
 
 Unplug the eyetrackers and turn off the lights in each box.
 
