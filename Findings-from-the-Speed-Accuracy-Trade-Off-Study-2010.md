@@ -1,6 +1,6 @@
 # Findings from the Speed-Accuracy Trade-Off Study: Fall 2010
 
-* The plots below all have outliers removed via the removeOutliers script.  Error bars reflect standard error of the mean.
+The plots below all have outliers removed via the removeOutliers script.  Error bars reflect standard error of the mean.
 
 
 ## Stimulus Reaction Time
