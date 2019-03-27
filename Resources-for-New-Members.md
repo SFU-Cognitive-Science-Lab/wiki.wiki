@@ -15,6 +15,8 @@ If you have never used GitHub before, it will become important for you to learn 
 
 Here is an online resource that will help you get started in pushing, pulling, and git-ting it together: https://guides.github.com/activities/hello-world/
 
+When updating GitHub pages, you will be asked to use a formatting language known as Markdown to add things like "bold" and "italics". You can find a really well thought out tutorial on Markdown here: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 # Background Knowledge
 If you have not already, there are two papers upon which our current projects our primarily founded:
 
