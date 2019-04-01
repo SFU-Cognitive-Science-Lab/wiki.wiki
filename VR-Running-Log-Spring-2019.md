@@ -159,4 +159,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1| 4 | 10104 | ET | N | F | 11:36 | 12:03 | No issues with ET or expirmemnt | IS |
 | 3 | 8 | 20308 | VR | N | F | 11:40 | 12:05 | All went well, seems to have learned it | TN |
 | 2| 6 | 10206 | ET | C | F | 12:06 |12:51 | Program froze in booth 4 had to let participant leave | IS |
-| 1 | 4 | 30104 | 3D | N | F | 12:40 |  | Eyetracker in booth 6 not working so had to move partipant to 3D version | IS |
+| 1 | 4 | 30104 | 3D | N | F | 12:40 |  | Eyetracker in booth 6 not working so had to move partipant to 3D version. She did not finish the expirment she ran out of time said the expirement was really hard | IS |
+| 3| 8 | 10308 | ET | N | F | 1:35 |  | had to recalibrate the eye tracker a few times both rooms are very hot inside.| IS |
