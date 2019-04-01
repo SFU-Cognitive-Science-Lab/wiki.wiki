@@ -10,4 +10,4 @@ Detecting eye tracking device malfunction:
 - If you have to restart more than once, try the other booth if free or send the participant down to VR. Use the priority scheme to decide.
 - If you recorded anything before eye-tracking calibration, make sure to update the log and record appropriately when calibration fails. 
 
->> For any major problems, contact Kat at 613-298-7302
+>> For any major problems, contact Kat at 613-298-7362
