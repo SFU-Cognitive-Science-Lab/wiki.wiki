@@ -155,3 +155,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
 | 5 | 4 | 10504 | ET | N | F | 10:32 | 11:12 | Expirment went well.| IS |
 | 2 | 6 | 20206 | VR | Y | M | 10:55 | 11:10 | Didn't care, stopped spinning the cube and just answered as fast as possible. | TN|
+| 0 | 1 | 10001 | ET | N | M | 11:18 |  | Asked a few general questions in the begining.| IS |
+| 1| 4 | 10104 | ET | N | F | 11:36 |  | | IS |
