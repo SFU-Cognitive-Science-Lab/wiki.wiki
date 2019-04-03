@@ -161,3 +161,9 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 2| 6 | 10206 | ET | C | F | 12:06 |12:51 | Program froze in booth 4 had to let participant leave | IS |
 | 1 | 4 | 30104 | 3D | N | F | 12:40 |  | Eyetracker in booth 6 not working so had to move participants to 3D version. She did not finish the experiment she ran out of time said the experiment was really hard | IS |
 | 3| 8 | 10308 | ET | N | F | 1:35 |  | had to recalibrate the eye tracker a few times both rooms are very hot inside. The experiment froze again had to let the participant leave. After pushing all of the buttons a lot then the expirment worked again but again it was freezing/stoping.| IS |
+
+
+### April 3rd 
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 4 | 1 | 10401 | ET |  | M | 10:43 |  |  | KD |
