@@ -37,11 +37,11 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 12 | 20513 | VR | N | F | 12:40 | 1:25 | Swapped from Eyetracking condition after exp crashed in trial1 | Robin |
 | 0 | 14 | 30014 | 3D | N | F | 1:28 | 1:50 | didn't learn it | KD |
 | 5 | 13 | 20513 | VR | G | F | 1:33 | 2:10 | Froze briefly | Thomas |
-| 0 | 14 | 20014 | VR |  | F | 2:29 |  |  |  |
+| 0 | 14 | 20014 | VR | Y | F | 2:29 | 4:25 | 1 freeze, trial errors | TT |
 | 1 | 5 | 10105 | ET | G | M | 2:29 | 2:55 |  | KD |
 | 5 | 13 | 30513 | 3D | G | F | 2:35 | 3:00 |  | KD |
 | 1 | 3 | 20103 | 3D | G | F | 3:22 | 4:07 |  | KD |
-| 1 | 3 | 30103 | VR |  |  | 2:29 |  |  |  | 
+| 1 | 3 | 30103 | VR | N | F | 2:29 | 3:25 | Sunject sometimes not sure what cube they were on | TT | 
 | 5 | 13 | 10513 | ET | N | F | 3:40 | 4:19 | asked me how to categorize | KD |
 
 ### March 14
@@ -108,7 +108,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 2 | 17 | 20217 | VR | Y - But did not wear during exp | F | 1:40 | 2:05 | Learned Successfully :) | RCAB |
 | 3 | 15 | 30315 | 3D | N | F | 2:27 | 2:55 |  | KD |
 | 2 | 22 | 20222 | ET | G | F | 2:32 | 2:52 | initially didn't work, switched out for other eye tracker and got it to work. also lagging. left early bc lagging too much | KD |
-| 3 | 19 | 20319 | VR | N | M | 2:30 | 3:22 | Rested at one point and looked away during Trial | TT |
+| 3 | 19 | 20319 | VR | N | M | 2:30 | 3:22 | Rested at one point and looked away during Trial, had arm fatigue | TT |
 | 4 | 20 | 20420 | VR | N | M | 3:37 |  | Headache after 60 trials and left | TT |
 | 4 | 3 | 30403 | 3D | G | M | 3:40 |  |  | KD |
 
@@ -161,6 +161,9 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 2| 6 | 10206 | ET | C | F | 12:06 |12:51 | Program froze in booth 4 had to let participant leave | IS |
 | 1 | 4 | 30104 | 3D | N | F | 12:40 |  | Eyetracker in booth 6 not working so had to move participants to 3D version. She did not finish the experiment she ran out of time said the experiment was really hard | IS |
 | 3| 8 | 10308 | ET | N | F | 1:35 |  | had to recalibrate the eye tracker a few times both rooms are very hot inside. The experiment froze again had to let the participant leave. After pushing all of the buttons a lot then the experiment worked again but again it was freezing/stoping.| IS |
+| 4 | 1 | 20401 | VR | N | M | 12:33 | 12:54 | Subject supported arm with non-dominant to prevent fatigue, took time to switch hands at trial 100. Subject had previous VR experience. | TT |
+| 5 | 4 | 20504 | VR | N | M | 1:32 | 2:21 | Subject wears glasses but did not need them for the experiment. | TT |
+
 
 
 ### April 3rd 
@@ -175,3 +178,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 14 | 10414 | ET | N | M | 2:25 | 2:54 | Finished really fast | IS|
 | 3 | 8 | 30308 | 3D | N | F | 3:22 | 3:56 |She said it took her awhile to get the hang of the expirement.| IS |
 | 5 | 23 | 10523 | ET | N | F | 3:40 | - |  | IS|
+| 1 | 17 | 20117 | VR | N | M | 2:39 | 2:59 | Subject readjusted position at trial 36. Fast learner, also had previous VR experience. | TT |
+| 2 | 19 | 20219 | VR | N | M | 3:25 | 4:07 | Subject was a non-learner
