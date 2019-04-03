@@ -166,4 +166,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 ### April 3rd 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 4 | 1 | 10401 | ET |  | M | 10:43 |  |  | KD |
+| 4 | 1 | 10401 | ET |  | M | 10:43 | 11:10 |  | KD |
