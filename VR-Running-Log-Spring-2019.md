@@ -41,7 +41,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 1 | 5 | 10105 | ET | G | M | 2:29 | 2:55 |  | KD |
 | 5 | 13 | 30513 | 3D | G | F | 2:35 | 3:00 |  | KD |
 | 1 | 3 | 20103 | 3D | G | F | 3:22 | 4:07 |  | KD |
-| 1 | 3 | 30103 | VR | N | F | 2:29 | 3:25 | Sunject sometimes not sure what cube they were on | TT | 
+| 1 | 3 | 30103 | VR | N | F | 2:29 | 3:25 | Subject sometimes not sure what cube they were on | TT | 
 | 5 | 13 | 10513 | ET | N | F | 3:40 | 4:19 | asked me how to categorize | KD |
 
 ### March 14
