@@ -171,5 +171,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 0 | 8 | 10008 | ET | G | M | 11:25 | 12:23 |  | KD |
 | 1 | 17 | 10117 | ET | G | F | 12:28 | 1:23 |  | KD |
 | 2 | 19 | 10219 | ET | N | M | - | 2:07 | - | KD |
-| 3 | 13 | 10313 | ET | G | M | 2:12 |  | - | IS |
+| 3 | 13 | 10313 | ET | G | M | 2:12 | 3:00 | Understood the expirement | IS |
 | 4 | 14 | 10414 | ET | N | M | 2:25 | 2:54 | Finished really fast | IS|
