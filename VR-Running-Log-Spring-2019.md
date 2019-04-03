@@ -169,4 +169,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 1 | 10401 | ET | N | M | 10:43 | 11:10 |  | KD |
 | 5 | 4 | 10504 | ET | N | F | 11:34 | 12:10 | stood up and turned around to ask a question | KD |
 | 0 | 8 | 10008 | ET | G | M | 11:25 | 12:23 |  | KD |
-| 1 | 17 | 10117 | ET | G | F | 12:28 |  |  |  |
+| 1 | 17 | 10117 | ET | G | F | 12:28 | 1:23 |  | KD |
