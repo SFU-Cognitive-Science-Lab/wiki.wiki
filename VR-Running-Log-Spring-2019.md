@@ -153,7 +153,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 ### April 1st 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 5 | 4 | 10504 | ET | N | F | 10:32 | 11:12 | Experiment went well.| IS |
+| (5) | (4) | (10504) | ET | N | F | 10:32 | 11:12 | Experiment went well. SOoooooOOO Kat accidentally used these same numbers later on. tried to separate the two data files, worked for gazedata but not for trial level (so the second one overwrote the first). fixed gazedata file to reflect this, but basically had to drop this one. -KD | IS |
 | 2 | 6 | 20206 | VR | Y | M | 10:55 | 11:10 | Didn't care, stopped spinning the cube and just answered as fast as possible. | TN|
 | 0 | 1 | 10001 | ET | N | M | 11:18 |11:59| Asked a few general questions, no issues with the ET or expirment| IS |
 | 1| 4 | 10104 | ET | N | F | 11:36 | 12:03 | No issues with ET or experiment | IS |
