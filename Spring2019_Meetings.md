@@ -135,3 +135,17 @@
 - usable data limited (esp in e/t, vr versions)
 - unplug eye trackers when participants finish (they get tired @ end of day??)
 
+# April 3
+## startrak
+- mark organized paper, went over methods and results 
+- reorganized figures
+- still need to: write letter (Mark), add bronze & GM means for each measure (Tyrus), check figure numbering (Kayla?)
+- read over full paper
+
+## vr
+- (issue with Mary)
+- still gathering data
+- exclude only people who don't learn /anything/ rather than people who don't learn perfectly
+
+## feedback  
+- waiting to hear back from conference
