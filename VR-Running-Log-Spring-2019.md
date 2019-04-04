@@ -185,4 +185,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
 | 4 | 12 | 10412 | ET | G | M | 9:40 |  |  | KD |
-| 4 | 1 | 30401 | 3D | C | F | 9:44 |  |  | KD |
+| 4 | 1 | 30401 | 3D | N | F | 9:44 |  |  | KD |
