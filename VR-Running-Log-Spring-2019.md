@@ -180,3 +180,9 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 5 | 23 | 10523 | ET | N | F | 3:40 | - |  | IS|
 | 1 | 17 | 20117 | VR | N | M | 2:39 | 2:59 | Subject readjusted position at trial 36. Fast learner, also had previous VR experience. | TT |
 | 2 | 19 | 20219 | VR | N | M | 3:25 | 4:07 | Subject was a non-learner
+
+### April 4
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 4 | 12 | 10412 | ET | G | M | 9:40 |  |  | KD |
+| 4 | 1 | 30401 | 3D | C | F | 9:44 |  |  | KD |
