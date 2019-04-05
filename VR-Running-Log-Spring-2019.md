@@ -196,4 +196,4 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 5 | 4 | 30504 | 3D | N | F | 1:29 |2:20 |   |EH|
 | 1 | 17 | 30117 | 3D | N | M | 2:25 |2:53 |   |KD|
 | 4 | 0 | 10400 | ET | N | M | 2:48 |3:13 |   |KD|
-| 4 | 9 | 20409 | VR | N | M | 11:47 | | |SN|
+| 4 | 9 | 20409 | VR | N | M | 11:47 | | restarted experiment after 5 minutes because I entered a wrong condition |SN|
