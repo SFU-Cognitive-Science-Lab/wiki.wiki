@@ -194,3 +194,5 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | NA | NA | NA | ET | G| M| 12:30 | 12:30 | EYE TRACKER FAILED TO CALIBRATE -- ALL OTHER CONDITIONS WERE DOWN | EH |
 | 4| 9 | 10409 | ET | G| M | 12:30 | 1:30| Did not learn | EH |
 | 5 | 4 | 30504 | 3D | N | F | 1:29 |2:20 |   |EH|
+| 1 | 17 | 30117 | 3D | N | M | 2:25 |2:53 |   |KD|
+| 4 | 0 | 10400 | ET | N | M | 2:48 |3:13 |   |KD|
