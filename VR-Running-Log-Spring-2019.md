@@ -200,7 +200,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 ### April 5
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 4 | 9 | 20409 | VR | N | M | 11:47 | | restarted experiment after 5 minutes because I entered a wrong condition |SN|
+| 4 | 9 | 20409 | VR | N | M | 11:47 | 12:45 | restarted experiment after 5 minutes because I entered a wrong condition |SN|
 | 0 | 8 | 30008 | 3D | N | M | 12:18 | |   |KD|
 | 0 | 18 | 10018 | ET | C | M | 12:40 | 1:03 |   |KD|
 | 2 | 19 | 30219 | 3D | N | M | 12:45 | 1:05 | "array index out of range" error....  |KD|
