@@ -188,8 +188,9 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 4 | 1 | 30401 | 3D | N | F | 9:44 |  |  | KD |
 | 3 | 7 | 10307 | ET | N | M | 10:16 | 10:33 |  | KD |
 | 3 | 13 | 20313 | VR | N | M | 10:30| 11:05 |  | P |
-| 4 | 14 | | VR | N | M | 12:55 | 1:22 | Half-Learner, made guesses based on one side. Said he had figured out one side | P |
-| 5 | 23 | 20523 | VR | Y - contacts | M | 1:48 | 2:29 | Needed to take a break at trials 61 and 62. Ended early after reports of eye-strain | RB |
-| 1 | 17 | 30117 | 3D | N | M | 2:30 | 2:56 |  | KD |
-| 4 | 0 | 10400 | ET | N | M | 2:54 | 3:18 |  | KD |
-| 3 | 7 | 20307 | VR | N | M | 2:38 | 3:15 | Was just randomly guessing as of trial 70 onwards | RB |
+| 3| 23 | 10323 | ET | N| M | 11:35 | 12:10|  | EH |
+| NA | NA | NA | VR| N | M| 11:30 | 11:35 | VR NONRESPONSIVE - FIXED NOW| EH|
+| NA | NA | NA | 3D | N | M | 11:35 |11:40 | 3D NONRESPONSIVE - FIXED NOW | EH |
+| NA | NA | NA | ET | G| M| 12:30 | 12:30 | EYE TRACKER FAILED TO CALIBRATE -- ALL OTHER CONDITIONS WERE DOWN | EH |
+| 4| 9 | 10409 | ET | G| M | 12:30 | 1:30| Did not learn | EH |
+| 5 | 4 | 30504 | 3D | N | F | 1:29 |2:20 |   |EH|
