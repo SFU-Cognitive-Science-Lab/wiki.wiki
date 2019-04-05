@@ -207,7 +207,6 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 3 | 23 | 20323 | VR | G(taken off) | F | 12:48 | 1:39 |  |SN|
 | 4 | 0 | 20400 | VR | N | M | 1:50 | 2:17 | learned really fast |SN|
 | 3 | 13 | 30313 | 3D | N | F | 1:30 | 1:59 | | PL |
-| 0 | 18 | 20018 | VR | N | M | 2:30 | 3:05 | | PL |
-|  |  |  | VR | N | M | 2:30 | 3:05 | | PL |
+| 0 | 18 | 20018 | VR | N | M | 2:30 | 3:00 | | PL |
 |0| 18 | 30018| 3D | N |F | 2:30 |  | | EH |
 | NA | NA | NA | ET | N | M | 2:30 | 2:35 | eye tracking would not calibrate -- tried twice | EH |
