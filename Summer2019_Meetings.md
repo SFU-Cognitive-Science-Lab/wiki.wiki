@@ -19,8 +19,10 @@
 - want to look into what people have written about user interfaces
 - Interaction Design: Beyond human computer interaction (sharp, rogers, & preece 2015) (cmpt 363 textbook)
 
-# for next week:
+## for next week:
 - looking into interface things, category learning + interface ? (everyone)
 - adding levels to game (Sean)
 - visual stuff for ui (Thomas)
 - going to run ui experiment this summer (use current ethics) (Kat will do RPS app)
+
+# May 15
