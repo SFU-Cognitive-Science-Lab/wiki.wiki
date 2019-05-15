@@ -47,3 +47,4 @@
 - it is on collector use (Mary)
 - some data dropped (??)
 - kat will get e/t version to fix level table this week
+- first analyses: learning curves, optimization
