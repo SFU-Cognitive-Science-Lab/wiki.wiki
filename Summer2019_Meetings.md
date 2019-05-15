@@ -1,25 +1,25 @@
-### May 8
+# May 8
 
 ## summer goals
 
-# feedback
---legit paper
---will look at old experiment data (I think??) with new analyses
+### feedback
+-legit paper
+-will look at old experiment data (I think??) with new analyses
 
-# vr
+### vr
 -analyzing the data we have from spring 
 -(need to check applicability of workflow/analysis things)
 -data is on Mary (collector user)
 -optimization should improve w increased difficulty/cost
 -criterion point, learning curves, attention to relevant vs irrelevant
 
-# ui
+### ui
 -interface first version, game first version done
 -(on computer to start, then will progress to vr)
 -want to look into what people have written about user interfaces
 -Interaction Design: Beyond human computer interaction (sharp, rogers, & preece 2015) (cmpt 363 textbook)
 
-## for next week:
+# for next week:
 -looking into interface things, category learning + interface ? (everyone)
 -adding levels to game (Sean)
 -visual stuff for ui (Thomas)
