@@ -47,4 +47,4 @@
 - it is on collector use (Mary)
 - some data dropped (??)
 - kat will get e/t version to fix level table this week
-- first analyses: learning curves, optimization, fix duration (note lag...)
+- first analyses: learning curves, optimization, fix duration (note lag...), fb analyses eg. p2 reaction time, p4 reaction time...etc.
