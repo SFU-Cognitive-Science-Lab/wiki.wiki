@@ -34,3 +34,10 @@
 - thomas added coloured boxes, movement of (something?)
 - more levels added to game (sean) --> # enemies, speed etc changes w level
 - main menu added
+- learning association bw buttons & effects vs. being told associations (do you put the bullets or the enemies on the ui button?)
+- learning/explore mode (no time pressure, testing out interface)
+- look stuff up about UI class (cmpt 363)...what are the "standards" of UI design
+- tyrus ???
+- abstract buffet next week!
+
+### 
