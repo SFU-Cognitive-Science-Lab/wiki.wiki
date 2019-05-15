@@ -3,8 +3,8 @@
 ## summer goals
 
 # feedback
--legit paper
--will look at old experiment data (I think??) with new analyses
+--legit paper
+--will look at old experiment data (I think??) with new analyses
 
 # vr
 -analyzing the data we have from spring 
