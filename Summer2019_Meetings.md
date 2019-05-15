@@ -26,3 +26,11 @@
 - going to run ui experiment this summer (use current ethics) (Kat will do RPS app)
 
 # May 15
+
+### startrak
+- resubmitted? recently??
+
+### ui
+- thomas added coloured boxes, movement of (something?)
+- more levels added to game (sean) --> # enemies, speed etc changes w level
+- main menu added
