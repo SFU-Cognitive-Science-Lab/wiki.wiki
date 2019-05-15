@@ -38,6 +38,12 @@
 - learning/explore mode (no time pressure, testing out interface)
 - look stuff up about UI class (cmpt 363)...what are the "standards" of UI design
 - tyrus ???
-- abstract buffet next week!
+- abstract buffet next week! look for things that could go in the intro...established things about principles, factors of UI design...anecdotal, historical perspectives on UI design
+- microsoft HCI database
+- will vote on name next meeting (SLOTH, MESA, NOVEX, HOTKEY...other?)
 
-### 
+### vr
+- tyrus split up data
+- it is on collector use (Mary)
+- some data dropped (??)
+- kat will get e/t version to fix level table this week
