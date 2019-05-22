@@ -44,7 +44,20 @@
 
 ### vr
 - tyrus split up data
-- it is on collector use (Mary)
+- it is on collector user (Mary)
 - some data dropped (??)
 - kat will get e/t version to fix level table this week
-- first analyses: learning curves, optimization, fix duration (note lag...), fb analyses eg. p2 reaction time, p4 reaction time...etc.
+- first analyses: learning curves, optimization, fix duration (note lag... (?)), fb analyses eg. p2 reaction time, p4 reaction time...etc.
+
+# May 22
+## UI
+- thomas updated: sounds + colours + animation (looks great!)
+- pinky finger should be back 1 vs. start over from top ??
+- can toggle on/off animation, colour, sounds
+- sean worked on game...UI integrated w first 3 levels
+- 1: first 3, 2: new 3, 3: all 6
+- feedback on game so far: feels like can't shoot when close, maybe introduce 2 new ones at a time instead of 3?, adjust speed? (easy v medium v hard), produce bullets faster. maybe 2 levels for each new set of 3? level length contingent on success (eg. 10 in a row to get out)? maybe didn't focus on interface itself, enemies walk back and forth? 
+
+- everyone should play game once it is "ready" ! (2 weeks) be ready to give feedback
+- voting on name: 
+
