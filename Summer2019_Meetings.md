@@ -61,3 +61,41 @@
 - everyone should play game once it is "ready" ! (2 weeks) be ready to give feedback
 - voting on name: 
 
+# May 29th 
+ABSTRACT BUFFET MOVED TO NEXT WEEK
+
+Notes for the UI
+	- Make the bottom left corner indicator larger
+	- Show tutorial instructions at center screen in beginning of level.
+	- Ye olde yerkes dodson : how fast should the aliens move
+		○ Would be a useful IV for measuring impact of speed (time constraints
+	- Make sure that aliens match coloured button. We aren't measuring ability to learn categories; we are measuring ease of learning a novel interface.
+	- Mini game to get learning data across levels.
+
+We discussed how to Stress test the interface by doing
+	- Normal Rounds: standard game
+		○ Time between consecutive key presses
+		○ # misses
+		○ # wrong bullets selected for target
+		○ # accurate shots
+		○ # correct bullet selected
+		○ # aliens escaped
+	- Speed rounds: aliens moving faster, or double the number of aliens
+		○ Time between consecutive key presses
+		○ # misses
+		○ # wrong bullets selected for target
+		○ # accurate shots
+		○ # correct bullet selected
+		○ # aliens escaped
+	- Accuracy rounds: 10 bullets to 10 aliens
+		○ Time between consecutive key presses
+		○ # misses
+		○ # wrong bullets selected for target
+		○ # accurate shots
+		○ # correct bullet selected
+		○ # aliens escaped
+	- Mini-game single shot reaction time tests
+		○ Time between consecutive key presses
+		○ Correct bullet?
+		○ Optimal path chosen (no backstepping)
+
