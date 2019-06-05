@@ -64,7 +64,7 @@
 # May 29th 
 ABSTRACT BUFFET MOVED TO NEXT WEEK
 
-Notes for the UI
+## ui notes
 	- Make the bottom left corner indicator larger
 	- Show tutorial instructions at center screen in beginning of level.
 	- Ye olde yerkes dodson : how fast should the aliens move
@@ -72,7 +72,7 @@ Notes for the UI
 	- Make sure that aliens match coloured button. We aren't measuring ability to learn categories; we are measuring ease of learning a novel interface.
 	- Mini game to get learning data across levels.
 
-We discussed how to Stress test the interface by doing
+### interface stress test?
 	* Normal Rounds: standard game
 		* Time between consecutive key presses
 		* # misses
