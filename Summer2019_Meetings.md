@@ -73,29 +73,29 @@ Notes for the UI
 	- Mini game to get learning data across levels.
 
 We discussed how to Stress test the interface by doing
-	- Normal Rounds: standard game
-		- Time between consecutive key presses
-		- # misses
-		- # wrong bullets selected for target
-		- # accurate shots
-		- # correct bullet selected
-		- # aliens escaped
-	- Speed rounds: aliens moving faster, or double the number of aliens
-		- Time between consecutive key presses
-		- # misses
-		- # wrong bullets selected for target
-		- # accurate shots
-		- # correct bullet selected
-		- # aliens escaped
-	- Accuracy rounds: 10 bullets to 10 aliens
-		- Time between consecutive key presses
-		- # misses
-		- # wrong bullets selected for target
-		- # accurate shots
-		- # correct bullet selected
-		- # aliens escaped
-	- Mini-game single shot reaction time tests
-		- Time between consecutive key presses
-		- Correct bullet?
-		- Optimal path chosen (no backstepping)
+	* Normal Rounds: standard game
+		* Time between consecutive key presses
+		* # misses
+		* # wrong bullets selected for target
+		* # accurate shots
+		* # correct bullet selected
+		* # aliens escaped
+	* Speed rounds: aliens moving faster, or double the number of aliens
+		* Time between consecutive key presses
+		* # misses
+		* # wrong bullets selected for target
+		* # accurate shots
+		* # correct bullet selected
+		* # aliens escaped
+	* Accuracy rounds: 10 bullets to 10 aliens
+		* Time between consecutive key presses
+		* # misses
+		* # wrong bullets selected for target
+		* # accurate shots
+		* # correct bullet selected
+		* # aliens escaped
+	* Mini-game single shot reaction time tests
+		* Time between consecutive key presses
+		* Correct bullet?
+		* Optimal path chosen (no backstepping)
 
