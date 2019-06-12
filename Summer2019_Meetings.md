@@ -99,3 +99,15 @@ ABSTRACT BUFFET MOVED TO NEXT WEEK
 		* Correct bullet?
 		* Optimal path chosen (no backstepping)
 
+# June 5
+
+{abstract buffet}
+
+# June 12
+- how will exnovo work w more productivity-focused programs (i.e. not games)
+- API available (for microsoft for sure, will check for apple)...can use to map interface commands to real program commands
+- spatial considerations? i.e. moving wrist to make selections vs tapping finger
+- what's the _most intuitive_ thing that will scale to people doing real work/real productivity <-- this is our goal
+- how will people learn these things...how do you make it easier for people to learn...training mode? customizability? 
+
+
