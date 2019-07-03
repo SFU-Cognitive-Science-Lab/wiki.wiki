@@ -113,7 +113,7 @@ ABSTRACT BUFFET MOVED TO NEXT WEEK
 
 # July 3
 
-## vr data
+### vr data
 - need to get vr/3d data into sql table (but requires new sqlimport?)
 - add a new condition to existing SQLImport (ExpLvl, TrialLvl, FixLvl)
 - will ask cal to look at (otherwise kat will try to do)
@@ -124,11 +124,11 @@ ABSTRACT BUFFET MOVED TO NEXT WEEK
 
 - (analyze w some clustering/AI techniques if anyone wants to learn/work on)
 
-## misc
+### misc
 - will pick a day to go over matlab, explain data formatting slash where stuff is located (next meeting)
 - in the meantime, look over matlab resources (sent out by kat today)
 
-## feedback
+### feedback
 - build model from asset (big data set), then see if it extends to others
 - extension across conditions? (especially: across fixed/self-paced)
 - what influences speed of learning?
@@ -136,7 +136,7 @@ ABSTRACT BUFFET MOVED TO NEXT WEEK
 
 - mini pre-experiment tests to determine whether they will learn?? based on predictors we establish from experimental data
 
-## UI
+### UI
 - new shootout mode: enemy appears in centre, participant reacts (enemies one at a time)
 - we measure RT/UI use
 - shootout mode saves participant data
