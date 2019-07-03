@@ -111,3 +111,38 @@ ABSTRACT BUFFET MOVED TO NEXT WEEK
 - how will people learn these things...how do you make it easier for people to learn...training mode? customizability? 
 
 
+# July 3
+
+## vr data
+- need to get vr/3d data into sql table (but requires new sqlimport?)
+- add a new condition to existing SQLImport (ExpLvl, TrialLvl, FixLvl)
+- will ask cal to look at (otherwise kat will try to do)
+- kat will send him format of final table to match
+
+- people who want to be involved in the vr paper: sean, ishan, emma, thomas, robin
+- need to write analysis code, review/verify, format data, and then write, do stats, produce plots, etc. 
+
+- (analyze w some clustering/AI techniques if anyone wants to learn/work on)
+
+## misc
+- will pick a day to go over matlab, explain data formatting slash where stuff is located (next meeting)
+- in the meantime, look over matlab resources (sent out by kat today)
+
+## feedback
+- build model from asset (big data set), then see if it extends to others
+- extension across conditions? (especially: across fixed/self-paced)
+- what influences speed of learning?
+- {what measures best illustrate what people are doing during feedback...and how do we predict from this}
+
+- mini pre-experiment tests to determine whether they will learn?? based on predictors we establish from experimental data
+
+## UI
+- new shootout mode: enemy appears in centre, participant reacts (enemies one at a time)
+- we measure RT/UI use
+- shootout mode saves participant data
+- what data do we want to collect??
+
+- final version will somehow combine game modes (learn in regular, test in shootout??)
+
+
+
