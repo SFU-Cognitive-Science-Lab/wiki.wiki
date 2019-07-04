@@ -215,10 +215,35 @@ The experiment has been modified and is up on all the computers to reflect this 
 
 This is an eyetracking study. Runs in booths 3, 5, 7 and 9.
 ### Resources == *http://cslab.psyc.sfu.ca/wiki/index.php/ParticipantRunningProcedures
-### Running Log ==
-Please remember to fill in both the paper and the wiki logs
-Start with subject #3000
-'''Apr 8 2009''' : e.g. 3700 5 M C 45min CM
-'''April 10, 2012'''
-*3018 5 F G 35min -Had glasses but said she could see fine without them, took them off to help calibration. Lots of issues with this running. Auto update closed experiment, but since she was on instructions we restarted. She noted that she had participated in a similar experiment in the past, possibly one of the earlier ALCCCs. I am not sure if the experiment finished properly because when she left the booth an error was on the screen. Drawing error 0x887601c2 Line 865 Error# 11011. SH
-*3019 3 M N 30 min. SH
+
+# Alccc4 (MUCAL40) Experiment Notes
+
+== Purpose: ==
+
+1. To establish if the spatial interactions of features at close distances result in qualitatively different gaze patterns, and
+2. To establish of the distance/size might explain the perseveration effect found in Alccc/Alccc2 by comparing the perseveration of the far features to the close features
+
+# Alccc6 Experiment Notes
+
+Running log can be found [[Alccc6_Log_(Fafac42)]].
+
+The primary investigation here is the use of a unique category structure:
+
+A 000<br>
+A 001<br>
+A 010<br>
+B 011<br>
+B 100<br>
+C 101<br>
+C 110<br>
+D 111
+
+The idea here is see what effect on the fixation durations to Feature 1 stimuli there is based on having more or less categories associated with a particular value of it. There's actually quite a few interesting analyses that can be done here:
+
+3 vs 2 vs 1<br>
+3 vs 2+2 vs 1<br>
+B vs C<br>
+
+The manipulation is simply large features vs. small features. That's it.
+
+Alccc7 Experiment Notes
