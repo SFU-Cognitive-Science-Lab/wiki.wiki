@@ -230,3 +230,15 @@ This is completely theoretical and I might not know what I'm talking about: in o
 * M.L. Platt and P.W. Glimcher, Neural correlates of decision variables in parietal cortex, Nature 400 (1999), pp. 233–238.
 * R. Bogacz and K. Gurney, The basal ganglia and cortex implement optimal decision making between alternative actions, Neural Comput. 19 (2007), pp. 442–477. 
 * . Brown et al., Simple networks that optimize decisions, Int. J. Bifurcat. Chaos 15 (2005), pp. 803–826.
+
+
+### Barbur, J. (2004). Learning from the pupil: Studies of basic mechanisms and clinical applications. In ''The Visual Neurosciences'', Eds. L. M. Chalupa and J. S. Werner, Cambridge,MA: MIT Press. 641-656
+
+
+This is a chapter from The Visual Neurosciences. The chapter is largely from a clinical perspective but it offers some ideas of the physiology of pupillary changes. It's based on establishing dissociations of functional regions from patient populations. 
+
+The initial argument is that researchers should distinguish between a steady state and a transient state component to the pupillary light reflex. The steady state component is the element of pupil light reflex that is affected by the change in luminance. The transient state component is another part of the pupil reflex. It is responsive to a number of different frequencies - like different types of flashing lights. In the literature, the components are often treated as one, which Barbur thinks is a problem. Much of the paper is supporting the idea that the transient state component is influenced by the geniculostriate projection and the primary visual cortex.
+
+The sympathetic system innervates the dilator of the iris, and causes mydriasis (dilation) upon activation. The parasympathetic system innervates the constrictor of the iris and causes miosis (constriction) upon activation. Researchers know more about the latter, and this is where much of the research is conducted. Important structures within the parasympathetic-constriction pathway are the Erdinger-Westphal nucleus (EW), ciliary ganglion and short ciliary nerves. An important input to the EW is a projection through the olivary pretectal nucleus. Inhibition of the parasympathetic system comes from a noradrenergic pathway from the nucleus coerculus to the EW complex and a second pathway from the A1/A5 nuclei in the brain stem through the hypothalamus.
+
+Work with hemineglect patients shows that there is a pupillary response to motion even if the participant reports full blindness on one side of the visual field. Hemineglect patients presented with Gaussian grated images do not show a pupillary response in their blind side. Pupillary response to chromatic gratings, however, are longer in latency than responses to achromatic gratings.
