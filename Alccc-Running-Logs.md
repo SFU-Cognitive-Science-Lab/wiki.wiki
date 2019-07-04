@@ -509,6 +509,265 @@ April 4, 2012
 * 3001 3 M N 30 JB
 * 3000 5 F N 26 JB
 
+'''Apr 8 2009''' : e.g. 3700 5 M C 45min CM
+'''April 10, 2012'''
+*3018 5 F G 35min -Had glasses but said she could see fine without them, took them off to help calibration. Lots of issues with this running. Auto update closed experiment, but since she was on instructions we restarted. She noted that she had participated in a similar experiment in the past, possibly one of the earlier ALCCCs. I am not sure if the experiment finished properly because when she left the booth an error was on the screen. Drawing error 0x887601c2 Line 865 Error# 11011. SH
+*3019 3 M N 30 min. SH
+
+# Alccc4 Running Log
+
+close condition
+
+8017 crashed
+8025 had something wrong but not sure what…?
+8031 gaze exclusion
+8059 didn't finish
+8065 didn't finish
+
+far condition
+
+8030 has no wiki record? okay this was 8025!
+one of the 8050s crashed
+8062 didn't finish
+8068 didn't finish
+
+On sql
+
+8048 F 3 1:59 2:30 f1+f2 . RJ
+8052 M 3 330-401 N f1+f2 SH
+8042 F 3 g 1053-1120 Non-learner f?+f? BL
+8047 F 3 235 305 f2+f3 JB
+8049 F 5 2:02 2:34 f1+f3 Overheard instructions. RJ
+8049 F 3 G 1154-1224 BL - *was accidentally entered as 8409 so problem solved.*
+8050 F 3 G 123-203 f3 JT
+8044 M 5 222-246 N Didn't know which locations were relevant. JT
+8053 F 5 333-406 C f1+f2 SH
+8054 F 3 N 225-312 f1+f3 JT/RD
+8045 M 7 235-304 N f1+f2 JT
+8043 f 7 n 1116-1202 f1+f3 BL
+8046 F 9 246-314 G f1+f2 JT
+8041 F 5 1129-1202 N f1+f3
+8051 F 5 N 135 212 f2+f3 JT
+8055 F 5 G 234-303 JT f1+f3 RAN IN TUMEM, rita first run
+
+To rescue
+
+*8048 M 5 236 307 f1+f2 JB
+*8052 M 7 G 143 219 f2+f1 JT Overheard instructions.
+*8042 M 7 1135-1205 N didnt learn
+*8041 m 7 no glasses 1031-1058 f1+f2 BL
+*8053 M 9 C 143-208 f2 JT Overheard instructions.
+*8051 F 9 2:05-2:48 f2 N Overheard instructions. RJ
+*8055 F 9 345-414 N f1+f3 SH
+*8054 F 7 342-424 N didn't know the features. SH
+*8045 F 9 1105-1148 N f1+f2 BL
+*8043 M 9 1148-1213 N f1+f3 JT
+*8046 F 9 232 300 f2+f3 N JB
+
+Experimenter error
+8044. F 5 C 1104-1139 calibration problems in the top row bl - *did not record to expLvl and worried about using same explvl as regular 8044*
+8045. F 9 1105-1148 N f1+f2 BL there was an 8045. in booth 9. and I don't know how the . could have got there. can't be parsed by ePrime.
+8047 M 5 250-330 f3+f2 N overheard debriefing, but did not overhear anything about which features were relevant. JT - *I couldn't find this one*
+
+Other:
+
+8050 F 7 2:03 Windows key - crashed. RJ *problem solved*
+
+
+
+Subject Gender Booth  Start End Comment Relevant Categories Initial
+
+8000 f 5 1027 1100 Glasses but not going to wear 12 JB
+
+8001 m 7 1031 1101 Glasses 13 JB
+
+8002 f 9 1046 1112 n 13 JB
+
+8003 f 3 4051 1116 c 23 JB
+
+8004 f 7 1139 1213 n cont 12 JT
+
+8005 f 3 1143 1230 n 12 JT
+
+8006 f 9 134  contacts 23 JB
+
+8007 f 7 138 217 contacts 13 JB
+
+8008 f 5 138 220? N 13 JB
+
+8009 m 3 143 220? glasse but wearing 12
+
+8010 f 3 228 259 n (Poor calib) Cal: 8010b 12 JT
+
+8011 f 5 234 309 c wanted door open 23 HT
+
+8012 m 7 249 319 n (too tall. did not want to ???? JT 12??
+
+8013 m 9 249 323 n (poor cal) 13 JT
+
+8014 m 5 336 411 C (left eye) 13 JB
+
+8015 f 9 342 407  contacts 23 JB
+
+8016 m 3 1020 1052 N 12 BL
+
+8017 f 5 1030 1109 Glasses Crashed with 4 blocks remaining.  She was on TrialPhase 2 (making a response), she pressed spacebar, and it crashed. Eprime error 11011.  I think she pressed Windows Key, b/c start menu came up. BL
+
+8018     
+
+8019 f  7 1040 1111 C 13 BL
+
+8020 f 3 1225 113 N Didn't understand categories 12 JB
+
+8021 f 7 1241 120 C 13 JB
+
+8022 f 5 1237 126 C top left not calibrated properly 13 JB
+
+8023 f 9 1257 126 C 23 JB
+
+8024
+
+*8025 f 7 147 220 N 23 might be something wrong with this one. might not be right subject number.JB --> this got written as 8030
+
+8026
+
+8027 f 3 118 147 G 23 JB
+
+8028
+
+8029 f 5 131 215 G 12 JB 
+
+8030
+
+8031 m 7 236 319 G had difficulty, unusable. 13 JB
+
+8032 m 9 240 320 N 13 JB
+
+8033 f 5 245 320 C 13 JB
+
+8034 f 3 257 336 C 23 JB
+
+8035 f 5 158 258 C 12 SH
+
+8036
+
+8037 m 5 305 332 G 13 SH
+
+8038 f 7 336 410 N 13 SH
+
+8039 f 340 424 N Probably didn't learn
+
+8040 F 548 -630 G Looking at all 3
+
+8041 F 5 1129-1202 N f1+f3 
+
+8042 M 7 1135-1205 N didnt learn
+
+8043 M 9 1148-1213 N f1+f3 JT
+
+8044 M 5 222-246 N Didn't know which locations were relevant. JT
+
+8045 M 7 235-304 N f1+f2 JT
+
+8046 F 9 246-314 G f1+f2 JT
+
+*8047 M 5 250-330 f3+f2 N overheard debriefing, but did not overhear anything about which features were relevant. JT <-- this is missing?
+
+8048 F 3 1:59  2:30       f1+f2                                    . RJ
+
+8049 F 5 2:02  2:34 f1+f3          Overheard instructions. RJ
+
+8050 F 7 2:03                      Windows key - crashed. RJ
+
+8051 F 9 2:05-2:48 f2 N     Overheard instructions. RJ
+
+8052 M 3 330-401 N f1+f2 SH
+
+8053 F 5 333-406 C f1+f2 SH
+
+8054 F 7 342-424 N didn't know the features. SH
+
+8055 F 9 345-414 N f1+f3 SH
+
+*****Jordan, I'm sorry I used all the wrong subject numbers today!!! 
+The paper log stopped at 8040.  So I started at 8041.  So 8041-8045 are repeated #s.  You will have to change the subject number afterward.
+
+5552 f 3 g 1005-1033 Mascara F1+F2 BL
+
+5553 f 5 not g 1008-1044 Mascara f1+f3 BL
+
+5554 m 7 This participant crashed, ans was re-ran as 8041
+
+5555 f 9 C 1015-1146 Mascara BL
+
+8041 m 7 no glasses 1031-1058 f1+f2 BL
+
+8042 F 3 g 1053-1120 Non-learner f?+f? BL
+
+8043 f 7 n 1116-1202 f1+f3 BL
+
+8044. F 5 C 1104-1139 calibration problems in the top row bl
+
+8045. F 9 1105-1148 N f1+f2 BL
+
+8046. F 9 232 300 f2+f3 N JB
+
+8047 F 3 235 305 f2+f3 JB
+
+8048 M 5 236 307 f1+f2 JB
+
+*IMPORTANT NOTE, FAFAC SUBJECTS WILL BE USING MUCAL LOG FROM HERE ON IN, MUCAL SUBJECTS WILL BE USING THIS LOG
+
+8049 F 3 G 1154-1224 BL
+
+8050 F 3 G 123-203 f3 JT
+
+8051 F 5 N 135 212 f2+f3 JT
+
+8052 M 7  G 143 219 f2+f1  JT Overheard instructions.
+
+8053 M 9 C 143-208 f2 JT Overheard instructions.
+
+Subject Gender Booth  Start End Comment Relevant Categories Initial
+
+8054 F 3 N 225-312 f1+f3 JT/RD 
+
+*8055 F 5 G 234-303 JT f1+f3 RAN IN TUMEM, rita first run <--subject was run in TUMEM
+
+*8056 F 7 244? C JT  CRASH! clicked spacebar after training and experiment closed. RERAN AS 8058 for SHITS AND GIGGLES. 
+
+8057 F 9 253? G RD rita first run
+
+![8058]! : F 7 250-316 C JT RERUN OF A PREVIOUS CRASH
+
+8059 F 3 331-[didnt finish 415] C RD 
+
+8060 F 5 345-415 N f1+f5  RD 
+
+8061 F 7 345-424 G f3 RD rotate chair after calibration. had trouble learning button categories.
+
+8062 M 9 11:10 - didn't finish.
+
+8063 M 7 11:10 - 11:33 G. JB
+
+8064 F 5 11:17 - 11:40. JB didn't finish.
+
+8065 M 3 11:17 - 11:40. JB didn't finish
+
+8066 M 9 11:37 - 12:08 G. JB.
+
+*8067 F 7 11:43 - ? G. JB - not getting it, data will be useless. <-- didn't finish
+
+8068 M 5 11:50 - ? C. JB - didn't finish
+
+8069 F 3 11:54 - 12:21 C. JB
+
+8070 M 9 1:00 - 1:34 N. JB 
+
+8071 M 7 1:04 -? C. JB - eye tracker crash.
+
+8072 F 5 1:09 - ? N. JB
+
 # Alccc6 (Fafac42)
 
 Subject # - Gender - Start time - Finish time - Corrective eye wear - Comments
@@ -589,3 +848,118 @@ Subject # - Gender - Start time - Finish time - Corrective eye wear - Comments
 * 1078 F 9 3:13 -3:49 C CM
 * 1079 M 3 3:38-4:13pm C CM
 * 1080 M 3 4:15- G
+
+# Alccc7 Running Logs
+
+'''MODUT56'''
+
+ONLY RUN ON BOOTHS 5,7,9 FOR NOW
+**Booth 3 - MODUT on desktop: "Cannot find file" - Look up MODUT56 in search and open it from there. 
+
+Subject # - Gender - Start time - Finish time - Confidence - Corrective eye wear - Comments
+
+
+*2000 7 F 1320-1349 100% N JB
+*2001 Crash
+*2002 Crash
+*2003 Crash
+*2004 9 M 1220-1303 (Showed up an hour early; forgot to type booth number and get conf./eyewear status) CS
+*2005 7 F 1250-1346 100% G (1 red box in lower right corner; couldn't get participant # to enter correctly; partipant knocked because confused about instructions) CS
+*2006 M 7 256-346 100% G CM/JT
+*2007 M 5 1104-1200 90% N stuck in the experiment shortcut for a while. It does not ask for booth number. Participant shows interest to the experiment since he is a cog major. Asked a question on if the numbers in the center matters. The experiment crashed (returned to the matlab script window) and re-opened again to the fixation numbers page. Since time has run out, I let the participants go. HW
+*20085 5 F 3:04 3:48 N RJ 90%  This got put as 20085
+*2009 9 F 3:02 3:46 N RJ 90%
+*2010 7 F 2:57 3:45 N RJ 90%
+*2011 3 M 3:08 4:03 N RJ 100%
+*2012 5 F 3:56 4:33 G RJ 90%
+*
+*
+*2015 M 9 10:04 n/a  n/a ran in sociology exp. Monster page crash, after "press any button". cannot find C://Alccc/Alccc7/Alccc7.m error message may have been on screen when Matlab was opened.  
+*2016 M 7 10:08 10:37 100%
+*2017 M 3 10:15 11:15? 100% Midway in exp (2 trials before the block finished), the experiment screen disappeared and the subject could see the matlab screen, and then the experiment resumed.  EDIT: Jordan says it's not an error.
+*2018 F 5/9 10:37/11:15 11:37 n/a crash in booth 5, after she had reached ~100% accuracy. cannot find C://Alccc/Alccc7/Alccc7.m error message may have been on screen when Matlab was opened.  No problems in booth 9, but I let her go after her hour is up.  EDIT: Jordan checked the traillvl otput.  She had actually finished.
+*2019. F 7 10:48 11:45 BL
+*2020 F 3 11:24 11:54 100% N JB
+*2021 M 7 12:00 12:29 95% N JB
+*2022 F 9 12:07 12:47 100% N JB
+*2023. F 9 12:59
+*2024 F 7 1:09
+*2025 F 5 1:09
+*2026 F 3 1:12
+*2027 F 9 3:00 3:52 40% Long hair but had hair tie. Had difficulty perceiving stimulus G VS
+*2028 M 7 3:11 3:54 100% Participant asked about the stop in the middle of the experiment G VS
+*2030 F 7 4:05 4:45 100% Corrective eye surgery, eyes became tired about 20 minutes into experiment. Asked many questions, but re-calibrated each time. Participant had trouble understanding controller buttons N VS
+*2031 F 9 12:10 12:36 100% N TL 
+*2032 M 7 12:10 12:40 100% N TL
+*2033 F 3 12:12 12:45 100% N TL
+*2034 F 9 12:46 13:13 100% C TL
+*2035 F 3 13:02 14:00 100% N TL
+*2036 M 3 2:15 2:45 100% N AT
+*2037 F 5  2:30 3:03 100% N AT
+*2038 M 7 2:58 3:34 100% N AT
+*2039 M 9 3:05 3:37 100% G AT
+*2040 M 5 3:10 3:45 80% N AT
+*2041 M 3 3:15 3:55 100% N AT PS. said bathroom break affected results
+*2042 M 5 4:02-4:30 100% N SH
+*2043 M 7 4:06 -4:45 80% G SH
+*2044 M 9 -> 3 12:54-1:58 G CS Ran in 9 - technical difficulties, so I called Caitlyn. Switched to 3 - more technical difficulties until Jordan showed up. Forgot to grab confidence rating because I was dealing with multiple other participants during debriefing.
+*2045 F 7 11:08 11:47 99% N HW 
+*2046 M 9 11:05 11:55 60% N HW Asked questions on "what is a category".
+*2048 F 5 2:09 2:45 100% N RJM moved around and swiveled at beginning but stopped once I read script.
+*2049 F 9 12:55 ??:?? ???% G CS
+*2050 F 7 11:05 11:42 N HW No question asked.
+*2051 F 5 12:54  1:26 100% N RJM
+*2052 F 7 12:59  1:27 100% N RJM
+*2053 F 5 1:54   2:31  100%  N RJM
+*2054 F 9 11:57 12:59 100% N CS
+*2055 F 7 12:06 1:00 100% N CS
+*2056 F 7 10:01 10:55 93% N HW participants had bangs partially covering the upper eyelid.
+*2057 F 9 10:09 10:41 100% G HW
+*2058 F 5 10:15 10:45 75% N HW The software update popped up, and it interrupted the experiment. Could not fix it. The participants seemed uncooperative and asked to leave. I clicked restart in 3 of the computers to solve the update issue.
+*2059 F 3 10:27 10:52 70% N HW I have to restart the experiment because it is running with the Windows taskbar appearing at the bottom. At one point, it affects the "press any button to continue" function. I reopened the experiment and recalibrated the participant. It seemed to be working now.
+*2060 M 9 10:59 11:32 90% N HW
+*2061 F 5 11:04 11:45 90% G HW
+*2062 F 3 11:11 12:07 98% N HW taskbar problem
+*2063 M 7 11:20 11:55 70% N HW taskbar problem
+*2064 M 7 1:03 1:42 100% C RJM said experiment was really hard as he came out of booth
+*2065 F 5 1:07 1:45 90% G RJM
+*2066 F 9 1:12 1:53 85% G RJM
+*2067 M 3 1:18 1:52 80% C RJM  had to run in booth 3 since all other booths were full, had bangs
+*2068 M 5 1:58 2:45 100% C RJM 
+*2069 F 7 2:03 2:41 90% C RJM asked for help and said she had no idea which category was which and she was just guessing, also an update message popped up asking to restart the computer and lagged for 3 min when I selected restart later. 
+*2070 F 9 2:12 3:02 100% C RJM asked for help because the screen was displaying 4 for a minute. as I was talking to her it went away.
+*2071 F 3 11:56 12:39 100% C Knocked because she thought the experiment froze, but it turned out to be just temporary. I also checked on her once because I thought she had a question, but it was actually 2073. CS
+*2072 M 5 12:03 12:43 100% N I checked to see if he had a question because 2071 knocked. Turned his head around when he did have a question. He confirmed that I told him not to worry about the experiment closing/opening, but he knocked anyway when it happened. CS
+*2073 M 7 12:10 1:04 100% N Had a question about what to do (confused). I told him that he should be using the feedback after his responses to improve his accuracy. I also checked on him when 2072 knocked because he had a question. CS
+* How are you supposed to know who is knocking when there are multiple participants running? 2071, 2072, and 2073 each had one question, but since they were all running in booths next to each other, I couldn't tell which. 
+*2074 F 3 12:46 1:40 100% N I checked in on her when someone else knocked with a question. CS
+*2075 M 9 1:03 1:38 100% N Experiment went to a black screen part of the way through. I couldn't get it to go back to the experiment, so I force-quit and restarted him. Then it happened again, and he had already used up about half his time, so I let him leave. CS
+*2076 F 7 1:11 1:54 100% G CS
+*2077 M 5 1:18 2:17 100% C CS
+*2078 F 3 10:02 10:30 100% N HW
+*2079 F 5 10:07 10:50 100% N HW
+*2080 F 7 10:18 10:49 60% C The participant tends to move a lot. HW
+*2081 F 5 11:06 11:44 80% N HW
+*2082 F 7 11:10 11:51 99% N HW 
+*2083 M 3 11:02 11:32 60% N The participant seemed confused about what the confident rating is asking. HW
+*2084 F 9 11:14 11:59 90% G HW
+*2085 F 5 1:00 1:36 100% G RJM
+*2086 F 7 1:06 1:40 100% N RJM
+*2087 M 3 1:13 1:45 100% G He said that he participated in FAPEL57 experiment in this room where he was in a dungeon sorting different colours into codes. Also as I was answering another participants question he said he finished so I gave the debrief and receipt but once I went to his booth there was a portion remaining, so I had force quit the remainder of the experiment. RJM
+*2088 M 9 1:17 1:52 90% N Had to run on booth 9 and experimenter before me mentioned that booth 9s eye tracker was having freezing problems but I had no problems. RJM
+*2089 M 7 1:56 2:29 75% N RJM
+*2090 F 5 2:00 2:16 100% N RJM said she had headache and wasn't feeling well so I had to force-quit and let her go
+*2091 M 9 2:05 2:41 95% N RJM
+*2092 M 3 10:03 11:16 100% C The participant had the experiment over an hour. I wanted to leave the room for next participant and told the participant that he was free to go.
+*2093 M 5 10:07 10:51 100% N At 10:12, I recalibrated the participant and restarted the experiment because it froze at the page with a door and color code. HW
+*2094 F 7 10:18 10:46 90% N The participant asked a question on which letter should be pressed. I explained the to her that the experiment was about the learning process of receiving feedback and giving the best guess. HW
+*2095 F 5 11:02 11:59 95% N HW
+*2096 F 7 11:08 11:48 99% C Phone was on the table. The participant seemed to care little about the experiment. HW
+*2097 M 9 11:14 12:01 80% G  The participant was on the first page for the most of the time since he did not know how to proceed. The "press a button to continue" notice was partially covered by the taskbar and the participant did not ask any question for 30 mins. He brought up the problem at 11:47. HW
+*2098 F 3 11:33 12:19 100% C participant was late. 2 of the participants (2095 2097 2098) couldn't finish the experiment on time. To leave rooms for the other group, I have to let them go. HW
+*2099 M 7 12:58 1:37 85% N RJM
+*2100 M 5 then 3 1:03 then 1:13 1:42 100% G Froze on booth 5 eight minutes after starting experiment. I moved him to booth 3 and restarted RJM
+*2101 M 9 1:09 1:47 100% G Took several calibration attempts RJM
+*2102 F 7 2:02 2:34 100% G RJM
+*2103 F 9 2:07 2:53 80% G asked if it was okay to keep getting low accuracy because she was confused. I just told her to try her best and to continue paying attention. RJM
+*2104 F 3 2:18 2:59 90% N Asked question about how to know which category colours fall in. I said to try her best. Also said that she had to leave at 3:00 and she thought it was a half an hour experiment so I let her go and force quit. RJM
