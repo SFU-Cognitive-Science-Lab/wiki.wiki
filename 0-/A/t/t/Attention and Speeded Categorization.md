@@ -1,1 +1,0 @@
-This project would investigate how speeding up a categorization task influences the attentional learning component.  What happens to attentional learning, and the patterns of eye fixations when things get speeded up.  We would need to look up all the speeded categorization work that has been done.
