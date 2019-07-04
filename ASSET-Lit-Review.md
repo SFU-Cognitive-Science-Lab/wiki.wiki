@@ -1,10 +1,15 @@
-* back to [[ASSET]]
-=Short summary articles=
-==Summary of the data clustering paper by Scott yang ( the math student that Paul Tupper hooked us up with).==
-Scott performed two types of clustering. 1. He cluster subjects based on reaction times over the course of the experiment. 2. He identified common patterns of fixation sequences. Both of these types of cluster used several steps of data porocessing, but neither were unreasonable. He used kmeans and hierarchical clustering to do the RTs. Finding several interesting patterns, such as a cluster of participants that spent a long time at the beginning but ended up the fastest group, and another cluster that didn't speed up at all. He also found interesting eye gaze patterns. The most common pattern was to look at a single feature, but the next most common pattern was to look back and forth between two features, while another pattern was to look at evereything. Scott mentioned using kolmogorov complexity as a measure that would require minimal processing because it did not need to compare sequences of the same length. Take home: data mining tools can be of real value when investigating large quantities of high demensional data. We should, in the long term, investigate these tools.
+Back to [[ASSET]]
+
+### Short summary articles
+
+#### Summary of the data clustering paper by Scott yang ( the math student that Paul Tupper hooked us up with).
+Scott performed two types of clustering. 
+1. He cluster subjects based on reaction times over the course of the experiment. 
+2. He identified common patterns of fixation sequences. 
+Both of these types of cluster used several steps of data porocessing, but neither were unreasonable. He used kmeans and hierarchical clustering to do the RTs. Finding several interesting patterns, such as a cluster of participants that spent a long time at the beginning but ended up the fastest group, and another cluster that didn't speed up at all. He also found interesting eye gaze patterns. The most common pattern was to look at a single feature, but the next most common pattern was to look back and forth between two features, while another pattern was to look at evereything. Scott mentioned using kolmogorov complexity as a measure that would require minimal processing because it did not need to compare sequences of the same length. Take home: data mining tools can be of real value when investigating large quantities of high demensional data. We should, in the long term, investigate these tools.
 [[AssetCluster.pdf]]
 
-==Arrington and Yates. The role of attentional networksin voluntary task switching. Psychonomic Bulletin & Review (2009). 16 (4). 660-665.==
+#### Arrington and Yates. The role of attentional networksin voluntary task switching. Psychonomic Bulletin & Review (2009). 16 (4). 660-665.==
 
 '''Experimental Question:''' What is the relation between multitasking performance and the three attentional networks (alerting, orienting, and executive control)?
 
@@ -28,10 +33,7 @@ ANT:
 
 '''Citation:''' Characteristics of one's multitasking performance, such as the likelihood of switching tasks and the delay between the switch, are determined in part by separate attentional networks.
 
-[[User:AdamBurnettAdamBurnett]] 10:57, 14 September 2009 (PDT)
-
-
-==DeCaro, M. S., Carlson, K. D., Thomas, R. D., Beilock, S. L. (2009). When and how less is more: reply to Tharp and Pickering. Cognition, 111, 415-421.==
+#### DeCaro, M. S., Carlson, K. D., Thomas, R. D., Beilock, S. L. (2009). When and how less is more: reply to Tharp and Pickering. Cognition, 111, 415-421.
 
 '''Cited: 0 times'''
 
@@ -50,15 +52,13 @@ When criterion was set to a higher number of consecutive correct responses, the 
 '''Citation'''
 
 High working memory means individuals will better categorize on both rule based tasks and information integration tasks
---[[User:MichaelMichael]] 13:38, 3 December 2009 (PST)
 
-==Engle, R.w. et al. (1999). Working Memory, short-term memory, and general fluid intelligence: a latent-variable approach. Journal of experimental psychology, 128, 309-331.==
+
+#### Engle, R.w. et al. (1999). Working Memory, short-term memory, and general fluid intelligence: a latent-variable approach. Journal of experimental psychology, 128, 309-331.
 
 '''Citation:''' Working memory span tasks date back to 1980 - Danemen and Carpenter's reading span task - with many variations since then: operation span (turner and Engle 1989) and counting span (Case, Kurland and Goldberg 1982). The 3 mentioned measurements in the title are related
 
---[[User:MichaelMichael]] 15:18, 15 December 2009 (PST)
-
-==Erickson, M. A. (2008). Executive attention and task switching in category learning: Evidence for stimulus-dependent representation. Memory & Cognition, 36 , 749==
+#### Erickson, M. A. (2008). Executive attention and task switching in category learning: Evidence for stimulus-dependent representation. Memory & Cognition, 36 , 749
 
 '''Experimental Question:'''Can people use stimulus dependent representations? In other words, can they use different systems with different category representations to classify different stimuli within the same category learning task?
 
@@ -68,26 +68,25 @@ High working memory means individuals will better categorize on both rule based 
 
 '''Citation:''' Supports the idea that people can use different systems of representation within a single category learning task. So, it supports idea of stimulus dependent representations. 
 
---[[User:AaronAncellAaronAncell]] 15:48, 3 November 2009 (PST)
+#### Kane, M. J., Hambrick, D. Z., & Conway, A. R. A. (2005). Working memory capacity and fluid intelligence are strongly related constructs: Comment on Ackerman, Beier, and Boyle (2005). Psychological Bulletin, 131 , 66
 
-==Kane, M. J., Hambrick, D. Z., & Conway, A. R. A. (2005). Working memory capacity and fluid intelligence are strongly related constructs: Comment on Ackerman, Beier, and Boyle (2005). Psychological Bulletin, 131 , 66==
 *This article does not report new experimental findings. Rather it is a comment on a paper by Ackerman et al (2005). It's primary worth consists of a reanalysis of 14 existing data sets obtained by others to determine the correlation between working memory (WMC) and general fluid intelligence (GF). This is in an effort to refute claims by Ackerman et al. that the correlation is only .45 accounting for 20% of shared variance. 
+
 '''Key Claims:'''
 ** latent-variable studies of young adults show generally put the correlation between working memory and general fluid intelligence between .60 and .80 indicating 35%-65% shared variance
 ** the authors reanalyzed 14 data sets representing a total of 3168 subjects and found that the median correlation was .72 (correlations in the studies ranged from .41 to 1.00) indicating about 50% shared variance
 
---[[User:AaronAncellAaronAncell]] 21:25, 7 November 2009 (PST)
-
-==Kane, M.J. et al. (2004). The Generality of Working Memory Capacity: A Latent-Variable Approach to Verbal and Visuospatial Memory Span and Reasoning. Journal of Experimental Psychology, 133 189–217.==
+#### Kane, M.J. et al. (2004). The Generality of Working Memory Capacity: A Latent-Variable Approach to Verbal and Visuospatial Memory Span and Reasoning. Journal of Experimental Psychology, 133 189–217.
 
 '''Citation:''' The first study which used Symmetry Span as a measure of working memory span, it had the highest cronbach's alpha of 0.86 for reliability. Furthermore, they found that all working memory varialbes correlated well (0.93 through factor analysis).
 
---[[User:MichaelMichael]] 15:18, 15 December 2009 (PST)
+#### Turley-Ames, K. J., & Whitfeld, M. M. (2003). Strategy training and working memory task performance. Journal of Memory and Language, 49 , 446
 
-==Turley-Ames, K. J., & Whitfeld, M. M. (2003). Strategy training and working memory task performance. Journal of Memory and Language, 49 , 446==
-'''Experimental Question:''' What is the influence of strategy on working memory span, and how does this correlate with measures of higher-level cognition such as reading ability?
+'''Experimental Question:''' 
+What is the influence of strategy on working memory span, and how does this correlate with measures of higher-level cognition such as reading ability?
 
-'''Method:''' 3 studies were conducted. MW span was measured by having participants solve simple math problem then remember a TBR (To-Be-Remembered) word presented after (7s per sequence). After a number of math problem/TBR sequences, participants would have to recall the TBR words (pre-test). Participants then repeated a second series of math-TBR sequences (post-test), but those not in the control condition were instructed to use a specific strategy for the task. Participants then completed the Nelson–Denny test to measure reading ability.
+'''Method:''' 
+3 studies were conducted. MW span was measured by having participants solve simple math problem then remember a TBR (To-Be-Remembered) word presented after (7s per sequence). After a number of math problem/TBR sequences, participants would have to recall the TBR words (pre-test). Participants then repeated a second series of math-TBR sequences (post-test), but those not in the control condition were instructed to use a specific strategy for the task. Participants then completed the Nelson–Denny test to measure reading ability.
 *Study 1: Participants in the strategy condition were required to use a rehearsal strategy in the post-test.
 *Study 2: Participants in the strategy condition were required to use a rehearsal, imagery, or semantic strategy in the post-test. Participants also filled out an "outcome assessment" form which was used to determine whether participants were using a strategy during the pre-test.
 *Study 3: Like study 2, but with the 7s time limit specifically partitioned (4s for math problem, 3s for TBR word) to verify that the change in score was due to strategy-use and not simply an increase in processing time.
@@ -99,36 +98,29 @@ High working memory means individuals will better categorize on both rule based 
 
 '''Citation:''' The employment of strategy should not be ignored when measuring working memory span.
 
-[[User:AdamBurnettAdamBurnett]] 22:03, 15 November 2009 (PST)
+#### Unsworth, N. et al (2009) Complex working memory span tasks and higher-order cognition: A latent-variable analysis of the relationship between processing and storage. Memory, 17 (6), 635-654.
 
-==Unsworth, N. et al (2009) Complex working memory span tasks and higher-order cognition: A latent-variable analysis of the relationship between processing and storage. Memory, 17 (6), 635-654.==
+'''Citation:''' 
+Also used SymmSpan, analyzed separate components. For accuracy, there was a 0.84 Cronbach's Alpha with other tests of general intelligence/working memory (eg raven's matrices). For processing time, there was a 0.99 Alpha. For recall, there was a 0.80 Cronbach's Alpha.
 
-'''Citation:''' Also used SymmSpan, analyzed separate components. For accuracy, there was a 0.84 Cronbach's Alpha with other tests of general intelligence/working memory (eg raven's matrices). For processing time, there was a 0.99 Alpha. For recall, there was a 0.80 Cronbach's Alpha.
-
-==Martens, S. & Johnson, A. (2008). Working memory capacity, intelligence, and the magnitude of attentional blink revisisted. ''Experimental Brain Research, 192''(1), 43-52.==
+#### Martens, S. & Johnson, A. (2008). Working memory capacity, intelligence, and the magnitude of attentional blink revisisted. ''Experimental Brain Research, 192''(1), 43-52.
 
 '''Experimental Question'''
-
 Is there a relationship between WM capacity and attentional blink (AB) magnitude by comparing individual scores on two WM capacity tasks with individual performance in an RSVP task requiring the identification of two targets embedded in a sequential stream of distracters?
 
 '''Method'''
-
 WM capacity assessed using symmetry span and reading span tasks. STM capacity assessed using the matrix span and letter span tasks.  AB stimuli were digits (except 1 and 0) and consonants (except Q and Y), administered with E-prime 1.1 on a 17-in. CRT monitor.  They were given 4 matrix memory task practice sets, 15 symmetry-judgment practice trails and 3 matrix practice sets alternated with symmetry judgments.  Afterwards, 12 sets of trials are presented, with 2-5 symmetry-memory matrices combination with feedback.
 
 '''Key Results'''
-
 *No evidence suggesting a relationship between WM capacity, STM span or general intelligence with individuals of AB magnitude
 *Findings compared with the study of Colzato et al. (2007)
 **Used reading and symmetry span as measures of WM instead of the operation span
 *No apparent differences between individuals who show a large AB versus those who show little or no AB
 
 '''Citation'''
-
 Symmetry-judgment task may be used as the processing component.
 
---[[User:EdithEdith]] 15:05, 30 January 2010 (PST)
-
-==Barch, D. M., Berman, M. G., Engle, R., Jones, J. H., Jonides, J., MacDonald A. et al. (2009). CNTRICS final task selection: Working memory. ''Schizophrenia Bulletin, 35''(1), 136-152.==
+#### Barch, D. M., Berman, M. G., Engle, R., Jones, J. H., Jonides, J., MacDonald A. et al. (2009). CNTRICS final task selection: Working memory. ''Schizophrenia Bulletin, 35''(1), 136-152.
 
 '''Experimental "Question"'''
 
@@ -148,9 +140,7 @@ Subjects presented with trials where they “process” some information while �
 
 The application of symmetry span is not restricted to the field of cognitive science, but may be applied to other fields as well; such as the field of medicine.
 
---[[User:EdithEdith]] 16:03, 30 January 2010 (PST)
-
-==Burgess G. C., Gray, J. R., Conway, A. R. A. & Braver, T. S. (2005).  Relationships Among Fluid Intelligence, Working Memory Span and Brain Activity During High-Interference Trials.==
+#### Burgess G. C., Gray, J. R., Conway, A. R. A. & Braver, T. S. (2005).  Relationships Among Fluid Intelligence, Working Memory Span and Brain Activity During High-Interference Trials.
 
 '''Experimental Question'''
 
@@ -170,9 +160,7 @@ With 102 subjects, they used symmetry span as one of the 4 WM span measures with
 
 Fluid intelligence and working memory span are affective by executive attention and interference control; as well, they are relatable to the level of neural active during high-interference trials.
 
---[[User:EdithEdith]] 15:39, 18 February 2010 (PST)
-
-==Erickson, M. A. (2009). Executive attention and task switching in category learning: Evidence for stimulus-dependent representation. ''Memory & Cognition, 36''(4), 749-761.==
+#### Erickson, M. A. (2009). Executive attention and task switching in category learning: Evidence for stimulus-dependent representation. ''Memory & Cognition, 36''(4), 749-761.
 
 '''Experimental Question'''
 
@@ -193,9 +181,8 @@ Subjects completed an automated symmetry span task, after the category learning 
 
 There is no evidence to support that the measures from symmetry span task on the working memory can be used as a predictor on whether or not people will use a partitioning strategy on category learning tasks.
 
---[[User:EdithEdith]] 14:56, 12 March 2010 (PST)
 
-== Pink, J. E. & Salthouse, T. A. (2008). Why is working memory related to fluid intelligence? ''Psychonomic Bulletin & Review, 15''(2), 364-371.==
+#### Pink, J. E. & Salthouse, T. A. (2008). Why is working memory related to fluid intelligence? ''Psychonomic Bulletin & Review, 15''(2), 364-371.
 
 '''Experimental Question'''
 
@@ -216,9 +203,7 @@ What component of the WM tasks is responsible for the strong relations with meas
 
 Correlations between symmetry and operation span in the context of fluid intelligence and working memory.
 
---[[User:EdithEdith]] 14:27, 13 March 2010 (PST)
-
-==Hussain, F., Wood, S. (2009). Modelling the Efficiencies and Interactions of Attentional Networks. Attention in Cognitive Systems: 5th International Workshop on Attention in Cognitive Systems, WAPCV 2008 Fira, Santorini, Greece, May 12, 2008 Revised Selected Papers. Pages: 139 - 152==
+#### Hussain, F., Wood, S. (2009). Modelling the Efficiencies and Interactions of Attentional Networks. Attention in Cognitive Systems: 5th International Workshop on Attention in Cognitive Systems, WAPCV 2008 Fira, Santorini, Greece, May 12, 2008 Revised Selected Papers. Pages: 139 - 152
 
 '''Purpose:''' To examine the differences in ANT performance of ACT-R 6.0 against human results with the goal of extending the “primitive” analyses of modulation effects between networks by first modeling neglect conditions.
 
@@ -228,14 +213,14 @@ Correlations between symmetry and operation span in the context of fluid intelli
 
 '''Citation:''' Modeling network interaction studied by modified ANT tests.
 
-=Long summary articles=
+### Long summary articles
 
 '''Experimental Question:'''
 '''Method:'''
 '''Key Results:'''
 '''Citation:''' 
 
-==Minda, J. P., Desroches, A. S., & Church, B. A. (2008). Learning rule-described and non-rule-described categories: A comparison of children and adults. Journal of Experimental Psychology: Learning, Memory, and Cognition, 34 , 1518==
+#### Minda, J. P., Desroches, A. S., & Church, B. A. (2008). Learning rule-described and non-rule-described categories: A comparison of children and adults. Journal of Experimental Psychology: Learning, Memory, and Cognition, 34 , 1518==
 
 '''Experimental Question:''' In what ways do adults and children differ in their ability to learn categories? Does the  undeveloped prefrontal cortex in children inhibit their ability in categorization tasks that require verbal working memory (compared with adults performing the same task)?  Is there then no effect for tasks that do not demand verbal working memory? 
 
@@ -257,9 +242,7 @@ Correlations between symmetry and operation span in the context of fluid intelli
 
 '''Citation:''' The lack of a fully developed prefrontal cortex in children impairs their ability to learn categorizations that rely on working memory.
 
-[[User:AdamBurnettAdamBurnett]] 20:50, 2 November 2009 (PST)
-
-==Lewandowsky (unpublished manuscript)==
+#### Lewandowsky (unpublished manuscript)
 
 '''Experimental Question:''' In depth study of the relationship between working memory and category learning (through intermediaries of memory and attention), as well as how computation models can be adapted to include working memory parameters to predict performance in categorization.
 
@@ -298,9 +281,7 @@ Correlations between symmetry and operation span in the context of fluid intelli
 *Work with ALCOVE suggests that there is more to WM than just executive-attention
 *Lewandowski states that he only dealt with the relationship between categorization and WM through memory and attention components, saying future research could look into strategies and fluid intelligence.
 
---[[User:MichaelMichael]] 23:31, 21 October 2009 (PDT)
-
-==Oberauer, K. (2005). Binding and inhibition in working memory - individual and age differences in short-term recognition. Journal of Experimental Psychology: General , 134 , 368==
+#### Oberauer, K. (2005). Binding and inhibition in working memory - individual and age differences in short-term recognition. Journal of Experimental Psychology: General , 134 , 368
 
 '''Experimental Question:''' What is the relationship between working memory capacity (WMC) and the ability to resolve conflicts between familiarity and recollection in short term recognition tasks, additionally, what are the associated age differences?
 
@@ -315,11 +296,7 @@ Regarding the underlying explanation of these intrusion costs, Oberauer suggests
 
 '''Citation:''' Working memory varies by retrieval method (recall vs. recognition). Inhibition of irrelevant information is important in resolving conflicts but not necessarily a function of working memory.
 
-[[User:TaylorClarkeTaylorClarke]] 12:11, 25 November 2009 (PST)
-
-
-
-= Articles to Review =
+### Articles to Review still
 
 *Baddeley, A. D., Gathercole, S. E., & Papagno, C. (1998). The phonological loop as a language learning device. Psychological Review, 105 , 158-173.
 *Halford, G. S., Cowan, N., & Andrews, G. (2007). Separating cognitive capacity from knowledge: a new hypothesis. Trends in Cognitive Sciences, 11 , 236{242.
@@ -335,5 +312,5 @@ Regarding the underlying explanation of these intrusion costs, Oberauer suggests
 *Kloos, H., & Sloutsky, V. M. (2008). Whats behind diff�erent kinds of kinds: E�ffects of statistical density on learning and representation of categories. Journal of Experimental Psychology: General , 137 , 5272.
 
 
-=ASSET Home=
+Back to Asset Home
 [[ASSET]]
