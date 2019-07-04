@@ -7,15 +7,15 @@ This page contains names of all current and past lab members, plus contact infor
 * Rajan Hayre rhayre@sfu.ca  (Sept 2013-Summer 2018)
 * Robin Barrett robincabarrett@outlook.com (July 2014-)
 * Kat Dolguikh kdolguik@sfu.ca (Spring 2017-)
-* Rollin Poe rpoe@sfu.ca (Spring 2017-)
 * Kayla Fischler kfischle@sfu.ca (Spring 2017-)
 * Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
 * Ruilin Zhang ruilinz@sfu.ca (Spring 2016-)
 * Cal Woodruff cwoodruff@sfu.ca (2015)
-* Alex Volkanov avolkano@sfu.ca (Spring 2017-)
 
 
 ## Past Five Years
+* Alex Volkanov avolkano@sfu.ca (Spring 2017-fall 2018)
+* Rollin Poe rpoe@sfu.ca (Spring 2017-Fall 2018)
 * Yue Chen yca229@sfu.ca (Fall 2016-Fall 2018)
 * Ximin Zhang ximinz@sfu.ca (Fall 2017-Fall 2018)
 * Romanos Byliris rbyliris@sfu.ca (Spring 2017-Fall 2018)
