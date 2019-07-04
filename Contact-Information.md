@@ -5,7 +5,7 @@ This page contains names of all current and past lab members, plus contact infor
 * Jordan Barnes jordanb@sfu.ca (Jan 2009-)
 * Scott Harrison smh29@sfu.ca (Sept 2011-)
 * Rajan Hayre rhayre@sfu.ca  (Sept 2013-Summer 2018)
-* Robin Barrett rcbarret@sfu.ca (July 2014-)
+* Robin Barrett robincabarrett@outlook.com (July 2014-)
 * Kat Dolguikh kdolguik@sfu.ca (Spring 2017-)
 * Rollin Poe rpoe@sfu.ca (Spring 2017-)
 * Kayla Fischler kfischle@sfu.ca (Spring 2017-)
