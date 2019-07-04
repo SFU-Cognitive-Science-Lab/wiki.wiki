@@ -21,9 +21,11 @@ Background:
   - observational (category label presented before stimulus so no response required from subject) 
   - feedback (stimulus presented followed by subject response and then category label) 
 - due to differences in the response conditions (response required for feedback but not observational training), it is hard to determine performance differences 
-- 2 types of category learning tasks: 
-  -Rule-based category learning – categories can be learned via some explicit reasoning process – rule that determines categories can be easily verbalized - “dominated by an explicit system that is mediated by frontal cortical structures (and the head of the caudate nucleus). “ – has access to working memory and executive attention and no close relationship with motor output systems. Thus whether or not response required or whether category label presented before or after stimulus should not have effect in rule-based learning 
-  -Information-integration category learning – information needs to be integrated from 2 or more stimulus dimensions - “requires participation of an implicit system” – mediated by tail of caudate nucleus and closely tied to motor systems that depend on dopamine-mediated reward signal for learning: reward (such as feedback that response is correct) results in dopamine release into tail of caudate nucleus resulting in strengthening of recently active synapses.
+- 2 types of category learning tasks:
+
+  - Rule-based category learning – categories can be learned via some explicit reasoning process – rule that determines categories can be easily verbalized - “dominated by an explicit system that is mediated by frontal cortical structures (and the head of the caudate nucleus). “ – has access to working memory and executive attention and no close relationship with motor output systems. Thus whether or not response required or whether category label presented before or after stimulus should not have effect in rule-based learning 
+
+  - Information-integration category learning – information needs to be integrated from 2 or more stimulus dimensions - “requires participation of an implicit system” – mediated by tail of caudate nucleus and closely tied to motor systems that depend on dopamine-mediated reward signal for learning: reward (such as feedback that response is correct) results in dopamine release into tail of caudate nucleus resulting in strengthening of recently active synapses.
 - Thus, system should learn best when feedback follows a motor response 
 
 ===Experiment 1:=== 
