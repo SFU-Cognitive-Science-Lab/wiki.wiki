@@ -10,12 +10,12 @@
 
 
 
-== Attentional Learning of Colour Coded Categories ==
+# Attentional Learning of Colour Coded Categories
 
 This experiment is a re-running of Calen's Master's thesis experiment with the pertinent fixes and modifications. It's using the same category structure as SSHRC_IF instead of ET3. It will have tiny features in order to actually capture fixation data. It will be 4 category instead of two category. The manipulation is TBA. As it stands, the manipulation is a switch of location relevance vs. a switch of feature relevance after a criterion point has been met. I don't fully understand why this manipulation was chosen but this issue will be settled shortly.
 
 
-== Literature Reviews ==
+# Literature Reviews for this project
 
 --[[User:Jordanb|Jordanb]] 17:31, 11 April 2012 (PDT)
 
