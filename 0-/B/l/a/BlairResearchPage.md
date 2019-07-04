@@ -3,33 +3,6 @@ Wiki page for Dr. Mark Blair's research team.
 == To-do List ==
 [[ToDoList]].
 
-
-
-== Active Logs ==
-Logging is an important part of the scientific process.  If you are doing any programming, data collection, or data analysis then you MUST log your work.
-
-* [[Alccc4 Log (MUCAL40)]]
-* [[CaRSRunningLog]] (DITOB41)
-* [[Alccc7 Log]] (MODUT56)
-* [[RLattN Log]]
-* [[DFTlog]]
-* [[DFRL]]
-* [[Alccc Log]]
-* [[CLIF Log]]
-* [[Enveye_Log]]
-* [[IF_Log | IF Log]]
-* [[InstructPix Log]]
-* [[5to1 LogPart2]]
-* [[ORIS3-logPart2 | ORIS3 Log]]
-* [[ASSET Log]]
-* [[GnarlyLog]]
-* [[SATO Log]]
-* [[Skillcraft Log]]
-* [[InstructPix]]
-* [[LMER Group]]
-* [[SC2Protocol]]
-* Archive: [[Old Logs]].
-
 == Active Projects ==
 Our current projects and their relevant wiki pages. If you are adding a new experimental project, make sure to follow the project page formatting guidelines: [[ProjectFormat]].
 * [[Literature Reviews]] - all literature reviews we have done. Please update with your new literature reviews.
