@@ -1,7 +1,8 @@
 Negative Priming notes - decided to not follow this avenue
 
 
-'''Lee PL. (1991). Semantic Inhibition of Ignored Words During a Figure Classification Task. Quarterly Journal of Experimental Psychology, 43A (1), 127-153.'''
+### Lee PL. (1991). Semantic Inhibition of Ignored Words During a Figure Classification Task. Quarterly Journal of Experimental Psychology, 43A (1), 127-153.
+
 *When subjects attend to one feature, ie color, in a display of multiple features, availability of an ignored feature is suppressed -- that is, impaired performance on a subsequent task using the previously ignored item
 *Ignored information is directly inhibited -- suppression occurs AFTER activation of conceptual representations
 *Ignoring items impairs naming their semantic associates. 
@@ -14,7 +15,8 @@ Suppression happens when all three conditions met:
 * Selection must be successful (that is, they did the task right, and attended to what they were supposed to / didn't attend to what they weren't supposed to)
 * Selection has to have occurred; only after selection can one be sure inhibition large enough (that is, they don't just see the two items, they've basically got to use them meaningfully, otherwise nothing's really inhibited)
 
-'''May CP, Kane MJ & Hasher L. (1995). Determinants of negative priming. Psychological Bulletin. 118(1), 35-54.'''
+### May CP, Kane MJ & Hasher L. (1995). Determinants of negative priming. Psychological Bulletin. 118(1), 35-54.
+
 * Negative priming is central to inhibitory control models of attention.
 * Suppression of activated by non-goal-relevant items
 *'''Kim's note - problem? Activated but suppressed. We want to say not activated at all...'''
@@ -36,7 +38,8 @@ Mechanisms:
 * Episodic Retrieval Theory: (partially based on Logan's automatization) presentation of stim automatically evokes retrieval of most recent episode involving the stim; retrieved episode contains tags about stim including response that was made to it. Operates backwards direction - presentation on test trial induces retrieval of prior episode which contains conflicting (ignore) information. This view can't explain all data either
 *Like everything in psychology, probably both.. elicited in different situations.
 
-'''Joordens S, Betancourt I & Spalek TM (2006) Selective attention versus selection for action: Negative priming is not the result of distractors being unattended. Perception & Psychophysics, 68(6), 890-896.'''
+### Joordens S, Betancourt I & Spalek TM (2006) Selective attention versus selection for action: Negative priming is not the result of distractors being unattended. Perception & Psychophysics, 68(6), 890-896.
+
 * Negative priming persists even when attention is directed to distractors
 * "Attentional status" of item does not give rise to negative priming
 * Negative priming does not result from distractors being unattended.
