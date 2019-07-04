@@ -1,5 +1,7 @@
 To be able to communicate with the SQL server and run queries on the data, a programmer needs to have the right SQL connector interface installed properly on his or her machine.
 
+Connectors can be found here: https://github.com/Francois-Bergeron/matlab-mysql
+
 == Description ==
 The SQL connector itself is all original source code [http://www.mmf.utoronto.ca/resrchres/mysql/ created by Robert Almgren]. It is an interface between MATLAB and a MySQL database. It is written in C++ and hence ''must be compiled on different computer architectures''. It is very simple to install and use.
 
