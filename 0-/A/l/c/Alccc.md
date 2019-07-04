@@ -1,14 +1,6 @@
-[[Alccc_Log]]
+[[Alccc Experiment Notes]]
 
-[[Alccc2]]
-
-[[Alccc2_Log]]
-
-[[Alccc3_Log]]
-
-[[Alccc3]]
-
-
+[[Alccc Running Logs]]
 
 # Attentional Learning of Colour Coded Categories
 
