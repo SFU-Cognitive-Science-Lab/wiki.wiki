@@ -1,24 +1,29 @@
 This page is reserved for lit reviews that do not currently relate to any ongoing projects
 
 ### Ashby, FG & O’Brien, JB. “The effects of positive versus negative feedback on information-integration category learning.” Perceptions & Psychophysics. 2007, 69(6), 865-878.==
-===Summary:===
+
+Summary:
 All studies on the effects of positive and negative feedback on category learning to date have been done in rule-based category learning tasks. They have found that negative feedback (giving feedback only when the answer is incorrect) is more critical in category learning than positive feedback.
 This study measures the effects of positive and negative feedback on category learning in information-integration tasks.
-===Methods:=== Stimuli are circular sine-wave gratings whose light and dark bars varied in orientation and width.
+
+===Methods:=== 
+Stimuli are circular sine-wave gratings whose light and dark bars varied in orientation and width.
+
 ===Results:=== Information-integration tasks require both positive and negative feedback in order for subjects to consistently learn categories.
+
 ===Relation to our study:=== Since our study is a rule-based categorization task, subjects should be able to learn just as quickly if given feedback only when they make an error. Because the feedback after errors is more helpful in learning the categories, we should expect subjects to attend to the feedback on trials where they made an error for longer than they attend to feedback on correct trials.
 *still working on it
 
 ### Ashby, FG. et al. “Observational versus feedback training in rule-based and information-integration category learning”. Memory & Cognition. 2002, 30(5), 666-677.
 
 Background:
-- 2 types of training: #
-  -observational (category label presented before stimulus so no response required from subject) 
+- 2 types of training:
+  - observational (category label presented before stimulus so no response required from subject) 
   - feedback (stimulus presented followed by subject response and then category label) 
 - due to differences in the response conditions (response required for feedback but not observational training), it is hard to determine performance differences 
 - 2 types of category learning tasks: 
-- -Rule-based category learning – categories can be learned via some explicit reasoning process – rule that determines categories can be easily verbalized - “dominated by an explicit system that is mediated by frontal cortical structures (and the head of the caudate nucleus). “ – has access to working memory and executive attention and no close relationship with motor output systems. Thus whether or not response required or whether category label presented before or after stimulus should not have effect in rule-based learning 
-- -Information-integration category learning – information needs to be integrated from 2 or more stimulus dimensions - “requires participation of an implicit system” – mediated by tail of caudate nucleus and closely tied to motor systems that depend on dopamine-mediated reward signal for learning: reward (such as feedback that response is correct) results in dopamine release into tail of caudate nucleus resulting in strengthening of recently active synapses.
+  -Rule-based category learning – categories can be learned via some explicit reasoning process – rule that determines categories can be easily verbalized - “dominated by an explicit system that is mediated by frontal cortical structures (and the head of the caudate nucleus). “ – has access to working memory and executive attention and no close relationship with motor output systems. Thus whether or not response required or whether category label presented before or after stimulus should not have effect in rule-based learning 
+  -Information-integration category learning – information needs to be integrated from 2 or more stimulus dimensions - “requires participation of an implicit system” – mediated by tail of caudate nucleus and closely tied to motor systems that depend on dopamine-mediated reward signal for learning: reward (such as feedback that response is correct) results in dopamine release into tail of caudate nucleus resulting in strengthening of recently active synapses.
 - Thus, system should learn best when feedback follows a motor response 
 
 ===Experiment 1:=== 
