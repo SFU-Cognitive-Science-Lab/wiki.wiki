@@ -242,3 +242,157 @@ The initial argument is that researchers should distinguish between a steady sta
 The sympathetic system innervates the dilator of the iris, and causes mydriasis (dilation) upon activation. The parasympathetic system innervates the constrictor of the iris and causes miosis (constriction) upon activation. Researchers know more about the latter, and this is where much of the research is conducted. Important structures within the parasympathetic-constriction pathway are the Erdinger-Westphal nucleus (EW), ciliary ganglion and short ciliary nerves. An important input to the EW is a projection through the olivary pretectal nucleus. Inhibition of the parasympathetic system comes from a noradrenergic pathway from the nucleus coerculus to the EW complex and a second pathway from the A1/A5 nuclei in the brain stem through the hypothalamus.
 
 Work with hemineglect patients shows that there is a pupillary response to motion even if the participant reports full blindness on one side of the visual field. Hemineglect patients presented with Gaussian grated images do not show a pupillary response in their blind side. Pupillary response to chromatic gratings, however, are longer in latency than responses to achromatic gratings.
+
+### Botvinick et al 2004 Conflict monitoring: Computational and empirical studies. In Michael Posner (ed.), Cognitive Neuroscience of Attention. New York: Guilford Press
+
+* [[Cognitive Neuroscience and Attention]]
+* [[List of Brain Areas]]
+
+== Conflict monitoring: Computational and empirical studies. ==
+
+
+* The characterization of attention here is '''a conflict prevention mechanism'''. Mechanisms can prevent/attenuate conflict by monitoring it. The two-part conflict monitoring hypothesis is that 1- subsystems of the brain respond to information processing conflicts, particularly '''response competition''' and 2- detection of conflict triggers compensatory adjustments in attention or control, which have the effect of preventing or reducing conflict in subsequent performance. (p 91)
+* '''The question is, I guess, is the optimization of eye movements a compensatory adjustment? Certainly seems like it could be, especially in instances where  there is a lot of information available. I think this would be investigated with - distractors? perceptually degraded stimuli? presumably there would be more "conflict" with distractors and more "uncertainty" with degraded stimuli but then uncertainty may be conflict as well.'''
+* The conflict monitoring hypothesis is a result of noticing that ACC studies fall into one of three categories: 1- overriding responses (Stroop) 2- undetermined responding (stem completion) 3- error commission. The common aspect is resolution of conflict (presumably because of response competition).
+* In contrast to the [[Holroyd C, Nieuwenhuis S, Mars RB & Coles MGH. (2004)|Holroyd et al]] chapter, ACC activation in (3) error commission does not represent a mismatch between actual (incorrect) and intended (correct) responses, but rather conflict associated with errors.
+* In contrast to  [[Optimization:_Neuroscience#Posner_Book_Chapter|Posner and DiGirolamo]], ACC activity should track ''level of conflict'' rather than exertion of cognitive control. It's found to be active in tasks that require greater cognitive control (eg Stroop) which is why P&D suggested the ACC was directly involved in executive control. But under the CM hypothesis, the ACC is more likely to be the part of the network that kick-starts other areas into exerting more control.
+
+
+* Flanker: the Gratton effect: responses on incompatible trials are faster are more accurate if the trial right before is incompatible (vs is compatible). On the other hand, responses on compatible trials are slower if the trial right before is incompatible (vs compatible). 
+* Stroop: interference is larger if there are few incongruent trials rather than many. 
+* Errors: in a 2afc task, trials following an error are much slower. 
+* '''How can we relate these to our ET tasks? 80-20 is in a way analogous to the Stroop (we've tipped the balance of As and Bs). What would we expect to find? What about postcriterion errors made in ET3? On postcriterion trials where ss make an error, is the trial immediately following it "more optimized" or less optimized than a subject's regular level of optimization? ET3 there aren't many errors so it might be hard to look at, although that's the kind of task where you'd be more likely to see it (not many errors so one error elicits a huge conflict response). Ss don't get feedback, but they know the task well enough that they probably know they made a response error (rather than true categorization error) -- so I wonder if there's anything different about the trials immediately following errors. We could check postcriterion ORIS errors, but that one's hard so I would predict the opposite -- subjects might just spend extra time looking at everything trying to figure out what they did wrong (and that doesn't seem to be an interesting result, although it indicates a compensatory behaviour I guess).'''
+
+
+* Some suggested the Gratton effect might be due to priming, but the authors present evidence as to why it couldn't be that.
+* Still to come is a resolution of the conflict monitoring account with evaluative stuff found in ERN and action integration over time studies. (I think papers have been written about this since so I'll be looking at that soon.)
+
+### Cavanagh, P. (2004). Attention routines and the architecture of selection. In Michael Posner (ed.), Cognitive Neuroscience of Attention. New York: Guilford Press, pp. 13-28.
+* Back to [[Cognitive Neuroscience and Attention]]
+
+http://visionlab.harvard.edu/Members/Patrick/PDF.files/2005%20pdfs/AttentionChapter.pdf
+
+'''Main ideas relevant to our studies: 1. Selection happens at the highest level of abstraction (ie, faces rather than lines). 2. We should incorporate crowding (with distractors/flankers) into our eyetracking designs to ensure higher likelihood of eye movements.'''
+
+
+----
+
+
+* There are three limits on selective attention: capacity, acuity, and coding singularity.
+
+
+Routines
+* Cavanagh considers attention to be a routine, like vision routines (after Ullman 84/96 -- also look into Shimamura 2000). The routine model is as follows:
+** '''Visual routines:''' automatic, no access ( as in not reportable, i.e., through introspection). Example: shape recognition or grouping.
+** '''Attention routines:''' voluntary initiation, access to (reportable) outcomes but no access to intermediate steps. Example: tracking or spatial/temporal relations. Attention is "consciously initiated by setting a goal or filter or a selection target and has a reportable outcome but no reportable intermediate steps." (The intermediate steps consist of vision routines.)
+** '''Cognition routines:''' multiple steps, intermediates are all accessible. Example: counting or surgery.
+
+
+Selection acuity
+* ''Crowding'' studies demonstrate that selection has poorer acuity than vision. At the fovea, minimum selection area is 5x worse than visual acuity, decreasing to 30x worse at 15 degrees eccentricity. Crowding means that a peripheral target in a distractor array cannot be covertly selected alone. The target surrounded (or flanked) by distractors is not discriminable, though some information is processed. For example, subjects are unable to report the orientation of a particular target gabor crowded amongst distractors, but the target gabor's orientation affects the subjects' judgements of overall average orientation.
+* In addition to the fovea/periphery degradation, selection also has a better resolution in the lower visual field than the upper.
+* Selection acuity/resolution limit is distinguished from capacity limit because resolution has an absolute min/max limit that does not vary with resources.
+
+
+Coding singularity
+* This means we can only select one object at one location. His example: if a single letter a or b is at a location, the "a" or "b" is selected. If the letter combination ab is at one location, "letters" or "collection of lines" is selected.
+* Another good example from visual search: if subjects are in a visual search task with arcs and curves, if distractors are assembled to resemble faces (eyes and mouth) the visual search is significantly slowed, presumably because initial selection is at the level of "face" rather than individual features (arcs and curves).
+
+
+Selection mechanisms in the brain
+* Parietal areas are in charge of attentional processing. (A long list of references if we want to know more specific details.)
+* Attentional routines -> parietal lobes. Left and right deal with spatial attentional routines in their contralateral visual fields, while the right exclusively deals with temporal attention.
+* Selection itself definitely happens sometime after V1.
+* Selection is better in the lower visual field because it is overrepresented in occipital-parietal regions.
+** If a screen is divided into four quadrants and objects to-be-tracked are in two of these quadrants, it is easier to track if they are both in bottom or both in top vs. both in the left or both in the right fields.
+* Eyemovements, tracking, and pursuit all recruit similar areas. (Lulham et al 98, 01) 
+
+### Chawla D, Rees G & Friston KJ. (1999). The physiological basis of attentional modulation in extrastriate visual areas. ''Nature Neuroscience, 2(7), 671–676.
+Back to [[EEGLitReview]]
+* http://www.nature.com.proxy.lib.sfu.ca/neuro/journal/v2/n7/full/nn0799_671.html
+
+
+== Intro ==
+* Motion processing: V5 (posterior inferior temporal gyrus and sulcus)
+* Color processing: V4 (fusiform gyrus)
+
+Extrastriate responses can be modulated according to task demands:
+* Non-human primate studies: attention to a feature enhances '''baseline activity''' before stimulus presentation and '''evoked activity''' by stimulus presentation
+* Humans: enhanced V5 activity when attended to motion vs. passively viewing moving stimuli; similar findings for color/V4
+
+* Enhanced '''baseline activity''' reflects "attentional set" or expectation (ie, waiting for motion if it is the most informative feature)
+* '''Evoked activity''' reflects changes in sensory processing
+* The baseline/evoked activity relationship is not clear, so these authors designed an fMRI experiment that would allowed them to study it.
+
+These authors are basing their investigation on computational studies:
+* These studies show that if the baseline firing activity increases, you will find increased activation evoked by a presented stim
+* This is getting hard to reword. Straight from the paper: "Attentional modulation of evoked responses may be mediated by increasing background activity in the appropriate functionally specialized populations, and predicts tonic activation in the appropriate functionally specailized cortical area when attending to a specific attribute of the sensory field [ie, color or motion]." Essentially, an increase of baseline activity in (color/motion) cortical areas should be predicted by changes in stim-evoked activity. This will happen even without the presence of stimuli (ie, "preparing" to attend to a motion/color feature will cause these increases).
+* The computational model they are basing this on predicts that areas showing attentional modulations of baseline activity will also show enhanced stim-evoked responses (again, baseline is tonic/sustained; stim-evoked is phasic/transient).
+* Ref for their computational studies is: Chawla, D., Lumer, E. D. & Friston, K. J. Relating macroscopic measures of brain activity to fast dynamic neuronal interactions. Neural Comput. (in press).
+
+== Method ==
+The goal of this study is to separate baseline and stim-evoked activity and see how it interacts:
+* Used event-related fMRI to look at transient V5/V4 responses to motion/color stims under different attentional conditions.
+* Subjects looked at radially-moving random dot display where dots intermittently changed color. Using color or motion cues, subjects were to discriminate between sporadic target events. This way the authors could see the transient stim-evoked activity. They also measured baseline activity modulation between stim presentations.
+* "Replicated findings independently in both hemispheres of three subjects."
+
+== Results ==
+Found what they expected:
+* Attend-to-motion: baseline responses were found in V5; attend-to-color: V4.
+* Aside from baseline effects, attention to motion stimuli during attend-to-motion conditions found greater responses in V5; same with color/V4.
+* Even when dots were not moving, attend-to-motion conditions showed enhanced V5 activity (same with color / monochromatic dots / V4).
+
+== Discussion ==
+* Attention increases baseline activity in V4/V5, which increases sensitivy to motion/color feature.
+* Their theory: "an attentional ‘biasing signal’ may mediate its effects in a relatively simple way: increased baseline activity decreases effective post-synaptic membrane time constants (by increasing membrane conductance) and selectively amplifies stimulus-related synchronous interactions (tendency to phase lock)."
+* Suggest that the mediation happens at the level of cell interaction, not level of individual cells.
+* Top-down signal "biases" attention to one or another feature (motion/color).
+* "Given our simulation results, it is possible that attention modulates responses solely by increasing the background activity within a population. In other words, a simple tonic background effect translated by non-linear neuronal interactions into modulation of evoked transients sufficiently explains attentional modulation. "
+* "Areas specifically implicated in mediating visual attention include the frontal cortex, occipital cortex, parietal cortex, medial thalamus and the superior colliculus11. These afferents could increase the gain of the neurons through the emergent dynamics at a population level, rendering them more sensitive to the attended stimulus."
+
+### Gilzenrat, M. S., Nieuwenhuis, S., Jepma, M., & Cohen, J. D. (2010). Pupil diameter tracks changes in control state predicted by the adaptive gain theory of locus coeruleus function. Cognitive Affective and Behavioural Neuroscience, 10''(2), 252-69.
+
+'''Introduction'''
+* There is a dichotomy between 'exploit' and 'explore': are we better served to go to a source that we know will be rewarding, or to look for a new source of reward? 
+**The locus coeruleus-norepinephrine (LC-NE) system is an important player in regulating exploit/explore behaviour or control state. Pupil diameter is related to activity of the locus coeruleus. 
+* Adaptive gain theory suggests that the LC-NE system responds to differences in task utility by altering gain modulation of processing related to task performance. This then influences the exploit/explore balance.
+* The locus coeruleus activity is either phasic or tonic
+** ''Phasic''
+*** Neural firing in response to task events while the participant is performing well, and lower baseline locus coeruleus activity
+*** Promotes exploitations
+** ''Tonic''
+*** Poorer performance in the task, absence of phasic function; a higher baseline of locus coeruleus activity
+*** Promotes exploration
+* Norepinephrine system (computationally speaking) affects the responsiveness (gain modulation) of units to their inputs.  
+The researchers set up three experiments to test theories about the pupil change to natural and experimental change in control state and behavioural performance. They investigate the correspondence between locus coeruleus activity and the control state that is predicted by adaptive gain theory.
+
+'''Experiment One'''
+
+''Experiment 1A''
+
+Participants are presented with a oddball (target detection) task. They hypothesize that pupil diameter and task evoked pupil dilations are negatively correlated. This builds on Rajkowski and colleagues' work on non-human primates in '93. They presented stimuli in the auditory stream to avoid luminance issues. Humans don't show a lot of variation in how they perform the oddball task, so epochs of poor performance are not available. They looked at extremes in the baseline pupil dilation to see if there's a comparison with performance or extent of pupil dilation. Larger baseline diameter is related to errors (false alarms and misses). Small baseline pupil diameter is accompanied by larger task evoked dilations. Pupil dilation is greater after detected targets than for the correctly rejected distractors. 
+
+''Experiment 1B''
+
+In this section they test the law of initial values. That is, if the baseline value is large then the expected increase in the response to a stimulus will be small; and ''vice versa''. They repeated Experiment 1A in both a light and a dark condition (counterbalanced across participants). The peak dilations to targets in the oddball task were similar between light and dark conditions. There is no evidence supporting the inverse relationship between light and dark conditions. 
+
+
+'''Experiment Two'''
+
+* To show that control state is influenced by changing the costs/rewards of performance (utility)
+* To determine if manipulations of utility result in the pupil changes related to control state.
+
+Findings:
+*No reliable difference between conditions for RT and accuracy
+*Conforms to what would be expected by the adaptive gains theory
+*High conflict/negative feedback condition results in pupil changes consistent with disengagement
+
+'''Experiment Three'''
+
+Adaptive gains theory suggests that the locus coeruleus tonic activation allows for disengaging from the task. The authors set up a novel task - diminishing-utility- to give participants an opportunity to disengage. This is more ecologically valid. They still used a pitch discrimination paradigm, and they provided points to participants for correct response. The general goal is to modulate task engagement through the experiment. The task also provides a behavioural measures of disengaging.
+*Participants behave optimally
+*Consistent with patterns of activation in the LC predicted by adaptive gains theory
+
+
+''Note:''
+*Effect sizes were mostly modest; p-values were marginally significant through the paper
