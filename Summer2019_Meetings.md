@@ -2,7 +2,15 @@
 
 # July 10
 
+## lab organization
+- talked about structure of data in SQL tables
+- see presentations on the vault or linked in wiki
+- robin working on organizing the wiki better
 
+- vault, git etc. ... how we organize data in the lab
+
+## misc
+- want to change door code before next semester
 
 # July 3
 
