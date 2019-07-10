@@ -1,4 +1,4 @@
-##Writing a Literature Review
+# Writing a Literature Review
 
 During the review, consider:
 
@@ -10,15 +10,15 @@ During the review, consider:
 
 *Citation: How would we cite it? What specific or general ideas does this paper support.
 
-##Linking to the Article Being Reviewed
+## Linking to the Article Being Reviewed
 
 The easiest thing to do is just paste the relevant URL directly into the wiki page editor, and the wiki should automatically turn it into a clickable link.
 
 NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
 
-##Literature Reviews Example
+## Literature Reviews Example
 
-###Pre-schoolers, print and storybooks: an observational study using eye movement analysis. - Justice LM, Skibbe L, Canning A, Lankford C. - Journal Of Research In Reading (2005) vol. 28 (3) pp. 229-243
+### Pre-schoolers, print and storybooks: an observational study using eye movement analysis. - Justice LM, Skibbe L, Canning A, Lankford C. - Journal Of Research In Reading (2005) vol. 28 (3) pp. 229-243
 
 Experimental Question: Investigate children's attention to print while being read a story.
 
@@ -28,7 +28,7 @@ Results: There was a larger amount of time spent on text for the text salient bo
 Citation: Overall, pre-literate children spend little time on the print in books. Even print salient books are not much better.
 
 
-###Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error processing in the human brain. Neuroscience, 137, 13-17.
+### Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error processing in the human brain. Neuroscience, 137, 13-17.
 
 Experimental Question: To test whether there is a functional relationship between between the posterior and frontal error systems.
 
