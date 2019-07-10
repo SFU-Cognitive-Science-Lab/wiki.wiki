@@ -54,14 +54,12 @@ Featured below are collections of literature reviews we have conducted in the pa
 * [[ProbabilityFeedbackLitReview]]
 * [[Motivation Review]]
 * [[Modeling Lit Review]]
-* [[Misc Lit Reviews]]
-* [[Literature Reviews]]
-* [[Literature Review]]
 * [[List of Brain Areas]]
 * [[Cognitive Neuroscience and Attention]]
 * [[LateOptimization]]
 * [[Convolutional Knowledge]]
 * [[Robin's Lit Reviews | Robin C. A. Barrett]]
+* [[Misc Lit Reviews]]
 
 #### Old Lit Hub to be migrated here
 [[LIT HUB ARCHIVED]]
