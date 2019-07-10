@@ -1,3 +1,6 @@
+NOTE: This literature Review Hub has been replaced by [[Literature Hub]]. As I finish migrating all relevant information over to the new hub, this page will be sunsetted.
+
+
 Just a succinct list of the various literature reviews we have done.
 
 ==Writing a Literature Review==
