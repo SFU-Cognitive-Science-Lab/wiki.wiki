@@ -34,7 +34,8 @@ Featured below are collections of literature reviews we have conducted in the pa
 ## General Literature Reviews
 
 * [[AttentionandMemoryLitReview]]
-* [[TestAndTrainingSummary]]
+* [[TestsAndTrainingSummary]]
+* [[TestsAndTraining]]
 * [[AttentionTests]]
 * [[Differences in Attentional Learning Summary]]
 * [[Differences in Attentional Learning]]
@@ -46,7 +47,7 @@ Featured below are collections of literature reviews we have conducted in the pa
 * [[WorkingMemLitReview]]
 * [[Working Memory Literature Review]]
 * [[Visual Analytics Lit]]
-* [[Validity Lit]]
+* [[ValidityLit]]
 * [[Pupil Dilation]]
   * [[Contemporary Method]]
 * [[ProbabilityFeedbackLitReview]]
