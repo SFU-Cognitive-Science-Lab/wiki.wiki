@@ -1,33 +1,27 @@
-Welcome to the Simon Fraser University Cognitive Science Lab Wiki Page!
-
-
-
-## Summer Semester 2019
-Meetings will be held on Wednesdays at 2:30 PM
-# Home
-Please give Raj (rhayre@sfu.ca) and/or Kat (kdolguik@sfu.ca) at least a 24 hour notice if you are unable to attend any meetings. If you are unable to make this meeting time, be sure to check in with someone who can make it in order to stay up to date on lab tasks.
-
+`Summer Semester 2019`
+`Meetings will be held on Wednesdays at 2:30 PM`
+`Please give Raj (rhayre@sfu.ca) and/or Kat (kdolguik@sfu.ca) at least a 24 hour notice if you are unable to attend any meetings. If you are unable to make this meeting time, be sure to check in with someone who can make it in order to stay up to date on lab tasks.`
 ----
-## Active Projects
-### FeedbackDuration
+# Active Projects
+# FeedbackDuration
 [[FeedbackDuration]
-#### Do this week
+### Do this week
 
-#### Someday
+### Someday
 
 
-### VR
+# VR
 [[VR1]
-#### Do this week
+### Do this week
 
-#### Someday
+### Someday
 
 
-### ExNovo
+# ExNovo
 [[ExNovo]
-#### Do this week
+### Do this week
 
-#### Someday
+### Someday
 
 
 
