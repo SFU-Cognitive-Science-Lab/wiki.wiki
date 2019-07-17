@@ -1,15 +1,13 @@
 [[Back to Home | Home]]
 
-[[To Task List | Task List]]
-
-## FeedbackDuration
+# FeedbackDuration
 [[FeedbackDuration]]
 ### Do this week
 
 ### Someday
 
 
-## VR
+# VR
 [[VR1]]
 
 ### Do this week
@@ -18,8 +16,21 @@
 ### Someday
 - [] Verify new tables.
 
-## ExNovo
+# ExNovo
 [[ExNovo]]
+
+### Do this week
+
+### Someday
+
+# Misc Admin
+
+### Do this week
+
+### Someday
+
+
+
 
 ----
 ### Do this week
