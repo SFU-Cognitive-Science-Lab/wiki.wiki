@@ -1,5 +1,3 @@
-# [[Task List]]
-
 # [[Active Projects]]
 
 # Meeting Notes
