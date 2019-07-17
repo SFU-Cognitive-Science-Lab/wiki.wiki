@@ -1,5 +1,15 @@
 `note: put newest on top`
 
+# July 17
+
+## exnovo
+- mark put new colours in -- test when you have a chance!
+- colours are now organized more gradient-like (organized near similar ones) to better reflect what the point of the UI was
+- colours are now less distinct...but still worked for mark
+
+## organization
+- see new home page format! (task assignment etc.)
+
 # July 10
 
 ## lab organization
