@@ -26,8 +26,6 @@
 # Misc Admin
 
 ### Do this week
-
-### Do this week
 - [] Make new Wiki Page for VR project - Ishan
 - [] Consolidate existing pages (or link to, as makes sense) VR - Ishan
 - [] Make new Wiki Page for FB Duration Project - Jordan
