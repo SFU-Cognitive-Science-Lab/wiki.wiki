@@ -1,6 +1,6 @@
-Back to [[Home]]
+[[Back to Home | Home]]
 
-To [[Task List]]
+[[To Task List | Task List]]
 
 ## FeedbackDuration
 [[FeedbackDuration]]
