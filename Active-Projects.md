@@ -36,7 +36,6 @@
 * [ ] Make (or clean up) the Readme.txt on git for VR - Ishan
 * [ ] Make (or clean up) the Readme.txt on git for EXNovo - Emma
 * [ ] Consolidate existing pages (or link to, as makes sense) ExNovo - Emma
-
-- [] start wiki page for VR paper ?
+* [ ] start wiki page for VR paper ?
 
 ### Someday
