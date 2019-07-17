@@ -9,6 +9,8 @@
 
 ## organization
 - see new home page format! (task assignment etc.)
+- and put new stuff on the top
+- will start mapping out how the VR paper will go 
 
 # July 10
 
