@@ -27,12 +27,6 @@
 
 ### Do this week
 
-### Someday
-
-
-
-
-----
 ### Do this week
 - [] Make new Wiki Page for VR project - who
 - [] Consolidate existing pages (or link to, as makes sense)  - who
@@ -46,3 +40,5 @@
 - [] Consolidate existing pages (or link to, as makes sense) ExNovo - who
 
 - [] start wiki page for VR paper ?
+
+### Someday
