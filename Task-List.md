@@ -1,6 +1,6 @@
-[[Back to | Home]]
+[[Back to Home | Home]]
 
-[[Go to | Task List]]
+[[Go to Task List | Task List]]
 
 This page will be a record of all ongoing to-do items.
 
