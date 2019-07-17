@@ -1,14 +1,14 @@
 
 # Active Projects
-# FeedbackDuration
-[[FeedbackDuration]
+## FeedbackDuration
+[[FeedbackDuration]]
 ### Do this week
 
 ### Someday
 
 
-# VR
-[[VR1]
+## VR
+[[VR1]]
 
 ### Do this week
 - [] Get all data tables made - who
@@ -16,13 +16,13 @@
 ### Someday
 - [] Verify new tables.
 
-# ExNovo
-[[ExNovo]
+## ExNovo
+[[ExNovo]]
 ### Do this week
 
 ### Someday
 
-# Misc Admin
+## Misc Admin
 ### Do this week
 - [] Make new Wiki Page for VR project - who
 - [] Consolidate existing pages (or link to, as makes sense)  - who
