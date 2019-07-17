@@ -22,7 +22,8 @@
 
 
 
-### Meeting Notes
+----
+Meeting Notes
 [[Summer2019_Meetings]]
 
 Meetings will be held on Wednesdays at 2:30 PM
