@@ -33,3 +33,5 @@
 - [] Make (or clean up) the Readme.txt on git for EXNovo - 
 - [] Make new Wiki Page for ExNovo project - who
 - [] Consolidate existing pages (or link to, as makes sense) ExNovo - who
+
+- [] start wiki page for VR paper ?
