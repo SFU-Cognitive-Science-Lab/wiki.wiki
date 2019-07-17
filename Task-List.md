@@ -1,3 +1,7 @@
+[[Back to | Home]]
+
+[[Go to | Task List]]
+
 This page will be a record of all ongoing to-do items.
 
 ### Do this week
