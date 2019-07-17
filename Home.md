@@ -30,7 +30,6 @@
 
 ## ExNovo
 [[ExNovo]]
-### Do this week
 
 ----
 Meeting Notes
