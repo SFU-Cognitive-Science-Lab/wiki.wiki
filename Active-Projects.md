@@ -28,16 +28,15 @@
 ### Do this week
 
 ### Do this week
-- [] Make new Wiki Page for VR project - who
-- [] Consolidate existing pages (or link to, as makes sense)  - who
+- [] Make new Wiki Page for VR project - Ishan
+- [] Consolidate existing pages (or link to, as makes sense) VR - Ishan
 - [] Make new Wiki Page for FB Duration Project - Jordan
-- [] Consolidate existing pages (or link to, as makes sense)  - who
-- [] Make new Wiki Page for ExNovo - who 
+- [] Consolidate existing pages (or link to, as makes sense) for FB  - Jordan
+- [] Make new Wiki Page for ExNovo - Emma
 - [] Make (or clean up) the Readme.txt on git for Feedback - Jordan
-- [] Make (or clean up) the Readme.txt on git for VR - 
-- [] Make (or clean up) the Readme.txt on git for EXNovo - 
-- [] Make new Wiki Page for ExNovo project - who
-- [] Consolidate existing pages (or link to, as makes sense) ExNovo - who
+- [] Make (or clean up) the Readme.txt on git for VR - Ishan
+- [] Make (or clean up) the Readme.txt on git for EXNovo - Emma
+- [] Consolidate existing pages (or link to, as makes sense) ExNovo - Emma
 
 - [] start wiki page for VR paper ?
 
