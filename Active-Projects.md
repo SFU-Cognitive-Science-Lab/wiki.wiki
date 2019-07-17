@@ -13,7 +13,7 @@
 [[VR1]]
 
 ### Do this week
-- [] Get all data tables made - who
+- [] Get all data tables made - Cal  
 
 ### Someday
 - [] Verify new tables.
