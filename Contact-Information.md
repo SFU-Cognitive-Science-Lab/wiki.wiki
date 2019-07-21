@@ -11,6 +11,7 @@ This page contains names of all current and past lab members, plus contact infor
 * Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
 * Ruilin Zhang ruilinz@sfu.ca (Spring 2016-)
 * Cal Woodruff cwoodruff@sfu.ca (2015)
+* Thomas Nakagawa tnakagaw@sfu.ca (Spring 2019)
 
 
 ## Past Five Years
