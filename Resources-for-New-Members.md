@@ -33,13 +33,12 @@ Once you have read these papers, approach any of the current lab members to talk
 
 At the current moment, there are a number of ongoing projects, each related to cognition and attention in different ways. You can find an introduction to our current work at the following page
 
-----inserts link to current projects page here---
+[[Active Projects]]
 
 # Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
 
 1. Read and memorize the scripts for each experiment
-	- List of Current Scripts (Until this page is complete, reach out to Kat if you need a copy of the most recent scripts)
 
 2. Work with an experienced lab member to confirm that you have memorized the process sufficiently
 
