@@ -32,7 +32,10 @@ Status:
 
 ### Do this week
 
-* [ ] 
+* [ ] finish review/verify for StarTrak - Tyrus/Robin
+* [ ] writeup researcher recommendation on New members page
+* [ ] Create a Readthedocs playground for Mark (and other lab members) to review and approve - Robin
+  * [ ] Implement? YES or NO
 * [X] Make new Wiki Page for VR project - Ishan
   * [ ] make share latex page on [[VR1]] more prevalent - Ishan
 * [X] Consolidate existing pages (or link to, as makes sense) VR - Ishan
