@@ -34,6 +34,15 @@ https://github.com/NesbiDevelopment/PsyWueVR
 http://virtual-bytes.com/experiments/  
 https://www.youtube.com/watch?v=kCWO5IZ3P8E  
 
+## Related  
+
+Into the Blue - 
+Connectedness to nature before and after measured by an implicit 
+association test  
+
+VR Health Institute - http://vrhealth.institute/  
+
+Eye Tribe plugin for Unity 3d - https://github.com/EyeTribe/tet-unity-devkit  
 
 
 
