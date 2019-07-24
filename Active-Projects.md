@@ -32,15 +32,17 @@ Status:
 
 ### Do this week
 
-* [ ] Make new Wiki Page for VR project - Ishan
+* [X] Make new Wiki Page for VR project - Ishan
+  * [ ] make share latex page more prevalent 
 * [ ] Consolidate existing pages (or link to, as makes sense) VR - Ishan
 * [ ] Make new Wiki Page for FB Duration Project - Jordan
-* [ ] Consolidate existing pages (or link to, as makes sense) for FB  - Jordan
+* [X] Consolidate existing pages (or link to, as makes sense) for FB  - Jordan
+  * [ ] clean up loose checkboxes on feedback main page
 * [ ] Make new Wiki Page for ExNovo - Emma
 * [ ] Make (or clean up) the Readme.txt on git for Feedback - Jordan
 * [ ] Make (or clean up) the Readme.txt on git for VR - Ishan
 * [ ] Make (or clean up) the Readme.txt on git for EXNovo - Emma
 * [ ] Consolidate existing pages (or link to, as makes sense) ExNovo - Emma
-* [ ] start wiki page for VR paper ?
+* [ ] start wiki page for exnovo-VR paper ?
 
 ### Someday
