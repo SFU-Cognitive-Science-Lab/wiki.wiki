@@ -7,6 +7,36 @@ The purpose of this experiment was to compare traditional eye-tracking and categ
 [VR Lit Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Experiments/VRexperiments/LitReview.md)
 
 
+## Experiment 1 (translation of SHJ cubes into VR)  
+
+<img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=SHJ1961_cube.png&t=WBXq5VihlIu7WRJ&scalingup=0" width=300> 
+<img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=ColourCube.png&t=pfknJEV9dtvsiYd&scalingup=0" width=300>
+
+For example, expressing the three binary valued colour features of the 
+Covert Learning experiment as the faces of the cube, and then observing 
+to see how participants rotate the cube to try and optimally 
+view its faces.  
+
+## Project assets  
+
+SFU Vault - pass: <standard lower case lab, 8, no door code> - 
+https://vault.sfu.ca/index.php/s/7aTZJMLN0xVg516  
+
+Asana - https://app.asana.com/0/578391544766433  
+Sharelatex document - 
+https://www.sharelatex.com/project/5abebb62677f33601f852d93
+
+## Frameworks  
+
+VREX - 
+https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-017-0173-4  
+https://github.com/NesbiDevelopment/PsyWueVR  
+http://virtual-bytes.com/experiments/  
+https://www.youtube.com/watch?v=kCWO5IZ3P8E  
+
+
+
+
 
 
 
