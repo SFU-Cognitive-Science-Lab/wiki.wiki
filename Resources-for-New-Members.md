@@ -3,6 +3,7 @@ Welcome to the SFU Cognitive Science Lab. This page is a doorway into all the re
 On this page, we will attempt to assist new members become adjusted to life at the lab by directing them to the programs available for them to install on their own personal computers (sometimes the lab gets busy, and you won't always be able to grab any of the macs in the main area)
 
 Table of Contents for this Page
+* [Learning to Use GitHub](#learning-to-use-github)
 * [Background Knowledge](#background-knowledge)
 * [Current Projects](#current-projects)
 * [Running Participants](#running-participants)
