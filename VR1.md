@@ -4,7 +4,7 @@ The purpose of this experiment was to compare traditional eye-tracking and categ
 ## VR Logs 
 [[VR Running Log Spring 2019]]
 
-[Literature Review](SFU-Cognitive-Science-Lab/InProgress/Experiments/VRexperiments/LitReview.md)
+[Literature Review](Lit Review/Experiments/VRexperiments/LitReview.md)
 
 
 
