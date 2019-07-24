@@ -1,7 +1,12 @@
 [[Back to Home | Home]]
 
-# FeedbackDuration
-[[FeedbackDuration]]
+# FeedbackDuration  
+[[Feedback-Duration-Experiments]]  
+
+Status: 
+ - poster currently being presented at CogSci2019
+ - paper in progress  
+
 ### Do this week
 
 ### Someday
