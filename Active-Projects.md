@@ -25,12 +25,12 @@ Status:
 [[ExNovo|ExNovoUI Home Page]]
 
 ### Do this week
-[x] Recorder “enemy spawned” – add the button sequence corresponding to the enemy.
-[ ] denote buttons with sequence of numbers
-[x] implement laser
-[ ] implement total of 39 enemies (3 levels). use stripes
-[x] implement practice mode (all 12 enemies appear from the beginning)
-[ ] grey out buttons not used
+* [x] Recorder “enemy spawned” – add the button sequence corresponding to the enemy.
+* [ ] denote buttons with sequence of numbers
+* [x] implement laser
+* [ ] implement total of 39 enemies (3 levels). use stripes
+* [x] implement practice mode (all 12 enemies appear from the beginning)
+* [ ] grey out buttons not used
 
 ### Someday
 
