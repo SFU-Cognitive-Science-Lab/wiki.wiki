@@ -21,6 +21,11 @@
 - will run fb probably
 - hopefully will run exnovo as well (end of semester) {what is the control condition? hotkeys? toolbar? same menu but clicking instead? toolbar but clicking? drop-down menu? dropdown menu lining colour of alien up with key sequence (emma's idea)?}
 
+## vr
+- most of the data in sql (need to fix a couple of things/check over)
+- then will want to run stats (jordan?)
+- accuracy, fix duration, count, rt, relevant/irrelevant
+
 
 # July 17
 
