@@ -1,5 +1,27 @@
 `note: put newest on top`
 
+# July 31
+
+## feedback
+- kat talked about her conference :) specific notes in kat's notebook
+
+## exnovo
+- added laser to game
+- data collection: records what you did, what sequence should have been (as opposed to flattened sequence)
+- practice mode added (all 12 enemies at once)
+- working on third layer
+- how to show stripes in menu?
+- training on sequences of different depths? (i.e. go for depth instead of breadth)
+- run this as a multi-week thing?
+- successful interface: faster than menu & more learnable/memorable than hotkeys
+- menu vs strict hotkey vs full interface
+- conceptual organization of key function 
+
+## fall
+- will run fb probably
+- hopefully will run exnovo as well (end of semester) {what is the control condition? hotkeys? toolbar? same menu but clicking instead? toolbar but clicking? drop-down menu? dropdown menu lining colour of alien up with key sequence (emma's idea)?}
+
+
 # July 17
 
 ## exnovo
