@@ -1,21 +1,21 @@
 ## VR
 The purpose of this experiment was to compare traditional eye-tracking and category learning behaviour to physical movement as recorded in a virtual environment. There were three conditions to the experiment 3D, eye-tracking and VR. 
 
+## Sharelatex document 
+https://www.sharelatex.com/project/5abebb62677f33601f852d93
+
 ## VR Logs 
 [[VR Running Log Spring 2019]]
 
 [VR Lit Review](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Experiments/VRexperiments/LitReview.md)
-
 
 ## Experiment 1 (translation of SHJ cubes into VR)  
 
 <img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=SHJ1961_cube.png&t=WBXq5VihlIu7WRJ&scalingup=0" width=300> 
 <img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=ColourCube.png&t=pfknJEV9dtvsiYd&scalingup=0" width=300>
 
-For example, expressing the three binary valued colour features of the 
-Covert Learning experiment as the faces of the cube, and then observing 
-to see how participants rotate the cube to try and optimally 
-view its faces.  
+For example, expressing the three binary-valued colour features of the 
+Covert Learning experiment as the faces of the cube, and then observing to see how participants rotate the cube to try and optimally view its faces.  
 
 ## Project assets  
 
@@ -23,8 +23,8 @@ SFU Vault - pass: <standard lower case lab, 8, no door code> -
 https://vault.sfu.ca/index.php/s/7aTZJMLN0xVg516  
 
 Asana - https://app.asana.com/0/578391544766433  
-Sharelatex document - 
-https://www.sharelatex.com/project/5abebb62677f33601f852d93
+
+
 
 ## Frameworks  
 
