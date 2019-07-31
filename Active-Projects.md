@@ -31,6 +31,7 @@ Status:
 * [ ] implement total of 39 enemies (3 levels). use stripes
 * [x] implement practice mode (all 12 enemies appear from the beginning)
 * [ ] grey out buttons not used
+* [ ] train each main branch at a time rather than row by row.
 
 ### Someday
 
