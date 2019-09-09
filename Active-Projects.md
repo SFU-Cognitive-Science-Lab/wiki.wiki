@@ -36,9 +36,11 @@ Status:
 * [x] implement laser
 * [x] Recorder “enemy spawned” – add the button sequence corresponding to the enemy.
 
-###For October 1. 
+### For October 1
 * [ ] Review data collection code
 * [ ] Verify data collection code
+* [ ] Alpha test experiment as a whole
+* [ ] Beta test experiment as a whole
 
 
 ### Someday
