@@ -29,7 +29,7 @@ Status:
 * [ ] during stream - train each main branch at a time (1s, 2s, 3s, then all together) rather than row by row.
 * [ ] data recording for all sections. 
 
-* [ ] Right click menu for bullet selection. all the 1s (1, 11, 12, 13) on one submenu, and 2s on another an 3s on a final one. 
+* [x] Right click menu for bullet selection. all the 1s (1, 11, 12, 13) on one submenu, and 2s on another an 3s on a final one. 
 
 
 * [x] implement practice mode (all 12 enemies appear from the beginning)
