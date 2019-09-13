@@ -16,7 +16,7 @@ Status:
 [[VR1]]
 
 ### Do this week
-* [ ]  Get all data tables made - Cal  
+* [x]  Get all data tables made - Cal  
 
 ### Someday  
 * [ ]  Verify new tables.
