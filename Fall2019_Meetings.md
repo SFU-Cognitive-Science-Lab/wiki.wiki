@@ -1,5 +1,32 @@
 ** FALL 2019 meeting notes **
 
+## 2019-09-19
+* startrak
+   * about to resubmit!
+
+* vr analysis
+  * fix data tables (combine; fix funcrelevance column)
+  * will want to get rid of super non-learner people
+  * will compile master data table (participant-level in bins) once data calculated
+  * will need to build mastertable, and then analyze/visualize/decide what we are doing 
+  * exclusion criteria !!
+  * want list of places (journals) where vr stuff gets published (ruilin) ... aka where is it sensible to send our paper
+  * (we don't want to run again ?)
+  * check #s of reasonable people for each condition (check accuracy/rt2...throw people out based on fast random response)
+
+* exnovo
+  * second stage: instead of creatures, text boxes (??) {by next week}
+  * email your most used hotkeys to mark (how many do people actually use)
+  * (hotkey habits of users)
+  * want to move vr credits to exnovo (kat will email deb)
+  * need to figure out if half hour or full hour credits
+  * everyone: run through game in both modes (exnovo vs right click) this week (so we can check data collection, how long it takes, etc) and think of possible survey questions
+  * short survey at the end of experiment? (eg. how difficult did it feel, previous hotkey experience, video game experience...look for commonly used self efficacy questions) want answers tied to subject number (survey embedded in experiment code)
+  * cal working on syncing data (on friday!)
+  * sean working on recording data
+  * thomas will make build and put it on the desktop
+
+
 ## 2019-09-12
 
 * Double Check your names and info on lab site to ensure that everything is up to date.
