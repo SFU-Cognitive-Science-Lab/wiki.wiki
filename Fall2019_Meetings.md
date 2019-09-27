@@ -1,4 +1,18 @@
 ** FALL 2019 meeting notes **
+## 2019-09-26
+
+* Bring in a friend to try the experiment in the next couple weeks
+* Upload survey questions into exp.
+* New text box mode now implemented in exNovo file
+* On Oct3rd we will see if everything is ready to run and book our credits then
+* Will be generating mastertable_final for the VR data
+  * Scripts from SkillCraft may be applicable
+
+* Each button will have a timestamp, and perhaps actions type (tier 1, tier 2, tier 3, confirm, fire, back)
+* use beat saber as intro to vr to reduce novelty effect during training
+* include issues of sensitivity to novel interface or confidence in survey
+* Rollin brought abstracts pertaining to multi-touch sequential tapping interfaces
+  * are hotkeys effective? 
 
 ## 2019-09-19
 * startrak
