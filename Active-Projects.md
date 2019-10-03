@@ -27,7 +27,7 @@ Status:
 ### For Sept. 17
 * [ ] create experiment mode. stream + training (or additional stream), 5 blocks (all aliens once) of shootout. 
 * [ ] during stream - train each main branch at a time (1s, 2s, 3s, then all together) rather than row by row.
-* [ ] data recording for all sections. 
+* [X] data recording for all sections. 
 
 * [x] Right click menu for bullet selection. all the 1s (1, 11, 12, 13) on one submenu, and 2s on another an 3s on a final one. 
 
@@ -36,11 +36,11 @@ Status:
 * [x] implement laser
 * [x] Recorder “enemy spawned” – add the button sequence corresponding to the enemy.
 
-### For October 1
-* [ ] Review data collection code
-* [ ] Verify data collection code
-* [ ] Alpha test experiment as a whole
-* [ ] Beta test experiment as a whole
+### For October 12
+* [X] Review data collection code
+* [X] Verify data collection code
+* [X] Alpha test experiment as a whole
+* [ ] Beta test experiment as a whole - test on running room computers
 
 
 ### Someday
@@ -54,7 +54,7 @@ Status:
 
 ### Do this week
 
-* [ ] finish review/verify for StarTrak - Tyrus/Robin
+* [X] finish review/verify for StarTrak - Tyrus/Robin
 * [ ] writeup researcher recommendation on New members page
 * [ ] Create a Readthedocs playground for Mark (and other lab members) to review and approve - Robin
   * [ ] Implement? YES or NO
@@ -67,6 +67,6 @@ Status:
   * [ ] add links to paper from feedback duration readme
 * [X] Make new Wiki Page for ExNovo - Emma
 * [X] Consolidate existing pages (or link to, as makes sense) ExNovo - Emma
-* [ ] update lab main page to include most recent finished publications - Kat/Raj
+* [X] update lab main page to include most recent finished publications - Kat/Raj
 
 ### Someday
