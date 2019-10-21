@@ -1,9 +1,9 @@
 CUBESET | CATEGORY MAPPING | Completed 
 --- | --- | ---
 1 | 12 | Yes
-4 | 13
-3 | 16
-1 | 22
+4 | 13 | Yes
+3 | 16 | Yes
+1 | 22 | Yes
 5 | 7
 0 | 13
 4 | 21
