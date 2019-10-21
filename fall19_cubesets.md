@@ -1,6 +1,6 @@
 CUBESET | CATEGORY MAPPING | Eye Tracker | VR  | 3D | 
 --- | --- | --- | --- | ---
-1 | 12 | Yes | --- | yes
+1 | 12 | Yes | yes | yes
 4 | 13 | --- | Yes | ---
 3 | 16 | --- | --- | Yes
 1 | 22 | Yes | --- | --- 
