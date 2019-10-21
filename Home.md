@@ -9,5 +9,5 @@ Please give Raj (rhayre@sfu.ca) and/or Kat (kdolguik@sfu.ca) at least a 24 hour 
 ----
 
 ### Running Participants
-- log: [[VR Running Log Spring 2019]]
+- log: [[VR Running Log Fall 2019]]
 - procedures: [[VR Running Procedures]]
