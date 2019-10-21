@@ -15,8 +15,6 @@
 
 [[VR Running Log Spring 2019]]
 
-[[VR Running Log Fall 2019]]
-
 #### Supplementary Pages
 
 [[Troubleshooting the GitHub Wiki]]
