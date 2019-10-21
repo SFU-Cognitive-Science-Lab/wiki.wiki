@@ -1,6 +1,6 @@
-CUBESET | CATEGORY MAPPING
---- | ---
-1 | 12
+CUBESET | CATEGORY MAPPING | Completed 
+--- | --- | ---
+1 | 12 | Yes
 4 | 13
 3 | 16
 1 | 22
