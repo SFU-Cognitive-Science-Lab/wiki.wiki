@@ -20,4 +20,4 @@
 | 3 | 16 | 20316 | VR | N | F | 11:32 | 12:07 | For a few of the trials, the right answer would appear in green as soon as the participant hit the arrow for the next cube. This would continue for 3-4 trials, then go back to normal. | JO |
 | 1 | 22 | 30122 | 3D | N | F | 12:19 | 12:55 | she said it was lots of fun! :D  | KD |
 | 0 | 13 | 10013 | ET | G | M | 12:29 | 12:52 |  | KD |
-|  |  |  | VR | N | F | 12:36 |  |  |  |
+| 1 | 22 | 20122 | VR | N | F | 12:36 | 13:07 |  | JO |
