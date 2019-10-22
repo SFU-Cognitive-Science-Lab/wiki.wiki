@@ -19,3 +19,4 @@
 | 4 | 13 | 30413 | 3D | C | F | 11:31 | 12:12 |  | KD |
 | 3 | 16 | 20316 | VR | N | F | 11:32 | 12:07 | For a few of the trials, the right answer would appear in green as soon as the participant hit the arrow for the next cube. This would continue for 3-4 trials, then go back to normal. | JO |
 | 1 | 22 | 30122 | 3D | N | F | 12:19 |  |  | KD |
+|  |  |  |  | G | M | 12:29 |  |  | KD |
