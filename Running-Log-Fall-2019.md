@@ -8,4 +8,7 @@
 | 1 | 22 | 10122 | ET | N | F | 10:05 | 10:45| No notes | Ishan |
 | 1 | 12 | 20112 | VR | N | M | 10:58 | 11:43 | Smooth; 11:33 - exp froze for about five seconds mid-trial. | Robin |
 | 1 | 12 | 10112 | ET | N | F | 10:59 | 11:25| Eyes didn't calibrate the best, but the participant had already pressed the button to start the experiment. It wasn't worth restarting the experiment. | Ishan |
-| 3 | 16 | 10112 | ET | N | F | 11:10 | 12:08 |I had him do cube set 4,13 first but then I thought that I had given that to another participant for ET. So I then restarted the experiment and gave him 3,16. 4,13 can be used for a different ET. No problems with the experiment after the incident above | Ishan |
+| 3 | 16 | 10316 | ET | N | F | 11:10 | 12:08 |I had him do cube set 4,13 first but then I thought that I had given that to another participant for ET. So I then restarted the experiment and gave him 3,16. 4,13 can be used for a different ET. No problems with the experiment after the incident above | Ishan |
+| 4 | 13 | 10413 | ET | G | M | 10:32 | 10:59 |  | KD |
+| 5 | 7 | 10507 | ET | N | F | 11:27 |  |  | KD |
+|  |  |  | VR | C | F | 11:32 |  |  | KD |
