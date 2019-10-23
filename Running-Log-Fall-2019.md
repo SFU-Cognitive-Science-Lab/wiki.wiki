@@ -23,8 +23,8 @@
 | 1 | 22 | 20122 | VR | N | F | 12:36 | 13:07 |  | JO |
 
 ### October 23
-| 4 | 21 | 30421 | 3D | - | F | 8:55 | - | -  | Ishan |
-
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 4 | 21 | 30421 | 3D | C | F | 8:55 | 9:28 | -  | Ishan |
 | 4 | 21 | 10421 | ET | G | F | 8:56 | 9:20 | - | Ishan |
-
 | 4| 21 | 20421 | VR | C | F | 9:07 | - | - | Ishan |
