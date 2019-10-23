@@ -28,4 +28,5 @@
 | 4 | 21 | 30421 | 3D | C | F | 8:55 | 9:28 | -  | Ishan |
 | 4 | 21 | 10421 | ET | G | F | 8:56 | 9:20 | - | Ishan |
 | 4| 21 | 20421 | VR | C | F | 9:07 | 9:41 | Participant felt nauseous. Ended experiment early | Ishan |
-| 1| 22| 10122 | 3D | N | M | 9:50 | 10:22 | -  | Ishan |
+| 1| 22| 30122 | 3D | N | M | 9:50 | 10:22 | -  | Ishan |
+| 5 | 7 | 30507 | 3D | N | F | 10:51 | - | Tried to but the participant in ET but the program was crashing in both computers. Moved her to 3D version. | Ishan |
