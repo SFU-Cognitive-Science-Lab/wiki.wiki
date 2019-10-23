@@ -28,4 +28,4 @@
 | 4 | 21 | 30421 | 3D | C | F | 8:55 | 9:28 | -  | Ishan |
 | 4 | 21 | 10421 | ET | G | F | 8:56 | 9:20 | - | Ishan |
 | 4| 21 | 20421 | VR | C | F | 9:07 | 9:41 | Participant felt nauseous. Ended experiment early | Ishan |
-| 1| 22| 10122 | 3D | N | M | 9:50 | - | -  | Ishan |
+| 1| 22| 10122 | 3D | N | M | 9:50 | 10:22 | -  | Ishan |
