@@ -37,4 +37,4 @@
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
 | 0 | 23 | 100023 | ET | G | F | 10:25 | 11:14 | started w different cubeset (5/6), but experiment lagged a lot after response, so restarted with a new ID. no lag the second time through. will delete the data file for 5/6 so we can use it again. | KD |
 | 0 | 13 | 30013 | 3D |  | F | 10:33 |  | -  | KD |
-| 1 | 22 | 20122 | VR |  | F | 10:33 |  | -  |  |
+| 1 | 22 | 20122 | VR |  | F | 10:33 | 11:14 | -  |  |
