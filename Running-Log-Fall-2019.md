@@ -31,3 +31,10 @@
 | 1| 22| 30122 | 3D | N | M | 9:50 | 10:22 | -  | Ishan |
 | 5 | 7 | 30507 | 3D | N | F | 10:51 | 11:29 | Tried to but the participant in ET but the program was crashing in both computers. Moved her to 3D version. | Ishan |
 | 5| 7 | 20507 | VR | G | M | 11:10 | - | -| Ishan |
+
+### Oct 24
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 0 | 23 | 100023 | ET | G | F | 10:25 |  | started w different cubeset (5/6), but experiment lagged a lot after response, so restarted with a new ID. will delete the data file for 5/6 so we can use it again | KD |
+| 0 | 13 | 30013 | 3D |  | F | 10:33 |  | -  | KD |
+| 1 | 22 | 20122 | VR |  | F | 10:33 |  | -  |  |
