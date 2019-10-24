@@ -2,31 +2,31 @@
 
 ## 2019-10-24
 
-# intros/misc
+### intros/misc
 
-# startrak
+### startrak
 * submitted!
 
-# feedback
+### feedback
 * will get scripts reviewed/verified soon
 * digging thru old data, new measures coded
 
-# vr
+### vr
 * running is going well
 * kat working on master table builder script (by tuesday!)
 * running monday morning -- amanda will tag along with ishan
 
-# exnovo
+### exnovo
 * will continue running (tuesday on...I think)
 * need to finish this version, then will move on to text version (kat will indicate when we're switching)
 
-# justin's maze thing
+### justin's maze thing
 * rollin has a maze builder!!
 * thomas built a prototype of how the movement might work
 * steve dipaola has a maze thing as well
 * use it as a way to test mark's learning thing 
 
-# vr mind palace
+### vr mind palace
 * using scale as a navigation tool (eg. "big picture" stuff vs smaller details)
 * how do we add things? (eg.)
 
