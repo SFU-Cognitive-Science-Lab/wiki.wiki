@@ -53,4 +53,4 @@
 | 2 | 9 | 10209 | ET | N | F | 9:15 | 9:47| - | IS |
 | 2 | 9 | 30209 | 3D | N | F | 10:05 | 10:55 | Did not finish the experiment. Had a difficult time figuring out the pattern. | IS |
 | 3 | 18 | 20318 | VR | N | F | 10:06 | 10:55 | -| AK |
-| 2 | 9 | 20209 | VR | N | F | 11:03 | - | - | AK |
+| 2 | 9 | 20209 | VR | N | F | 11:03 | 11:38 | - | AK |
