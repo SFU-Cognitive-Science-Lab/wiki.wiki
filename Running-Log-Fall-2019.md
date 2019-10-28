@@ -48,5 +48,6 @@
 ### Oct 28
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 3 | 18 | 30318 | 3D | N | F | 8:53 | 9:14 | Said it was confusing and didn't know what was going on | IS |
+| 3 | 18 | 30318 | 3D | G | F | 8:53 | 9:14 | Said it was confusing and didn't know what was going on | IS |
 | 0 | 23 | 20023 | VR | N | F | 8:53 | - | - | IS |
+| 2 | 9 | 10209 | ET | N | F | 9:15 | -| - | IS |
