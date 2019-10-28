@@ -44,3 +44,9 @@
 | 3 | 18 | 10318 | ET | G | M | 12:20 | 12:50 | - | KD |
 | 0 | 23 | 30023 | 3D | N | M | 12:26 | 1:05 | - | KD |
 | 5 | 6 | 20506 | VR | G | M | 12:41 |  | Has his own Vive at home | RB |
+
+### Oct 28
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 3 | 18 | 30318 | 3D | N | F | 8:53 | - | - | IS |
+| 0 | 23 | 20023 | VR | N | F | 8:53 | - | - | IS |
