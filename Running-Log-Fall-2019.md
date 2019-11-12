@@ -54,3 +54,9 @@
 | 2 | 9 | 30209 | 3D | N | F | 10:05 | 10:55 | Did not finish the experiment. Had a difficult time figuring out the pattern. | IS |
 | 3 | 18 | 20318 | VR | N | F | 10:06 | 10:55 | -| AK |
 | 2 | 9 | 20209 | VR | N | F | 11:03 | 11:38 | - | AK |
+
+# Nov 12
+| Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
+| ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
+| 1 | 13 | 30113 | 3D | N | F | 12:30 | 1:05 | - | KD |
+| 1 | 13 | 20113 | VR | N | F | 12:35 | 1:16 | - | KD |
