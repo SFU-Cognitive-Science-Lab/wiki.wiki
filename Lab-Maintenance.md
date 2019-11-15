@@ -1,25 +1,27 @@
+* [Make a Table of Contents](#make-a-table-of-contents)
 * [Back Up Database on Mary](#back-up-database-on-mary)
 * [Matlab search paths](#matlab-search-paths)
 * [Software](#software)
 * [Printer](#printer)
- * [HP 4350](#hp-4350)
-  * [HP 2550 Colour](#hp-2550-colour)
-  * [Printer Setup](#printer-setup)
- * [Eyetracker](#eyetracker)
+    * [HP 4350](#hp-4350)
+        * [HP 2550 Colour](#hp-2550-colour)
+        * [Printer Setup](#printer-setup)
+    * [Eyetracker](#eyetracker)
 * [Security Cameras](#security-cameras)
 * [Improving Eye-tracker performance](#improving-eye-tracker-performance)
 * [SVN](#svn)
 * [Old Door Codes](#old-door-codes)
 
-### Make a Table of Contents
+
+# Make a Table of Contents
 
 Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following command:
 
 ~~~
-perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=3-length($h); ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, (" " x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
+perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=length($h)-1; ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, ("\t" x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
 ~~~
 
-### Back Up Database on Mary
+# Back Up Database on Mary
 
 The mysql database on mary should be backed up to the external disk (look on the shelf above mary for an upright silver drive like a thick book it will show as "BigSilverCupboard" when plugged in).
 
@@ -39,15 +41,15 @@ After ejecting the drive make sure to unplug it from the computer and wall socke
 
 Once the backup is complete *do not forget to restart mysql*.
 
-### Matlab search paths
+# Matlab search paths
 
 http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client# safari&rlsen&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
 
-### Software
+# Software
 
 https://www.microsoft.com/en-ca/web/i-want-office/default.aspx
 
-### Printer
+# Printer
 
 ## HP 4350
 IP: 142.58.126.12
@@ -56,14 +58,14 @@ IP: 142.58.126.12
 
 [Drivers & Support](http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID# 412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 "Drivers & Support")
 
-# HP 2550 Colour
+### HP 2550 Colour
 USB connection to server
 
 [User Guide](http://cslab.psyc.sfu.ca/wiki/images/a/a2/2550UserGuide.pdf "User Guide")
 
 [Drivers & Support](http://h10010.www1.hp.com/wwpc/us/en/sm/WF10a/18972-18972-3328060-15077-3328070-388394.html "Drivers & Support")
 
-# Printer Setup
+### Printer Setup
 
 On Mac: 
 
@@ -81,7 +83,7 @@ ClearView SN: GC7I-3626D831-6DFW-9EA5BB47
 [[Media: ClearView_2.7.1.zip| Install files in case ClearView files get corrupted]]
 
 
-### Security Cameras
+# Security Cameras
 
 The cameras can be accessed by connecting to the wireless LAN address (142.58.127.147) on a variety of ports. The cameras are connected to the network on ports 2222-2225. The cameras can be managed by connecting to them via http. For example: http://142.58.127.147:2225/. The login and password must be entered. Please refer to password file for login information. 
 
@@ -95,7 +97,7 @@ Ports: 2222-2225
 Password: Refer to password file
 
 
-### Improving Eye-tracker performance
+# Improving Eye-tracker performance
 
 Make people sit still (duct tape? - cal)
 New input device
@@ -104,13 +106,12 @@ Eyetracker sits just below display area
 Foot rest for short people
 Scripts to test eyetrackers
 
-### SVN
+# SVN
 
 The password database is stored in /Users/server/Documents/SVN/conf/passwd
 /Users/server/Documents/SVN/conf/passwd
 
-### Old Door Codes
-
+# Old Door Codes
 12345
 12543
 12534
