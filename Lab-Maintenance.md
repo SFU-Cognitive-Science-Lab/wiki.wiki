@@ -143,7 +143,7 @@ perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=length($h)-1; ($a=lc($t)
 
 ## Transform Headings
 
-Headings in the form of ===Heading=== can be change to markdown format headings:
+Headings in the form of ===Heading=== can be changed to markdown format headings:
 
 ~~~
 perl -pe 's/^(=+)\s*(.*?)=+/("#" x (4-length($1)))." $2"/e' LabMaintenance.md > LabMaintenance.md.new
@@ -153,7 +153,7 @@ Paste the .new file text into the markdown edit box and save to update the wiki 
 
 ## Transform Links
 
-Links in the form of [ link "link text" ] can be changed to markdown format:
+Links in the form of [ http://link link text ] can be changed to markdown format:
 
 ~~~
 perl -pe 's/\[(.*?) (.*)\]/[$2]($1 "$2")/g' LabMaintenance.md > LabMaintenance.md.new
