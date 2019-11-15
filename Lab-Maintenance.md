@@ -16,6 +16,8 @@ Once done, its very important to explicitly eject BigSilverCupboard (right click
 
 After ejecting the drive make sure to unplug it from the computer and wall socket. If mary were to get damaged during a power outage, any equipment attached to mary would also likely be damaged.
 
+Once the backup is complete *do not forget to restart mysql*.
+
 ===Matlab search paths===
 http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client=safari&rls=en&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
 
