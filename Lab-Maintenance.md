@@ -10,7 +10,10 @@
 * [Improving Eye-tracker performance](#improving-eye-tracker-performance)
 * [SVN](#svn)
 * [Old Door Codes](#old-door-codes)
-* [Make a Table of Contents](#make-a-table-of-contents)
+* [Wiki Tricks](#wiki-tricks)
+    * [Make a Table of Contents](#make-a-table-of-contents)
+    * [Transform Headings](#transform-headings)
+    * [Transform Links](#transform-links)
 
 # Back Up Database on Mary
 
@@ -108,8 +111,11 @@ The password database is stored in /Users/server/Documents/SVN/conf/passwd
 12543
 12534
 23415
+# Wiki Tricks
 
-# Make a Table of Contents
+Some ways to quickly update wiki pages. Note that with the perl -pe syntax its possible to chain s/.../.../ transformations into one command.
+
+## Make a Table of Contents
 
 There's no table of contents widget (yet) for github wiki but its possible to make one from markdown text with perl.
 
@@ -118,3 +124,23 @@ Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following 
 ~~~
 perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=length($h)-1; ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, ("\t" x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
 ~~~
+
+## Transform Headings
+
+Headings in the form of ===Heading=== can be change to markdown format headings:
+
+~~~
+perl -pe 's/^(=+)\s*(.*?)=+/("#" x (4-length($1)))." $2"/e' LabMaintenance.md > LabMaintenance.md.new
+~~~
+
+Paste the .new file text into the markdown edit box and save to update the wiki page.
+
+## Transform Links
+
+Links in the form of [ link "link text" ] can be changed to markdown format:
+
+~~~
+perl -pe 's/\[(.*?) (.*)\]/[$2]($1 "$2")/g' LabMaintenance.md > LabMaintenance.md.new
+~~~
+
+Once again, the output would normally be copied complete into the wiki edit box. 
