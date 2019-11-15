@@ -43,7 +43,7 @@ Once the backup is complete *do not forget to restart mysql*.
 
 # Matlab search paths
 
-http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client# safari&rlsen&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
+http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client#safari&rlsen&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
 
 # Software
 
@@ -56,7 +56,7 @@ IP: 142.58.126.12
 
 [User Guide](http://cslab.psyc.sfu.ca/wiki/images/f/ff/HP_4350.pdf "User Guide")
 
-[Drivers & Support](http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID# 412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 "Drivers & Support")
+[Drivers & Support](http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID#412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 "Drivers & Support")
 
 ### HP 2550 Colour
 USB connection to server
