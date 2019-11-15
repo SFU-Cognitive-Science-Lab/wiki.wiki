@@ -1,4 +1,3 @@
-* [Make a Table of Contents](#make-a-table-of-contents)
 * [Back Up Database on Mary](#back-up-database-on-mary)
 * [Matlab search paths](#matlab-search-paths)
 * [Software](#software)
@@ -11,15 +10,7 @@
 * [Improving Eye-tracker performance](#improving-eye-tracker-performance)
 * [SVN](#svn)
 * [Old Door Codes](#old-door-codes)
-
-
-# Make a Table of Contents
-
-Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following command:
-
-~~~
-perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=length($h)-1; ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, ("\t" x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
-~~~
+* [Make a Table of Contents](#make-a-table-of-contents)
 
 # Back Up Database on Mary
 
@@ -112,7 +103,16 @@ The password database is stored in /Users/server/Documents/SVN/conf/passwd
 /Users/server/Documents/SVN/conf/passwd
 
 # Old Door Codes
+
 12345
 12543
 12534
 23415
+
+# Make a Table of Contents
+
+Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following command:
+
+~~~
+perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=length($h)-1; ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, ("\t" x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
+~~~
