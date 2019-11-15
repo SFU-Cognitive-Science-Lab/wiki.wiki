@@ -114,7 +114,22 @@ The password database is stored in /Users/server/Documents/SVN/conf/passwd
 
 # Some Wiki Tricks
 
-Some ways to quickly update wiki pages. Note that with the perl -pe syntax its possible to chain s/.../.../ transformations into one command.
+Some ways to quickly update wiki pages. The general pattern is to copy the contents of the wiki edit window into a text file and then run some transforming program on the text. The output is either copied from the screen or output file. 
+
+Note that with the perl -pe syntax its possible to chain s/.../.../ transformations into one command.
+
+To transform more than one file the -i option followed by an extension will do an in place edit of the file similar to sed -i.
+
+Other tools for doing these types of transformations are combinations of grep, sed and awk. With perl its always possible to copy the command line into a file to have a stand alone program. The #! line at the top of the file would contain any options to the perl command (minus the -e):
+
+~~~
+perl -pe
+ 
+becomes, in a script,
+
+#!/usr/bin/perl -p
+...
+~~~
 
 ## Make a Table of Contents
 
