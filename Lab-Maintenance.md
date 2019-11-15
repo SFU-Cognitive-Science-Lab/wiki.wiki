@@ -1,14 +1,20 @@
 ===Back Up Database on Mary===
 
-The mysql database on mary should be backed up to the external disk (look on the shelf above mary for it).
+The mysql database on mary should be backed up to the external disk (look on the shelf above mary for an upright silver drive like a thick book it will show as "BigSilverCupboard" when plugged in).
 
-Plug in the power and then plug in the usb connector to mary then run the following command from the command prompt:
+To do a back up, first shut down mysql on mary. As CSLUser, click on the apple > System Settings > Mysql. Then click on the shut down button. You will be prompted for the CSLUser password. 
+
+To start the external disk, plug in the power and then plug in the usb connector to mary then run the following command from the command prompt:
 
 ~~~
 sudo rsync -av /usr/local/mysql/ /Volumes/BigSilverCupboard/cslab.psyc.sfu.ca/mysql/
 ~~~
 
-To test the command add the -n option to the rsync command. The back up should not take long.
+The command can be tested by adding the -n option to the rsync command. The back up should not take long. 
+
+Once done, its very important to explicitly eject BigSilverCupboard (right click on the icon and select Eject). Make sure no other application is using it. In particular, if its failing to eject, check and close finder windows that are pointing at it.
+
+After ejecting the drive make sure to unplug it from the computer and wall socket. If mary were to get damaged during a power outage, any equipment attached to mary would also likely be damaged.
 
 ===Matlab search paths===
 http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client=safari&rls=en&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
