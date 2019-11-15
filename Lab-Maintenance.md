@@ -1,3 +1,15 @@
+===Back Up Database on Mary===
+
+The mysql database on mary should be backed up to the external disk (look on the shelf above mary for it).
+
+Plug in the power and then plug in the usb connector to mary then run the following command from the command prompt:
+
+~~~
+sudo rsync -av /usr/local/mysql/ /Volumes/BigSilverCupboard/cslab.psyc.sfu.ca/mysql/
+~~~
+
+To test the command add the -n option to the rsync command. The back up should not take long.
+
 ===Matlab search paths===
 http://www.mathworks.com/access/helpdesk/help/techdoc/index.html?/access/helpdesk/help/techdoc/matlab_env/f10-26235.html&http://www.google.com/search?client=safari&rls=en&q=change+path+order+matlab&ie=UTF-8&oe=UTF-8
 
