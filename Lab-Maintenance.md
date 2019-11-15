@@ -10,7 +10,7 @@
 * [Improving Eye-tracker performance](#improving-eye-tracker-performance)
 * [SVN](#svn)
 * [Old Door Codes](#old-door-codes)
-* [Wiki Tricks](#wiki-tricks)
+* [Some Wiki Tricks](#some-wiki-tricks)
     * [Make a Table of Contents](#make-a-table-of-contents)
     * [Transform Headings](#transform-headings)
     * [Transform Links](#transform-links)
@@ -107,12 +107,12 @@ The password database is stored in /Users/server/Documents/SVN/conf/passwd
 
 # Old Door Codes
 
-12345
-12543
-12534
-23415
+ 12345
+ 12543
+ 12534
+ 23415
 
-# Wiki Tricks
+# Some Wiki Tricks
 
 Some ways to quickly update wiki pages. Note that with the perl -pe syntax its possible to chain s/.../.../ transformations into one command.
 
