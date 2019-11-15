@@ -1,3 +1,5 @@
+[TOC]
+
 ### Back Up Database on Mary
 
 The mysql database on mary should be backed up to the external disk (look on the shelf above mary for an upright silver drive like a thick book it will show as "BigSilverCupboard" when plugged in).
@@ -31,16 +33,16 @@ https://www.microsoft.com/en-ca/web/i-want-office/default.aspx
 ## HP 4350
 IP: 142.58.126.12
 
-[http://cslab.psyc.sfu.ca/wiki/images/f/ff/HP_4350.pdf User Guide]
+[User Guide](http://cslab.psyc.sfu.ca/wiki/images/f/ff/HP_4350.pdf "User Guide")
 
-[http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID# 412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 Drivers & Support]
+[Drivers & Support](http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID# 412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 "Drivers & Support")
 
 # HP 2550 Colour
 USB connection to server
 
-[http://cslab.psyc.sfu.ca/wiki/images/a/a2/2550UserGuide.pdf User Guide]
+[User Guide](http://cslab.psyc.sfu.ca/wiki/images/a/a2/2550UserGuide.pdf "User Guide")
 
-[http://h10010.www1.hp.com/wwpc/us/en/sm/WF10a/18972-18972-3328060-15077-3328070-388394.html Drivers & Support]
+[Drivers & Support](http://h10010.www1.hp.com/wwpc/us/en/sm/WF10a/18972-18972-3328060-15077-3328070-388394.html "Drivers & Support")
 
 # Printer Setup
 
