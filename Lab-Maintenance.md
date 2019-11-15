@@ -1,4 +1,23 @@
-[TOC]
+* [Back Up Database on Mary](#back-up-database-on-mary)
+* [Matlab search paths](#matlab-search-paths)
+* [Software](#software)
+* [Printer](#printer)
+ * [HP 4350](#hp-4350)
+  * [HP 2550 Colour](#hp-2550-colour)
+  * [Printer Setup](#printer-setup)
+ * [Eyetracker](#eyetracker)
+* [Security Cameras](#security-cameras)
+* [Improving Eye-tracker performance](#improving-eye-tracker-performance)
+* [SVN](#svn)
+* [Old Door Codes](#old-door-codes)
+
+### Make a Table of Contents
+
+Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following command:
+
+~~~
+perl -ne 'if (/^(#+) (\w.*)/) { ($h, $t) = ($1,$2); $in=3-length($h); ($a=lc($t))=~s/\s/-/g; $a=~s/[^\w\-]//g; push @toc, (" " x $in)."* [$t](#$a)" } END { foreach (@toc) { print "$_\n" } }'  ~/Desktop/LabMaintenance.md 
+~~~
 
 ### Back Up Database on Mary
 
@@ -62,7 +81,7 @@ ClearView SN: GC7I-3626D831-6DFW-9EA5BB47
 [[Media: ClearView_2.7.1.zip| Install files in case ClearView files get corrupted]]
 
 
-## Security Cameras
+### Security Cameras
 
 The cameras can be accessed by connecting to the wireless LAN address (142.58.127.147) on a variety of ports. The cameras are connected to the network on ports 2222-2225. The cameras can be managed by connecting to them via http. For example: http://142.58.127.147:2225/. The login and password must be entered. Please refer to password file for login information. 
 
@@ -76,19 +95,23 @@ Ports: 2222-2225
 Password: Refer to password file
 
 
-## Improving Eye-tracker performance
+### Improving Eye-tracker performance
 
-Make people sit still
+Make people sit still (duct tape? - cal)
 New input device
 Good instructions
 Eyetracker sits just below display area
 Foot rest for short people
 Scripts to test eyetrackers
 
-## SVN
+### SVN
 
 The password database is stored in /Users/server/Documents/SVN/conf/passwd
 /Users/server/Documents/SVN/conf/passwd
 
 ### Old Door Codes
+
+12345
+12543
+12534
 23415
