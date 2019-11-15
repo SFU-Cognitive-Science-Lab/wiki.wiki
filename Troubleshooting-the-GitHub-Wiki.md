@@ -2,7 +2,7 @@
 
 ## Markup Transformations
 
-[ How tos ](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/Lab-Maintenance#some-wiki-tricks)
+The old mark up may not be compatible with github's markdown wiki: [ How tos ](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/Lab-Maintenance#some-wiki-tricks)
 
 ## Privacy  
  - https://24ways.org/2013/keeping-parts-of-your-codebase-private-on-github/ - public/private git trade-offs.  
