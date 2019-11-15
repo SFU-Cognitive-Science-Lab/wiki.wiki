@@ -111,6 +111,8 @@ The password database is stored in /Users/server/Documents/SVN/conf/passwd
 
 # Make a Table of Contents
 
+There's no table of contents widget (yet) for github wiki but its possible to make one from markdown text with perl.
+
 Copy the markdown to a file ~/Desktop/LabMaintenance.md. Then run the following command:
 
 ~~~
