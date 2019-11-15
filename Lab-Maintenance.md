@@ -3,9 +3,9 @@
 * [Software](#software)
 * [Printer](#printer)
     * [HP 4350](#hp-4350)
-        * [HP 2550 Colour](#hp-2550-colour)
-        * [Printer Setup](#printer-setup)
-    * [Eyetracker](#eyetracker)
+    * [HP 2550 Colour](#hp-2550-colour)
+    * [Printer Setup](#printer-setup)
+* [Eyetracker](#eyetracker)
 * [Security Cameras](#security-cameras)
 * [Improving Eye-tracker performance](#improving-eye-tracker-performance)
 * [SVN](#svn)
@@ -52,14 +52,14 @@ IP: 142.58.126.12
 
 [Drivers & Support](http://h20000.www2.hp.com/bizsupport/TechSupport/DriverDownload.jsp?pnameOID#412171&localeen_US&taskId=135&prodSeriesId=412160&prodTypeId=18972 "Drivers & Support")
 
-### HP 2550 Colour
+## HP 2550 Colour
 USB connection to server
 
 [User Guide](http://cslab.psyc.sfu.ca/wiki/images/a/a2/2550UserGuide.pdf "User Guide")
 
 [Drivers & Support](http://h10010.www1.hp.com/wwpc/us/en/sm/WF10a/18972-18972-3328060-15077-3328070-388394.html "Drivers & Support")
 
-### Printer Setup
+## Printer Setup
 
 On Mac: 
 
@@ -70,7 +70,7 @@ On PC:
 
 Not yet completed.
 
-## Eyetracker
+# Eyetracker
 
 ClearView SN: GC7I-3626D831-6DFW-9EA5BB47
 
