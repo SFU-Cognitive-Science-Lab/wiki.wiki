@@ -1,5 +1,9 @@
 # Git repository management and SVN transfer  
 
+## Markup Transformations
+
+[ How tos ](https://github.com/SFU-Cognitive-Science-Lab/wiki/wiki/Lab-Maintenance#some-wiki-tricks)
+
 ## Privacy  
  - https://24ways.org/2013/keeping-parts-of-your-codebase-private-on-github/ - public/private git trade-offs.  
 
