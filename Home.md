@@ -1,10 +1,14 @@
 # [[Active Projects]]
 
 # Meeting Notes
+
+[[Spring2019_Meetings]]
+
 [[Fall2019_Meetings]]
 
-Meetings will be held on Thursdays at 3:30 PM.
-Please give Raj (rhayre@sfu.ca) and/or Kat (kdolguik@sfu.ca) at least a 24 hour notice if you are unable to attend any meetings. If you are unable to make this meeting time, be sure to check in with someone who can make it in order to stay up to date on lab tasks.
+Meetings will be held on Thursdays at 4:00 PM.
+
+Please update the team in advance if you are unable to attend any of the meetings. If you are unable to make it in, be sure to check in with someone who can make it in order to stay up to date on lab tasks.
 
 ----
 
