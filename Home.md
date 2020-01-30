@@ -2,9 +2,7 @@
 
 # Meeting Notes
 
-[[Spring2019_Meetings]]
-
-[[Fall2019_Meetings]]
+www.asana.com
 
 Meetings will be held on Thursdays at 4:00 PM.
 
