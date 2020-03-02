@@ -11,5 +11,5 @@ Please update the team in advance if you are unable to attend any of the meeting
 ----
 
 ### Running Participants
-- log: [[VR Running Log Fall 2019]]
-- procedures: [[VR Running Procedures]]
+- log: [[ExNovo Spring 2020 Log]]
+- procedures: [[ExNovo 2 Procedures]]
