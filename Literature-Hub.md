@@ -6,6 +6,8 @@ Featured below are collections of literature reviews we have conducted in the pa
 
 ## Current Project Literature Reviews
 
+
+* [[VR Lit Review]]
 ## Past Project Literature Reviews
 
 * [[ASSET Lit Review]]
