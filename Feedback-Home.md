@@ -2,6 +2,8 @@
 
 [[running logs]]
 
+[[old running procedures]]
+
 ## Document links
 cogsci poster:
 
