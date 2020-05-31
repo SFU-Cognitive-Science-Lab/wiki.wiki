@@ -2,7 +2,7 @@
 
 [[running logs]]
 
-# Document links
+## Document links
 cogsci poster:
 
 cogsci paper: https://vault.sfu.ca/index.php/s/5rOv8xYivkyP4UW
