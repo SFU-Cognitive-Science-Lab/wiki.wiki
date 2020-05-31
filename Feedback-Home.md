@@ -6,7 +6,9 @@
 
 [[archive]]
 
-## Document links
+## Useful links
+code: https://github.com/SFU-Cognitive-Science-Lab/InProgress/tree/master/Experiments/FeedbackDuration
+
 cogsci poster:
 
 cogsci paper: https://vault.sfu.ca/index.php/s/5rOv8xYivkyP4UW
