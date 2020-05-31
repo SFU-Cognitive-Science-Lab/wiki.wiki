@@ -1,6 +1,6 @@
 [[Back to Home | Home]]
 
-# FeedbackDuration  
+# Feedback Duration  
 Examining what people do in the feedback portion of our eye tracking experiments (post-response) & manipulating duration of feedback phase to see effects of time on learning. 
 
 team members: Kat, Jordan, Tyrus, Cal 
