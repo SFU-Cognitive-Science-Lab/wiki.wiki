@@ -61,7 +61,7 @@ Category structure: sshrc_if (but continuous features instead of binary-valued)
 
 Manipulation: none (within the subjects in this portion of the paper. the conditions are separated into different experiments here. the other condition uses an information integration structure instead of rule based)
 
-Past publications:
+Past publications: https://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/Chen2013_Article_TemporalCharacteristicsOfOvert.pdf (exp. 2)
 
 ### Experiment 4
 Name: Oris  (same as exp 3) (information integration condition only)
