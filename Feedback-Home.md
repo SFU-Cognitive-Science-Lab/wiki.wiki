@@ -6,6 +6,8 @@
 
 [[archive]]
 
+[[experiment notes]]
+
 ## Useful links
 code: https://github.com/SFU-Cognitive-Science-Lab/InProgress/tree/master/Experiments/FeedbackDuration
 
