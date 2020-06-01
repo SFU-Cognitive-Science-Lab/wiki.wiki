@@ -8,7 +8,7 @@ Category structure: et3
 
 Manipulation: none (I think??)
 
-Past publications: 
+Past publications: https://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/Chen2013_Article_TemporalCharacteristicsOfOvert.pdf (exp. 1)
 
 ### Experiment 2
 Name: SSHRC_IF
