@@ -47,7 +47,7 @@ Manipulation: 9s vs 1s to look at feedback on each trial
 Past publications: https://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/dolguikh2019time_on_feedback.pdf
 
 
-## in McColeman 2014:
+## McColeman 2014 Exeriments:
 ### Experiment 1
 Name: SSHRC_IF (see exp. 2 above)
 
