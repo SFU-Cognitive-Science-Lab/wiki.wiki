@@ -1,17 +1,32 @@
 [[Back to Home | Home]]
 
 # Feedback Duration  
+[[Feedback-Home]]
+
 Examining what people do in the feedback portion of our eye tracking experiments (post-response) & manipulating duration of feedback phase to see effects of time on learning. 
 
-team members: Kat, Jordan, Tyrus, Cal 
+Authors: Mark, Kat, Jordan, Tyrus, Cal 
 
-[[Feedback-Home]]
+Status: 
+ - paper in progress
+
 # VR
 [[VR1]]
+
+write brief description here. 
+
+Authors:  Mark, 
 
 Status: 
  - paper in progress  
 
 # ExNovo
+[[ExNovo]]
 
+write brief description here. 
+
+Authors:  Mark, 
+
+Status: 
+ - paper in progress, ensuring existing data is enough. 
 
