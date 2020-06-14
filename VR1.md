@@ -4,20 +4,16 @@ The purpose of this experiment was to compare traditional eye-tracking and categ
 [Current Manuscript Draft on iCloud](https://www.icloud.com/pages/0ekVjicFzOGR903xV75LcKGng#VR_3D_ET_Project_Manuscript)
 > Password is the current doorcode
 
-## VR Logs 
-[[VR Running Log Spring 2019]]
-
-[VR Literature Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Library/VRexperiments/LitReview.md)
-
 [[VR Lit Review]]
 
-## Experiment 1 (translation of SHJ cubes into VR)  
+## VR Experimental Running Logs 
+Procedural Notes: [[VR Running Procedures]]
 
-<img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=SHJ1961_cube.png&t=WBXq5VihlIu7WRJ&scalingup=0" width=300> 
-<img src="https://vault.sfu.ca/index.php/apps/files_sharing/ajax/publicpreview.php?x=2730&y=398&a=true&file=ColourCube.png&t=pfknJEV9dtvsiYd&scalingup=0" width=300>
 
-For example, expressing the three binary-valued colour features of the 
-Covert Learning experiment as the faces of the cube, and then observing to see how participants rotate the cube to try and optimally view its faces.  
+[[VR Running Log Spring 2019]]
+[[VR Running Log Fall 2019]]
+
+[VR Literature Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Library/VRexperiments/LitReview.md)
 
 ## Project assets  
 
