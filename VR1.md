@@ -1,8 +1,9 @@
 ## VR
 The purpose of this experiment was to compare traditional eye-tracking and category learning behaviour to physical movement as recorded in a virtual environment. There were three conditions to the experiment 3D, eye-tracking and VR. 
 
-## Sharelatex document 
-https://www.sharelatex.com/project/5abebb62677f33601f852d93
+## Manuscript
+[Current Manuscript Draft on iCloud](https://www.icloud.com/pages/0ekVjicFzOGR903xV75LcKGng#VR_3D_ET_Project_Manuscript)
+> Password is the current doorcode
 
 ## VR Logs 
 [[VR Running Log Spring 2019]]
@@ -24,8 +25,7 @@ https://vault.sfu.ca/index.php/s/7aTZJMLN0xVg516
 
 Asana - https://app.asana.com/0/512418435553828/list
 
-
-## Frameworks  
+## Useful Frameworks  
 
 VREX - 
 https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-017-0173-4  
@@ -43,7 +43,8 @@ VR Health Institute - http://vrhealth.institute/
 
 Eye Tribe plugin for Unity 3d - https://github.com/EyeTribe/tet-unity-devkit  
 
-
+## Archived Sharelatex document 
+https://www.sharelatex.com/project/5abebb62677f33601f852d93
 
 
 
