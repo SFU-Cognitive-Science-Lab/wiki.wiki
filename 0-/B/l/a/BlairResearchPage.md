@@ -35,21 +35,10 @@ Nothing Posted Yet as of Sep 9th 2016
 * [[Upcoming Conferences]] - From the old wiki, keeping track of conferences.
 * [[Past Conferences Notes]] - Notes and blurbs about Conferences the Lab has participated in. 
 * [[ExperimentorBlurb]] - Everyone running subjects should memorize this blurb!
-* [[Contact Information]] - From the old wiki. Please update.
+* [[Contact Information]] - Contact Information for some of the people you might need to get in contact with
 * [[Lab Members]] - past and current information about research assistants.
 * [[Lab Maintenance]] - Resources for the lab manager.
 * [[Funding Sources]]
 * [[Grant Applications]]
 * [[rJAGS]]
 * [[Statistics]]
-* [[Christmas Party 2014!!]]
-
-
-==Links==
-* [http://cslab.psyc.sfu.ca/lab/ The Cognitive Science Lab Public Web Page]
-* [http://cslab.psyc.sfu.ca/~server/pma PMA]  - This is the web interface for the SQL data tables.
-* Matlab on WestGrid instructions can be found here...[[WestGidInfo]]
-* [http://elevatorlady.ca/doc/refcard/expressions.html LaTex Syntax] - The tag <nowiki><math> </math>
-</nowiki> will compile LaTex code into pdf images of equations, using the Google chart service. The link provided gives information on how to write equation with LaTex
-* [http://cslab.psyc.sfu.ca/~server/randompages/TobiiBlogPage.html Information about the Tobii Eyetracker]
-* [[Using the matlab cluster]]
