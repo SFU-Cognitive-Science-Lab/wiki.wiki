@@ -1,6 +1,7 @@
 ## [[Home]]
 
 ## Main Research Pages
+
 [[BlairResearchPage]]
 
 [[SubjectRunningProcedures]]
@@ -13,7 +14,7 @@
 
 [[VR Running Log Spring 2019]]
 
-#### Supplementary Pages
+## Supplementary Pages
 [[Contact Information]]
 
 [[Troubleshooting the GitHub Wiki]]
