@@ -31,6 +31,9 @@ At least two Research Assistants must be present to ensure that the integrity of
 - Collect any other information needed if additional surveys are created
 	○ Glasses? Y/N
 
+For participants in the 3D or Eyetracking conditions, use the procedures at the link below, and adjust as needed to match experiment name:
+[[Running Procedures | SubjectRunningProcedures]]
+
 ## Procedures for Researcher Two:
 
 ### Upon Arrival: 
