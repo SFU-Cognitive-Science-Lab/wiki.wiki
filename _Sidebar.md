@@ -2,11 +2,13 @@
 
 ## Main Research Pages
 
-[[BlairResearchPage]]
-
-[[SubjectRunningProcedures]]
+[[Active Projects]]
 
 [[Resources for New Members]]
+
+[[Mark's Research Page | BlairResearchPage]]
+
+[[Running Procedures | SubjectRunningProcedures]]
 
 [[Review and Verify Code]]
 
