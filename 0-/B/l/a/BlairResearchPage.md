@@ -1,11 +1,8 @@
 Wiki page for Dr. Mark Blair's research team.
 
-== To-do List ==
-[[ToDoList]].
-
 == Active Projects ==
 Our current projects and their relevant wiki pages. If you are adding a new experimental project, make sure to follow the project page formatting guidelines: [[ProjectFormat]].
-* [[Literature Reviews]] - all literature reviews we have done. Please update with your new literature reviews.
+* [[Literature Hub]] - all literature reviews we have done. Please update with your new literature reviews.
 
 * [[EyeTrackFeedback]] 
 * [[ErrorDrivenAttention]] - New modeling project
