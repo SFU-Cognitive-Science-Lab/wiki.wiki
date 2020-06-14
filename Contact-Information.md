@@ -1,22 +1,33 @@
 This page contains names of all current and past lab members, plus contact information for current members and those who are still partnered with the lab and may need to be reached out to on occasion
 
-## Currently Active
+## Professor
 * Mark Blair mblair@sfu.ca
-* Jordan Barnes jordanb@sfu.ca (Jan 2009-)
-* Scott Harrison smh29@sfu.ca (Sept 2011-)
-* Rajan Hayre rhayre@sfu.ca  (Sept 2013-Summer 2018)
-* Robin Barrett robincabarrett@outlook.com (July 2014-)
-* Kat Dolguikh kdolguik@sfu.ca (Spring 2017-)
-* Kayla Fischler kfischle@sfu.ca (Spring 2017-)
-* Tyrus Tracey ttracey@sfu.ca (Spring 2017-)
-* Ruilin Zhang ruilinz@sfu.ca (Spring 2016-)
-* Cal Woodruff cwoodruff@sfu.ca (2015)
-* Thomas Nakagawa tnakagaw@sfu.ca (Spring 2019)
 
+## Currently Active
+* Jordan Barnes jordanb@sfu.ca (Jan 2009 - )
+* Scott Harrison smh29@sfu.ca (Sept 2011 - )
+* Rajan Hayre rhayre@sfu.ca  (Sept 2013 - transitioned to admin role Summer 2018)
+* Robin Barrett robincabarrett@outlook.com (July 2014 - )
+* Kat Dolguikh kdolguik@sfu.ca (Spring 2017 - )
+* Tyrus Tracey ttracey@sfu.ca (Spring 2017 - )
+* Ruilin Zhang ruilinz@sfu.ca (Spring 2016 - )
+* Rollin Poe rpoe@sfu.ca (Spring 2017 - )
+* Cal Woodruff cwoodruff@sfu.ca (2015 - )
+* Thomas Nakagawa tnakagaw@sfu.ca (Spring 2019 - )
 
-## Past Five Years
+## Grad Students
+* Robin Barrett (September 2020 - )
+* Justin O'Camb (September 2019 - )
+* Joe Thompson (July 2010-May 2018) 
+* Caitlyn McColeman (Summer 2010-November 2017) Northwestern University postdoc
+* Marcus Watson (Summer 2006-August 2008) UBC PhD, now postdoc at York * Kim Meier (May 2007-August 2011) UBC PhD
+* Calen Walshe (Sept 2007-August 2011) University of Edinburgh for PhD, now postdoc at U Texas Austin
+* Mike Wood (Sept 2007-Feb 2010) University of Kent for PhD, now at U of Winchester psych dept
+* Gavin Jenkins () postdoc in applied math lab w Tupper
+
+## Past Lab Members (No longer Active - May still be contacted for active publications)
+* Kayla Fischler kfischle@sfu.ca (Spring 2017-spring 2018)
 * Alex Volkanov avolkano@sfu.ca (Spring 2017-fall 2018)
-* Rollin Poe rpoe@sfu.ca (Spring 2017-Fall 2018)
 * Yue Chen yca229@sfu.ca (Fall 2016-Fall 2018)
 * Ximin Zhang ximinz@sfu.ca (Fall 2017-Fall 2018)
 * Romanos Byliris rbyliris@sfu.ca (Spring 2017-Fall 2018)
@@ -55,8 +66,6 @@ This page contains names of all current and past lab members, plus contact infor
 * Ekaterina Piskunov (May 2014-)
 * Joy McLeod (Dec 2014-)
 * Perry Tan (April 2013-)
-
-## Older
 * Bill Chen (May 2007 - ????)
 * Gordon Pang (May 2007 - Jan 2012)
 * Jihoon Choi (Jan 2012 - ????)
@@ -102,11 +111,3 @@ This page contains names of all current and past lab members, plus contact infor
 * Yu (Jan 2013 - ????)
 * Gloria (May 2011 - August 2011)
 * Andrew (Sept 2011) (stats?)
-
-## Grad Students
-* Joe Thompson (July 2010-May 2018) 
-* Caitlyn McColeman (Summer 2010-November 2017) Northwestern University postdoc
-* Marcus Watson (Summer 2006-August 2008) UBC PhD, now postdoc at York * Kim Meier (May 2007-August 2011) UBC PhD
-* Calen Walshe (Sept 2007-August 2011) University of Edinburgh for PhD, now postdoc at U Texas Austin
-* Mike Wood (Sept 2007-Feb 2010) University of Kent for PhD, now at U of Winchester psych dept
-* Gavin Jenkins () postdoc in applied math lab w Tupper
