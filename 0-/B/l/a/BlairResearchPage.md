@@ -46,17 +46,10 @@ Nothing Posted Yet as of Sep 9th 2016
 
 
 ==Links==
-* [[Articles for cork board]]
-* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [http://meta.wikimedia.org/wiki/Help:Editing Basic Formatting Help] - Bold, italics, and more!
 * [http://cslab.psyc.sfu.ca/lab/ The Cognitive Science Lab Public Web Page]
-* [[AddingEvents | Adding Events to the Wiki Calendar]]
-* Wiki-related pages can usually be found in [[Special:SpecialPages | Special pages]]
-* How to use the [http://www.mediawiki.org/wiki/Extension:Todo_Tasks#Usage_Instructions to-do list formatting].
 * [http://cslab.psyc.sfu.ca/~server/pma PMA]  - This is the web interface for the SQL data tables.
 * Matlab on WestGrid instructions can be found here...[[WestGidInfo]]
 * [http://elevatorlady.ca/doc/refcard/expressions.html LaTex Syntax] - The tag <nowiki><math> </math>
 </nowiki> will compile LaTex code into pdf images of equations, using the Google chart service. The link provided gives information on how to write equation with LaTex
 * [http://cslab.psyc.sfu.ca/~server/randompages/TobiiBlogPage.html Information about the Tobii Eyetracker]
 * [[Using the matlab cluster]]
-* [[Movie Hit List]]
