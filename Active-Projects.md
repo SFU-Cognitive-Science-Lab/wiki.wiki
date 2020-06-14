@@ -14,12 +14,12 @@ Status:
 
 write brief description here. 
 
-Authors:  Mark, 
+Authors:  Mark, Robin, Justin, Kat, 
 
 Status: 
  - paper in progress  
 
-## [[ExNovo | ExNovo]]
+## [[ExNovo | ExNovoUI Home Page]]
 
 write brief description here. 
 
