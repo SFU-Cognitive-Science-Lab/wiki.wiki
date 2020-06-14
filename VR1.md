@@ -7,7 +7,7 @@ https://www.sharelatex.com/project/5abebb62677f33601f852d93
 ## VR Logs 
 [[VR Running Log Spring 2019]]
 
-[VR Lit Review](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Experiments/VRexperiments/LitReview.md)
+[[VR Lit Review]]
 
 ## Experiment 1 (translation of SHJ cubes into VR)  
 
