@@ -8,7 +8,7 @@ Featured below are collections of literature reviews we have conducted in the pa
 
 * [[FB Lit Review]]
 * [[VR Lit Review]]
-* [[Ex Novo Lit Review]]
+* [[ExNovoUI Literature Review]]
 ## Past Project Literature Reviews
 
 * [[ASSET Lit Review]]
