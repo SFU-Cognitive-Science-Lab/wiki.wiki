@@ -1,6 +1,7 @@
 Wiki page for Dr. Mark Blair's research team.
 
-== Active Projects ==
+[[Active Projects]]
+
 Our current projects and their relevant wiki pages. If you are adding a new experimental project, make sure to follow the project page formatting guidelines: [[ProjectFormat]].
 * [[Literature Hub]] - all literature reviews we have done. Please update with your new literature reviews.
 
