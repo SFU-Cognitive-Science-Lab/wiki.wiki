@@ -3,4 +3,4 @@ This is a User Interface project. The purpose of this project is to create an in
 
 - log: [[ExNovo Spring 2020 Log]]
 - To Do List: [[ExNovoUI - To Do List]]
-- Literature Review: [[ExNovoUI - Literature Review]]
+- Literature Review: [[ExNovoUI Literature Review]]
