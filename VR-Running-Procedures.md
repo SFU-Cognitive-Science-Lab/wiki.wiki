@@ -21,7 +21,7 @@ At least two Research Assistants must be present to ensure that the integrity of
 - Researcher One will be positioned in the upstairs running room, where they will receive incoming participants and ensure that all appropriate paperwork is filled out before the participant continues with the experiment
 - Researcher Two will be in charge of actually guiding participants through the experimental process, according to the guidelines to follow
 
-Procedures for Researcher One: 
+##Procedures for Researcher One: 
 ### Upon Arrival: 
 - Set up waiting room so that the door is open, and informed consent documentation is ready to go
 - Receive participants in the upstairs running room
