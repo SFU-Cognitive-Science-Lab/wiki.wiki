@@ -22,6 +22,8 @@ Could cite as:
 * evidence that immersion(HMD>pancake 3D) improves memory
 * evidence that people prefer vr/HMD for memory tasks. 
 
+## Education
+
 ### Pirker et al., (2017)
 J. Pirker, I. Lesjak and C. Guetl, "Maroon VR: A Room-Scale Physics Laboratory Experience," 2017 IEEE 17th International Conference on Advanced Learning Technologies (ICALT), Timisoara, 2017, pp. 482-484, doi: 10.1109/ICALT.2017.92.
 https://ieeexplore-ieee-org.proxy.lib.sfu.ca/document/8001838
@@ -37,3 +39,19 @@ Participants recorded high levels of motivation, engagement, and interest, and p
 
 #### Citations
 Participants found virtual reality to be an engaging method for learning classroom physics concepts. Nothing new.
+
+### Ginkel et al., (2020)
+Van Ginkel, S., Ruiz, D., Mononen, A., Karaman, C., de Keijzer, A., & Sitthiworachart, J. (2020). The impact of computer‐mediated immediate feedback on developing oral presentation skills: An exploratory study in virtual reality. Journal of Computer Assisted Learning. https://doi-org.proxy.lib.sfu.ca/10.1111/jcal.12424 
+
+#### Experimental Question
+How does immediate and delayed expert feedback affect students learning how to do presentations within virtual reality?
+
+#### Method 
+22 university student subjects enrolled in a presentation skills course had 3 stages: first and third stages consisted of discussions and short presentations to serve as a pre-test and post-test. Second stage had subjects in a VR (HTC Vive) classroom environment with a student audience. Stages were separated by a week. Experimental group had immediate feedback on eye contact and speech rate, while the control group got feedback from an expert after the presentation. Students also filled out surveys regarding feedback value and thoughts on presenting in VR. Performance measures were based on a rubric from their previous paper (Van Ginkel et al., 2019) which measured improvements between a VR and face-to-face condition (both showed improvements).
+
+#### Key Results
+Both groups showed significant improvements in eye contact and speech rate control over pre and post-tests, with no statistically significant differences between the two. The control group rated the environment higher in terms of realism and motivation, suggesting that the presence of an expert increased participant motivation. While there are a couple caveats (small sample size, long time between stages), this supports our idea that learning can be just as effective in VR as it is in real life. 
+
+#### Citations
+* Immediate computer-mediated feedback was as effective as delayed expert feedback in VR
+* VR allows for effective learning without additional staffing
