@@ -198,6 +198,9 @@ Another interesting thing to note is that, of the 4 PD patients in each conditio
 ===[[Halff]], HM. “Stimulus Presentation after Successes and Errors in Concept Identification.” American Journal of Psychology. 1975, 88(3), 421-430.===
 *Stimulus presentation during feedback results in better performance (increased learning rate) than when stimulus is not presented during feedback.
 
+===[[Freedberg]] et al. "Comparing the effects of positive and negative feedback in information-integration category learning." Memory & Cognition, 45(1), 12-15.===
+* Subjects with negative feedback showed II categorization accuracy, were more likely to use II strategies, and learned more between session days.
+
 == Other Related Articles ==
 
 Basically, the literature is clouded over whether the delay is needed. The previous research I found said delay increases retention, while most of this stuff says immediate helps retention. Seems to be linked to the process that is going on... most of the previous stuff was related to motor behavior.. so is behavior enhanced by delay, while learning is enhanced by immediate? It all seems to be related to how the individual processes, more than the delay...
