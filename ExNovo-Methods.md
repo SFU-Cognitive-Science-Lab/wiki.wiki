@@ -8,6 +8,7 @@ Things to confirm
 * Tetris bag still used
 
 During the shootout mode, the movement of the ship was locked and only a single enemy spawns at a time in the center of the screen. Participants were instructed to, as with the stream mode, destroy the enemy as fast as they could. As with the stream mode, enemies were randomized in a shuffle bag format. Participants saw each enemy type twice during a shootout phase.
+
 ---
 
 # 2
