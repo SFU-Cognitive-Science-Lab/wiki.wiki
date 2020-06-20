@@ -7,3 +7,7 @@ _Honestly, a picture's worth a thousand words here. Also, we can probably safely
 ---
 
 # ExNovo
+
+The ExNovo interface is a hierarchical, three-node tree menu system navigated entirely with the keyboard. In the bottom left hand corner of the game is a visual depiction of selection tree, with three large boxes for the first level (Red, Green, Blue) and nine smaller boxes just above representing the second layer. The user navigate the menu using the 'A', 'S', and 'D' keys, as well as 'Shift' and 'Space' ('J', 'K', and 'L' are also valid navigation keys). Pressing 'A', 'S', or 'D' will select the right, center, or left node of the menu respectively. When the user starts at the beginning, these correspond to Red, Green, and Blue. To select a colour, users need to press the spacebar. When the first level is active, users could once again press 'A', 'S', or 'D' to select the left, mid, or right color of the first color's subtree. In this way, all twelve colours could be reached with two or less keystrokes and each colour would have a unique keystroke permutation to navigate to it. If the user made a mistake or wished to return to the beginning of the menu, pressing 'Shift' would reset the menu navigation to the beginning. The visual depiction of the ExNovo menu system would update in real time as the user navigated the menu, highlighting their current selection.
+
+_Again, a figure or two is a must._
