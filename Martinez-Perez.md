@@ -7,7 +7,7 @@ Subjects categorized 240 Gabor patches on an II system. Experimental group recei
 ### Key Findings
 * Main effect of condition on probability of correct categorization, though no effect for block one (diff. fb not relevant for initial learning stage?)
 * No interaction between condition and progress (trial block)
-* Strategy-fit results seem suspect: 51 out of 54 subjects of NOP were guessing?? But then how could the avg. response rate be above 50%??
+* Strategy-fit results seem suspect: 51 out of 54 subjects of non-differential group were guessing?? But then how could the avg. response rate be above 50%??
 
 ### Citations
 Participants with differential feedback achieved higher average categorization accuracy and were more likely to employ II strategies than those who did not receive differential feedback.
