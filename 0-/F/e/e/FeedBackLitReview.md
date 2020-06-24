@@ -308,6 +308,9 @@ Delayed feedback performed at a higher level on all tests (more correct MC, bett
 Coles Notes version:
 Provided a MC test to subjects in which they were allowed to answer until correct or standard, with feedback being provided immediately or after a delay. In the answer until correct, question was put into a loop, in the normal answer, feedback was provided on screen for 4 seconds after the response. In the delayed feedback, participants underwent a distracter (Recalling newsworthy events from the previous year) and were presented with feedback following this in the same manner as the regular feedback. Delayed feedback results were better in recall and proportion correct.
 
+===[[Martinez-Perez]] et al. (2019) The role of differential outcomes-based feedback on procedural memory. Psychological Research. 
+* Subjects with differential feedback overall showed greater probability of correct categorization.
+
 ===Feedback Specificity===
 Increasing feedback specificity is generally beneficial for immediate performance, undermines certain aspects of learning needed for later independent performance.
 
