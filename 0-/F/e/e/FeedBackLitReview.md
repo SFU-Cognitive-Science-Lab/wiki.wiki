@@ -201,6 +201,9 @@ Another interesting thing to note is that, of the 4 PD patients in each conditio
 ===[[Freedberg]] et al. "Comparing the effects of positive and negative feedback in information-integration category learning." Memory & Cognition, 45(1), 12-15.===
 * Subjects with negative feedback showed II categorization accuracy, were more likely to use II strategies, and learned more between session days.
 
+===[[Le Pelley]] et al. "Deferred feedback does not dissociate implicit and explicit category-learning systems: Commentary on Smith et al (2014). Psychological Science, 30(9), 1403–1409. 
+* Conjunction categorization results did not support Smith's claim that RB and II systems require different processing.
+
 == Other Related Articles ==
 
 Basically, the literature is clouded over whether the delay is needed. The previous research I found said delay increases retention, while most of this stuff says immediate helps retention. Seems to be linked to the process that is going on... most of the previous stuff was related to motor behavior.. so is behavior enhanced by delay, while learning is enhanced by immediate? It all seems to be related to how the individual processes, more than the delay...
