@@ -55,3 +55,24 @@ Both groups showed significant improvements in eye contact and speech rate contr
 #### Citations
 * Immediate computer-mediated feedback was as effective as delayed expert feedback in VR
 * VR allows for effective learning without additional staffing
+
+### Hine K and Tasaki H (2019) Active View and Passive View in Virtual Reality Have Different Impacts on Memory and Impression. Front. Psychol. 10:2416. doi: 10.3389/fpsyg.2019.02416
+Reviewed by Robin Barrett
+
+#### Research Question: 
+* How does passive vs. active viewing effect memory of content in an immersive virtual environment?
+
+#### Methods:
+* Yoked Participants (n = 20 per group, 40 total) in the active condition were able to move their view as a documentary played discussing the different styles of two artists, while participants in the passive condition were shown a recording of one of the active participant’s videos.
+  * Participants were immediately asked to then discriminate between two paintings that had not been shown in the film to demonstrate that they had acquired knowledge about the styles of the different painters, and were then given a memory test using paintings that were in the movie. Questionnaire asks participants demographics and opinions on VR.
+  * 2 weeks later, a second discrimination task and memory test was administered
+
+#### Results: 
+* Similar to dextroscope study on active vs passive viewing, passive viewers outperformed active viewers in memory recall after two weeks, but not immediately after the experiment.
+* No difference in scores on discrimination task however, with both groups performing equally well immediately after experiment AND two weeks later.
+* Participants in the Active condition tended to rate the video as being more “powerful” and “realistic”
+
+#### Citation for us:
+* While there is no difference between the effects of passive and active viewing in Samsung VR on recall in the short term, Active viewing doesn’t always promote better recall in the long term.
+* Active viewing contributes to a more cohesive feeling virtual environment
+
