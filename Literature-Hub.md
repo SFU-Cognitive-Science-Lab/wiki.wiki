@@ -7,7 +7,7 @@ Featured below are collections of literature reviews we have conducted in the pa
 ## Current Project Literature Reviews
 
 * [[FB Lit Review]]
-* [[VR Lit Review]]
+* [VR Literature Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Library/VRexperiments/LitReview.md)
 * [[ExNovoUI Literature Review]]
 ## Past Project Literature Reviews
 
