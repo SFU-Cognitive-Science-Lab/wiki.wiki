@@ -13,8 +13,6 @@ Procedural Notes: [[VR Running Procedures]]
 [[VR Running Log Spring 2019]]
 [[VR Running Log Fall 2019]]
 
-[VR Literature Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Library/VRexperiments/LitReview.md)
-
 ## Project assets  
 
 SFU Vault - pass: <standard lower case lab, 8, no door code> - 
