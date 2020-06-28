@@ -4,7 +4,7 @@ The purpose of this experiment was to compare traditional eye-tracking and categ
 [Current Manuscript Draft on iCloud](https://www.icloud.com/pages/0ekVjicFzOGR903xV75LcKGng#VR_3D_ET_Project_Manuscript)
 > Password is the current doorcode
 
-[[VR Lit Review]]
+[VR Literature Reviews](https://github.com/SFU-Cognitive-Science-Lab/InProgress/blob/master/Library/VRexperiments/LitReview.md)
 
 ## VR Experimental Running Logs 
 Procedural Notes: [[VR Running Procedures]]
