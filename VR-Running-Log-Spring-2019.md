@@ -30,7 +30,7 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 2 | 7 | 20207 | VR | Y - But did not wear during exp | M | 10:55 | 11:45 | Was good! Spent lots of time thinking that the first trials were real though | Robin and Thomas |
 | 2 | 7 | 10207 | E/T | Y | F | 12:38 | 12:50 | Eyetracking crashed after first trial. Swapped to 3D condition. | Robin |
 | 3 | 9 | 30309 | 3D | N | M | 10:38 | 11:01 | Finished Suspiciously early |   Robin and Thomas   |
-| 3 | 9 | 10309 | E/T | N | M | 1:05 | 1:34 | initial e/t crash but restarted & it worked | Robin/Kat |
+| 2 | 8 | 10208 | E/T | N | M | 1:05 | 1:34 | initial e/t crash but restarted & it worked | Robin/Kat |
 | 3 | 9 | 20309 | VR | N | M | 11:45 | 12:20 | Teleported away from the cube, had to guide him back | Robin and Thomas |
 | 4 | 12 | 30412 | 3D | N | F | 11:36 | 12:38 |  | Robin and Thomas |
 | 4 | 12 | 10412 | E/T | N | M | 11:31 | 11:40 | Experiment crashed | Robin and Thomas |
@@ -38,20 +38,20 @@ Subject numbers start at 100000 for eyetracking, 300000 for 3D, 200000 for VR
 | 0 | 14 | 30014 | 3D | N | F | 1:28 | 1:50 | didn't learn it | KD |
 | 5 | 13 | 20513 | VR | G | F | 1:33 | 2:10 | Froze briefly | Thomas |
 | 0 | 14 | 20014 | VR | Y | F | 2:29 | 4:25 | 1 freeze, trial errors | TT |
-| 1 | 5 | 10105 | ET | G | M | 2:29 | 2:55 |  | KD |
+| 0 | 4 | 10004 | ET | G | M | 2:29 | 2:55 |  | KD |
 | 5 | 13 | 30513 | 3D | G | F | 2:35 | 3:00 |  | KD |
 | 1 | 3 | 20103 | 3D | G | F | 3:22 | 4:07 |  | KD |
 | 1 | 3 | 30103 | VR | N | F | 2:29 | 3:25 | Subject sometimes not sure what cube they were on | TT | 
-| 5 | 13 | 10513 | ET | N | F | 3:40 | 4:19 | asked me how to categorize | KD |
+| 4 | 12 | 10513 | ET | N | F | 3:40 | 4:19 | asked me how to categorize | KD |
 
 ### March 14
 
 | Cube | Cat | SubID | Cond | Lenses | Gender Expression | Time in | Time Out | Notes | Experimenter |
 | ---- | --- | ----- | ---- | ------ | ----------------- | ------- | -------- | ---- | ------------ |
-| 2 | 7 | 10207 | ET | N | F | 10:38 | 11:02 |  | KD |
+| 2 | 7 | 10106 | ET | N | F | 10:38 | 11:02 |  | KD |
 | 2 | 5 | 30205 | 3D | N | F | 11:08 | 11:40? |  | KD & PL |
 | 3 | 2 | 30302 | 3D | G | M | 11:20 | 11:50? |  | KD & PL |
-| 1 | 3 | 10103 | ET | N | F | 11:26 | 11:58 |  | KD |
+| 1 | 3 | 10002 | ET | N | F | 11:26 | 11:58 |  | KD |
 | 4 | 10 | 30410 | 3D | G | M | 12:00 | 12:40 | left before going through all trials (we had a bunch of issues at the start so he was here for an hour total) | KD & PL |
 | 2 | 5 | 20205 | VR | N | F | 12:21 | 1:10? | exp lagging on fb but at least it worked!!! | RB |
 | 5 | 11 | 30511 | 3D | G | F | 12:25 | 1:02 |  | KD |
