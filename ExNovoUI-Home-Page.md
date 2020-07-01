@@ -5,4 +5,4 @@ This is a User Interface project. The purpose of this project is to create an in
 - To Do List: [[ExNovoUI - To Do List]]
 - Literature Review: [[ExNovoUI Literature Review]]
 - Participant Running Procedures: [[ExNovo 2 Procedures]]
-- Methods sections [[ExNovo 2 Methods]]
+- Methods sections [[ExNovo Methods]]
