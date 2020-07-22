@@ -1,5 +1,26 @@
 back to [[Feedback-Home]]
 
+
+## IN fb paper (2020)
+### exp 1
+ASSET
+
+### exp 2
+5to1
+
+### exp 3
+sato 4 category
+
+### exp 4
+sato 2 category
+
+### exp 5
+oris2
+
+### exp 6
+oris3
+
+
 ## in Kat's honours:
 ### Experiment 1
 Name: ASSET
