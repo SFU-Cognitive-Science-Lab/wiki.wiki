@@ -15,10 +15,10 @@ sato 4 category
 sato 2 category
 
 ### exp 5
-oris2
+oris3
 
 ### exp 6
-oris3
+oris2
 
 
 ## in Kat's honours:
