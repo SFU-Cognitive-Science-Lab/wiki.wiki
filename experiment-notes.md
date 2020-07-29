@@ -27,7 +27,7 @@ Name: ASSET
 
 Category structure: et3
 
-Manipulation: none (I think??)
+Manipulation: none. Was part of work investigating working memory span that had inconsistent results.
 
 Past publications: https://www.sfu.ca/content/dam/sfu/cogscilab/pdfs/Chen2013_Article_TemporalCharacteristicsOfOvert.pdf (exp. 1)
 
