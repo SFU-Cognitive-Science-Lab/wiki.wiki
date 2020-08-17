@@ -9,7 +9,7 @@ Table of Contents for this Page
 * [Running Participants](#running-participants)
 * [MATLAB](#matlab)
 * [R Studio](#R-Studio)
-* [Statistical Analysis](#Statistical-Modeling)
+* [Statistical Analysis](#Statistical-Analysis)
 * [Literature Reviews](#literature-reviews)
 * [Final Steps](#final-steps)
 
