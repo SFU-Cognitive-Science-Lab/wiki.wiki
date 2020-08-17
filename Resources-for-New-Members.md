@@ -8,6 +8,8 @@ Table of Contents for this Page
 * [Current Projects](#current-projects)
 * [Running Participants](#running-participants)
 * [MATLAB](#matlab)
+* [R Studio](#R-Studio)
+* [Statistical Analysis](#Statistical-Modeling)
 * [Literature Reviews](#literature-reviews)
 * [Final Steps](#final-steps)
 
@@ -84,8 +86,6 @@ The account information for this website is below - _NOTE: this is an unofficial
 
 NOTE: The email used here is an unofficial lab email and is not monitored. Feel free to ask Robin if you have any other resources you would like to contribute using these credentials
 
-
-
 **5. Attend a Matlab Tutorial**
 
 Throughout the semester, we may host workshops on how to best go about using Matlab in the CSL. Be sure to do your best to be at these, as they will be integral not only to learning how to code, but in how to code as part of a team.
@@ -94,6 +94,36 @@ Throughout the semester, we may host workshops on how to best go about using Mat
 
 * The most common coding-related task assigned to lab members of all skill ranges is the review and verification of code. We want to ensure that our code maintains a level of quality fit for scientific research, and so it is imperative that we follow strict guidelines of peer-review to make sure our code is free of logic errors and bugs.
 * [[Review our procedures for Reviewing and Verifying Code|Review and Verify Code]]
+
+# R Studio
+
+R Studio is a free software package which we often use to run a large majority of our statistical analyses in. Being free, this software is probably the most important skill you can learn during your time here, as a large number of data analysis job postings will list R as a necessary language for success in that role.
+
+There are a number of steps to getting started with R.
+
+**1. Download R Studio
+You can find R Studio online [here](https://rstudio.com/products/rstudio/download/#download)
+
+**2. Learn how to download libraries and load packages
+R is built using code contributed by a large number of other members in the community and many of the toolkits created by the community are staples in the work that we do. R is capable of doing most of the work for you though, I recommend slamming the code below into your workspace and installing some of the most common psychology libraries and packages:
+
+`install Dplyr
+install ggplot2
+install tidyr
+install plotly`
+
+Once these are installed, you should be able to run most R code without issue. But keep an eye out for code that uses packages you dont have installed yet, and this can solve you a lot of headaches down the road with reviewing and verifying code.
+
+**3. Take control of your own Learning
+There are hundreds of online resources for learning R. You won't need to learn everything all at once, and in my experience, you learn as you need it. So when you need a new tool, you cna probably find a way to get started with it at [this website](https://www.marsja.se/r-resources-for-psychologists/)
+
+# Statistical Analysis
+While we expect that most of your statistical training will come from coursework as you complete your undergraduate education, there are a number of things that we refer to and make use of in this lab that do not get mentioned in the Statistical Analysis for Behavioural Research class which is part of the Psychology department requirements for a BA in Psychology.
+
+One technique is Linear Mixed Effects Modeling, or LMER tests. If you want to learn more about these, you can use the tutorial found at the following sites:
+[LMER Models Tutorial 1](https://jontalle.web.engr.illinois.edu/MISC/lme4/bw_LME_tutorial1.pdf)
+
+[LMER Models Tutorial 2](https://jontalle.web.engr.illinois.edu/MISC/lme4/bw_LME_tutorial.pdf)
 
 # Literature Reviews
 Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
