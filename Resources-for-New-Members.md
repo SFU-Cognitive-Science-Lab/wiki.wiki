@@ -1,6 +1,6 @@
 Welcome to the SFU Cognitive Science Lab. This page is a doorway into all the resources you will need to set yourself up for success in this learning environment.
 
-On this page, we will attempt to assist new members become adjusted to life at the lab by directing them to the programs available for them to install on their own personal computers (sometimes the lab gets busy, and you won't always be able to grab any of the macs in the main area)
+On this page, we have collected resources that will direct you to the programs available for install on your personal computers (sometimes the lab gets busy, and you won't always be able to grab any of the macs in the main area), as well as tutorials on what activities are standard to conducting research in our lab. While designed as a workflow for onboarding new members to the lab, this page has proven itself to be a useful resource to me years later for reminders on lab standards and general practices.
 
 Table of Contents for this Page
 * [Learning to Use GitHub](#learning-to-use-github)
@@ -19,7 +19,7 @@ Here is an online resource that will help you get started in pushing, pulling, a
 When updating GitHub pages, you will be asked to use a formatting language known as Markdown to add things like "bold" and "italics". You can find a really well thought out tutorial on Markdown here: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 # Background Knowledge
-If you have not already, there are two papers upon which our current projects our primarily founded:
+If you have not already, there are three papers upon which our current projects our primarily founded:
 
 * [Thompson J.J., Blair M.R., Chen L., Henrey A.J. (2013) Video Game Telemetry as a Critical Tool in the Study of Complex Skill Learning. PLoS ONE 8(9): e75129. doi:10.1371/journal.pone.0075129](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0075129&type=printable)
 
@@ -68,7 +68,7 @@ SFU students need an activation key to get it on their computers
 
 * [How to use SQL Connectors in MATLAB](https://github.com/Francois-Bergeron/matlab-mysql)
 
-* [[Matlab Tips]]
+* Check out this page to get some pro tips from other lab members who've taken the time to share their knowledge as they've learned cool tricks for making life easier as a coder [[Matlab Tips]]
 
 
 **4. (Optional): Learn more advanced MATLAB techniques**
@@ -76,7 +76,7 @@ SFU students need an activation key to get it on their computers
 We acquired some online courses for lab members to use with regards to conducting data analysis in MATLAB
 The courses are available at: https://stackskills.com/
 
-The account information for this website is below:
+The account information for this website is below - _NOTE: this is an unofficial email that was created for the purpose of creating a shared account for these courses. Please do not share i_t:
 
 `Username: csl.sfu@gmail.com`
 
@@ -138,4 +138,6 @@ Also, it seems like their may be some relation between this research and the res
 # Final Steps
 Following your trial period, you will be made a full member of the SFU CSL. Hooray!
 
-You will need to at this point provide us with a profile picture, and a small blurb describing yourself and your interests. Our lab webpage has numerous examples, such as the ones below:
+You will need to provide us with a profile picture and a small blurb describing yourself. We want to know your academic interests for sure, but feel free to include some fun personal details as well! Our lab webpage has numerous examples: http://www.sfu.ca/cogscilab/The-Team.html
+
+
