@@ -76,7 +76,7 @@ SFU students need an activation key to get it on their computers
 We acquired some online courses for lab members to use with regards to conducting data analysis in MATLAB
 The courses are available at: https://stackskills.com/
 
-The account information for this website is below - _NOTE: this is an unofficial email that was created for the purpose of creating a shared account for these courses. Please do not share i_t:
+The account information for this website is below - _NOTE: this is an unofficial email that was created for the purpose of creating a shared account for these courses. Please do not share it_:
 
 `Username: csl.sfu@gmail.com`
 
