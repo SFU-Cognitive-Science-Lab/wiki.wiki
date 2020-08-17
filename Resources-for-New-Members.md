@@ -68,6 +68,9 @@ SFU students need an activation key to get it on their computers
 
 * [How to use SQL Connectors in MATLAB](https://github.com/Francois-Bergeron/matlab-mysql)
 
+* [Tips from your fellow laberoonies on how to get better at Matlab]
+
+
 **4. (Optional): Learn more advanced MATLAB techniques**
 
 We acquired some online courses for lab members to use with regards to conducting data analysis in MATLAB
