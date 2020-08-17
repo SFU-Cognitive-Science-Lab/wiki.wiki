@@ -6,13 +6,13 @@
 
 [[Resources for New Members]]
 
-[[Mark's Research Page | BlairResearchPage]]
-
 [[Running Procedures | SubjectRunningProcedures]]
 
 [[Review and Verify Code]]
 
 [[Literature Hub]]
+
+[[Mark's Research Page | BlairResearchPage]]
 
 ## Supplementary Pages
 [[Contact Information]]
