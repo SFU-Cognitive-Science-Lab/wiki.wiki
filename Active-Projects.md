@@ -14,17 +14,23 @@ Status:
 
 write brief description here. 
 
-Authors:  Mark, Robin, Justin, Kat, 
+Authors:  Mark, Robin, Justin, Kat, Tyrus
 
 Status: 
  - paper in progress  
 
 ## [[ExNovo | ExNovoUI Home Page]]
 
-write brief description here. 
+In this experiment, we are testing out the usefulness of a novel user interface designed based in some core findings of category learning research. 
 
-Authors:  Mark, 
+Authors:  Mark, Robin, Amanda, Justin, Tyrus, Rollin
 
 Status: 
  - paper in progress, ensuring existing data is enough. 
+
+## [[StarTransfer | StarTransfer Home Page]]
+
+In this experiment, we are seeing if we can measure the degree to which skill transfer occurs when players switch from their dominant Starcraft 2 race to a non-dominant race, or when they switch to a different game mode, such as 2v2.
+
+Authors: Joe, Mark, Robin, Justin
 
