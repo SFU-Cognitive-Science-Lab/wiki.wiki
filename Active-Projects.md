@@ -12,7 +12,7 @@ Status:
 
 ## [[Category Learning in Virtual Reality | VR1]]
 
-write brief description here. 
+The purpose of this experiment was to compare traditional eye-tracking and category learning behaviour to physical movement as recorded in a virtual environment. There were three conditions to the experiment 3D, eye-tracking and VR. 
 
 Authors:  Mark, Robin, Justin, Kat, Tyrus
 
