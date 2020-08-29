@@ -27,7 +27,7 @@ Relevant tables (bfl database):
 > * Counts_In_DV - Probably should be 0 for StarTrans (to pass you need to pass the sc2readergamelevelverification, be 1v1, automm, competitive, faster, and have exactly 2 clients) See GameIDDropper.M for details.
 > * is_meaningful -- Sc2ReaderGameLevelVerification_passed & non null on bfl_master. See Restrict_MasterTable_noNA.m for details.
 > * Any_XP -- number of games a person has played prior to this game
-? * N_TWOvTWOXP -- number of games played that are not 1v1 or 2v2.
+> * N_TWOvTWOXP -- number of games played that are not 1v1 or 2v2.
 
 2. ***bfl_master - a typical master table but be careful as this may contain duplicate games (use the is_meaningful column on bfl_gamelevel to be sure).
 
