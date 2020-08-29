@@ -17,7 +17,7 @@ Asana - https://app.asana.com/0/1189373488236169/list
 Important files: 
 Flow_Of_Processing.key (a keynote file describing the database structure and its history)
 
-Relevant tables:
+Relevant tables (bfl database):
 1. ***bfl_gamelevel - Contains game information (one row per game) + following variables
 * Medianfal (verified as accurate but perhaps incomplete)
 * SC2ReaderGameLevelVerification_passed - !!!Only analyze data that gets a 1 on this column!!! (duplicate-check; check-filexists; ensure consistency between gamelevel and whoisfiles/playerlevel; game-not-found check; only include survey players; include 1 survey response duplicates; check that game date was consistent with version; duplicate game check; check unique playersid/gameid; ensure that surveyplayer is in each game) - see Sc2ReaderGameLevelVerification.m for details.
@@ -31,3 +31,9 @@ Relevant tables:
 4. bfl_races_dates_fal_medians - a table containing medianfal for a great number of games. Inclusion criteria are UNKNOWN. Use this over bfl_fal_medians.
 
 5. bflmmr_nodupe - a table with mmr data and without duplications
+
+Relevant tables (bfl_parsing database):
+
+1. player_0 - raw replay data for player 0
+
+2. player_0_pacs - aggregate data for each pac from player 0
