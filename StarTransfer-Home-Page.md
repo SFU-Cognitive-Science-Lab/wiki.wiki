@@ -20,7 +20,7 @@ Flow_Of_Processing.key (a keynote file describing the database structure and its
 Relevant tables (bfl database):
 1. ***bfl_gamelevel - Contains game information (one row per game) + following variables
 * Medianfal (verified as accurate but perhaps incomplete)
-* SC2ReaderGameLevelVerification_passed - !!!Only analyze data that gets a 1 on this column!!! (duplicate-check; check-filexists; ensure consistency between gamelevel and whoisfiles/playerlevel; game-not-found check; only include survey players; include 1 survey response duplicates; check that game date was consistent with version; duplicate game check; check unique playersid/gameid; ensure that surveyplayer is in each game) - see Sc2ReaderGameLevelVerification.m for details.
+* ***SC2ReaderGameLevelVerification_passed - !!!Only analyze data that gets a 1 on this column!!! (duplicate-check; check-filexists; ensure consistency between gamelevel and whoisfiles/playerlevel; game-not-found check; only include survey players; include 1 survey response duplicates; check that game date was consistent with version; duplicate game check; check unique playersid/gameid; ensure that surveyplayer is in each game) - see Sc2ReaderGameLevelVerification.m for details.
 * Counts_In_DV - Probably should be 0 for StarTrans (to pass you need to pass the sc2readergamelevelverification, be 1v1, automm, competitive, faster, and have exactly 2 clients) See GameIDDropper.M for details.
 * is_meaningful -- Sc2ReaderGameLevelVerification_passed & non null on bfl_master. See Restrict_MasterTable_noNA.m for details.
 
