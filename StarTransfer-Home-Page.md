@@ -24,13 +24,13 @@ Relevant tables (bfl database):
 > * Counts_In_DV - Probably should be 0 for StarTrans (to pass you need to pass the sc2readergamelevelverification, be 1v1, automm, competitive, faster, and have exactly 2 clients) See GameIDDropper.M for details.
 > * is_meaningful -- Sc2ReaderGameLevelVerification_passed & non null on bfl_master. See Restrict_MasterTable_noNA.m for details.
 
-> 2. ***bfl_master - a typical master table but be careful as this may contain duplicate games (use the is_meaningful column on bfl_gamelevel to be sure).
+2. ***bfl_master - a typical master table but be careful as this may contain duplicate games (use the is_meaningful column on bfl_gamelevel to be sure).
 
-> 3. ***Bfl_master_dissfinal - One row per DOMINANT RACE game. All columns are meaningful. Only uses games that are in the dominant race analysis from dissertation.
+3. ***Bfl_master_dissfinal - One row per DOMINANT RACE game. All columns are meaningful. Only uses games that are in the dominant race analysis from dissertation.
 
-> 4. bfl_races_dates_fal_medians - a table containing medianfal for a great number of games. Inclusion criteria are UNKNOWN. Use this over bfl_fal_medians.
+4. bfl_races_dates_fal_medians - a table containing medianfal for a great number of games. Inclusion criteria are UNKNOWN. Use this over bfl_fal_medians.
 
-> 5. bflmmr_nodupe - a table with mmr data and without duplications
+5. bflmmr_nodupe - a table with mmr data and without duplications
 
 Relevant tables (bfl_parsing database):
 
