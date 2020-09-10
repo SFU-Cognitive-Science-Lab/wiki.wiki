@@ -38,7 +38,7 @@ This page contains names of all current and past lab members, plus contact infor
 * Neda Anvari (Spring 2016-Fall 2017) moved to San Francisco, studying linguistics
 * YuYing Mak (Spring 2017-Fall 2017?) moved back to Australia
 * Leif Swanson (Spring 2017-Fall 2017?) graduated
-* Calvin Chou (-Summer 2017?) co-op
+* Casey Chou (Spring 2016-Summer 2017) co-op
 * Julia Peressin (Summer 2017)
 * Sebastian Meijerhof (Spring 2017) CS at SFU
 * Bronwyn Biro (2016)
