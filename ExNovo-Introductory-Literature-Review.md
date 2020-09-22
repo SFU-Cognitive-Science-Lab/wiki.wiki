@@ -19,9 +19,10 @@ Cui et al. (2019) (HotStrokes)
 Laptop-based system that involves tracing the spelling of a word (on a QWERTY keyboard) on a trackpad.
 
 
-References specific to Ex-Novo:
+References specific to Ex-Novo
 
 Things Ex-Novo is building off of:
+
 Kurtenbach and Buxton (1993)
 	This paper tested response time as a function of menu depth. While this is highly relevant to Ex-Novo, in this experiment, menu prompts were highly suggestive of the direction needed for a correct selection (using compass- or clock-based directions); Ex-Novo, on the other hand, will test how response time changes when the items/menus are given more arbitrary labels.
 
