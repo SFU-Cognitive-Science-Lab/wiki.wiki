@@ -7,34 +7,34 @@ The point of this section is to provide a staging area for relevant literature t
 ##Summaries
 References mentioned in passing
 
-	Alternative user interface types:
+Alternative user interface types:
 
-	Kurtenbach and Buxton (1993) (Hierarchic marking menu)
-	There are more specific references for this paper, but it could also be mentioned briefly when listing different menu types, as an example of a hierarchic marking menu.
+Kurtenbach and Buxton (1993) (Hierarchic marking menu)
+There are more specific references for this paper, but it could also be mentioned briefly when listing different menu types, as an example of a hierarchic marking menu.
 
-	Grossman et al. (2007), Lane et al. (2005) (drop-down menus & hotkeys)
+Grossman et al. (2007), Lane et al. (2005) (drop-down menus & hotkeys)
 	“Un-scaffolded” alternative interface learning (no natural transition to efficient interface); Drop-down menus -> hotkeys in both instances.
 	
-	Cui et al. (2019) (HotStrokes)
-	Laptop-based system that involves tracing the spelling of a word (on a QWERTY keyboard) on a trackpad.
+Cui et al. (2019) (HotStrokes)
+Laptop-based system that involves tracing the spelling of a word (on a QWERTY keyboard) on a trackpad.
 
 
 References specific to Ex-Novo:
 
-	Things Ex-Novo is building off of:
-	Kurtenbach and Buxton (1993)
+Things Ex-Novo is building off of:
+Kurtenbach and Buxton (1993)
 	This paper tested response time as a function of menu depth. While this is highly relevant to Ex-Novo, in this experiment, menu prompts were highly suggestive of the direction needed for a correct selection (using compass- or clock-based directions); Ex-Novo, on the other hand, will test how response time changes when the items/menus are given more arbitrary labels.
 
-	Kurtenbach and Buxton (1993), Monteiro et al. (2019), & Cui et al. (2019)
-	All of these papers describe the difficulties they encountered when motor precision limited menu performance: for the Kurtenbach, it was “off-axis” directions; for the Monteiro, it was the use of the trackpad on the VR controller.; for Cui, this was the ambiguity of shapes traced out on the trackpad. Ex-Novo, on the other hand, does not require the user to make fiddly motor distinctions, using keyboard input make selections; in fact, this allows it to be even more precise than the menu it is up against, since right-click requires controlled mouse movements.
+Kurtenbach and Buxton (1993), Monteiro et al. (2019), & Cui et al. (2019)
+All of these papers describe the difficulties they encountered when motor precision limited menu performance: for the Kurtenbach, it was “off-axis” directions; for the Monteiro, it was the use of the trackpad on the VR controller.; for Cui, this was the ambiguity of shapes traced out on the trackpad. Ex-Novo, on the other hand, does not require the user to make fiddly motor distinctions, using keyboard input make selections; in fact, this allows it to be even more precise than the menu it is up against, since right-click requires controlled mouse movements.
 	
-	Miller et al. (2011)
-	Very useful for establishing the necessity of Ex-Novo 2/ longer training periods in general. In this paper, in the single-menu condition, selection times as a function of the number of trials were asymptotic, while in the two-menu condition, they were near-asymptotic, showing the possibility for further improvement. Thus, it is possible that the results are more reflective of the limited amount of time given for learning, demonstrating the need for further experiments that extend this.
+Miller et al. (2011)
+Very useful for establishing the necessity of Ex-Novo 2/ longer training periods in general. In this paper, in the single-menu condition, selection times as a function of the number of trials were asymptotic, while in the two-menu condition, they were near-asymptotic, showing the possibility for further improvement. Thus, it is possible that the results are more reflective of the limited amount of time given for learning, demonstrating the need for further experiments that extend this.
 
-	Lane et al. (2005)
-	Study 1 survey shows that, despite the advantages of keyboard shortcuts, there is no correlation between expertise in Word and use of hotkeys (within Word); supports the creation of input methods that allow a natural transition from less-efficient beginner strategies to more efficient expert-level ones (scaffolded learning?).
+Lane et al. (2005)
+Study 1 survey shows that, despite the advantages of keyboard shortcuts, there is no correlation between expertise in Word and use of hotkeys (within Word); supports the creation of input methods that allow a natural transition from less-efficient beginner strategies to more efficient expert-level ones (scaffolded learning?).
 
-	Peres et al. (2004)
+Peres et al. (2004)
 	Supports the rationale behind Ex-Novo, showing that efficiency alone is not enough to motivate the learning of efficient input methods; the cognitive load associated with learning/using them should be made comparable to less efficient methods.
 
 	
