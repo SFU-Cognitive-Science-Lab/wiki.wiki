@@ -6,12 +6,12 @@ Table of Contents for this Page
 * [Learning to Use GitHub](#learning-to-use-github)
 * [Background Knowledge](#background-knowledge)
 * [Current Projects](#current-projects)
+* [Literature Reviews](#literature-reviews)
 * [Running Participants](#running-participants)
 * [MATLAB](#matlab)
 * [R Studio](#R-Studio)
 * [Statistical Analysis](#Statistical-Analysis)
 * [Unity](#Unity-Development)
-* [Literature Reviews](#literature-reviews)
 * [Final Steps](#final-steps)
 
 # Learning to use GitHub
