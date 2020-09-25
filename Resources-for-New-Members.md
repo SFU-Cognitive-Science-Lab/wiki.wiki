@@ -30,6 +30,8 @@ If you have not already, there are three papers upon which our current projects 
 
 * [McColeman, C. M., Barnes, J., Chen, L., Meier, K., Walshe, R. C., & Blair, M. (2014). Learning-induced changes in attentional allocation during categorization: a sizable catalog of attention change as measured by eye movements. PLoS ONE (9)1. doi: 10.1371/journal.pone.0083302](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083302)
 
+* [McColeman, C., Thompson, J., Anvari, N. et al. Digit eyes: Learning-related changes in information access in a computer game parallel those of oculomotor attention in laboratory studies. Atten Percept Psychophys 82, 2434–2447 (2020). https://doi.org/10.3758/s13414-020-02019-w](https://link.springer.com/article/10.3758/s13414-020-02019-w)
+
 
 Once you have read these papers, approach any of the current lab members to talk about how to interpret the findings, and ensure that you have a working knowledge of how these papers inform our current work.
 
