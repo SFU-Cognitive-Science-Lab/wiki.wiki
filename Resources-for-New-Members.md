@@ -10,6 +10,7 @@ Table of Contents for this Page
 * [MATLAB](#matlab)
 * [R Studio](#R-Studio)
 * [Statistical Analysis](#Statistical-Analysis)
+* [Unity](#Unity-Development)
 * [Literature Reviews](#literature-reviews)
 * [Final Steps](#final-steps)
 
@@ -38,6 +39,47 @@ At the current moment, there are a number of ongoing projects, each related to c
 
 [[Active Projects]]
 
+
+# Literature Reviews
+Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
+
+When writing a literature review, consider:
+
+**Experimental Question**
+	- Conceptual Idea or main point of the investigation. What main idea is being tested?
+
+**Method**
+	- How did they test the Question above? What were the main manipulations? We should understand what it was like to be a participant from this. 
+
+**Key Results**
+	- What are the main findings (usually no more than 3).
+
+**Citations**
+	- How would we cite it? What specific or general ideas does this paper support? 
+	- How is this article relevant to the proposing author who assigned this article to be reviewed?
+	- Please, speak to that individual when you have done everything but this section and discuss the relevancy in order to fill this section out appropriately. 
+	- If you have any questions, don’t hesitate to ask! 
+
+
+Provide a Link to the Article Being Reviewed
+
+> NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
+
+### Here is a full example for your reference:
+
+http://web.uvic.ca/psyc/braincoglab/papers/2006_KrigolsonHolroyd.pdf 
+Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error processing in the human brain. Neuroscience, 137, 13-17.
+
+**Experimental Question:** To test whether there is a functional relationship between between the posterior and frontal error systems.
+
+**Method:** 15 participants performed a computer tracking task, using a joystick. Their goal was to keep a cursor between two moving barriers, sometimes the task became difficult (difficult corners), leading to errors. On half of the difficult corners the cursor was locked by the computer so that no errors occurred. Participants were monitored via EEG.
+
+**Key Results:** It was found that on unlocked difficult corners, the frontal error system detected errors in advance of their actually occurring, and in advance of the posterior error system. Researchers felt that this was evidence not only for the two systems working in parallel, but also for communication between the two systems. The idea is that the posterior system monitors and controls the adjustments to be made by the motor system, while the frontal system monitors the overall goal of the task: keeping the cursor inside the boundaries.
+
+**Citation:** There is evidence for hierarchical error processing in the human brain.
+Also, it seems like their may be some relation between this research and the research that John McDonald is doing.
+
+
 # Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
 
@@ -46,6 +88,7 @@ In order to conduct good science, it is important that the experience of each pa
 2. Work with an experienced lab member to confirm that you have memorized the process sufficiently
 
 3. Shadow an experienced lab member during a live experimental trial to see how to compose yourself when you do this on your own. 
+
 
 # MATLAB
 A large part of this lab's code is done in Matlab. 
@@ -95,6 +138,7 @@ Throughout the semester, we may host workshops on how to best go about using Mat
 * The most common coding-related task assigned to lab members of all skill ranges is the review and verification of code. We want to ensure that our code maintains a level of quality fit for scientific research, and so it is imperative that we follow strict guidelines of peer-review to make sure our code is free of logic errors and bugs.
 * [[Review our procedures for Reviewing and Verifying Code|Review and Verify Code]]
 
+
 # R Studio
 
 R Studio is a free software package which we often use to run a large majority of our statistical analyses in. Being free, this software is probably the most important skill you can learn during your time here, as a large number of data analysis job postings will list R as a necessary language for success in that role.
@@ -117,6 +161,10 @@ Once these are installed, you should be able to run most R code without issue. B
 **3. Take control of your own Learning**
 There are hundreds of online resources for learning R. You won't need to learn everything all at once, and in my experience, you learn as you need it. So when you need a new tool, you can probably find a way to get started with it at [this website](https://www.marsja.se/r-resources-for-psychologists/)
 
+If this is your first time ever learning computer code, I recommend looking at this article to get an idea of the history of R, and why it's such an important skill to develop for your professional career (in a addition to your time with us here at the lab)
+
+* [Tour of the R Programming Language](https://data-flair.training/blogs/r-tutorial/)
+
 The following links come recommended from Matthew Sigal, who is one of SFU's top R instructors:
 
 * [The R Cheat Sheets](https://rstudio.com/resources/cheatsheets/) - Quick reference documents that I recommend having nearby (either printed out or in a folder on your desktop) for whenever you need a reminder for some of the common things you'll need for basic functions in R.
@@ -124,6 +172,18 @@ The following links come recommended from Matthew Sigal, who is one of SFU's top
 * [R-Seek](https://rseek.org/) - This search engine allows you to search all R documentation without needing to sort through google results for relevant coding knowledge. Neat!
 
 * [R-bloggers](https://www.r-bloggers.com/) - Here you can find all relevant R-related news in one place! A good place to see what's new and exciting for the coding community
+
+## R Markdown
+While we do not yet require the use of this format in our lab, R can be used to create rich interactive research reports, documents. and even presentation slides using a special type of R file called R-Markdown (Markdown is the same language we use on this git wiki to generate these pages). Being able to generate these types of documents will enable you to communicate the findings of your scripts more clearly with the people you work with and so is a good skill I'd recommend - though, as mentioned, is not necessary to learn to contribute to this lab.
+
+* [See some examples](https://rmarkdown.rstudio.com/gallery.html)
+
+* [Get Started with R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) - A tutorial module by R-Studio
+
+* [R Markdown Guide](https://www.dataquest.io/blog/r-markdown-guide-cheatsheet/)
+
+Take a look at the really cool examples of R Markdown in action here
+
 
 # Statistical Analysis
 While we expect that most of your statistical training will come from coursework as you complete your undergraduate education, there are a number of things that we refer to and make use of in this lab that do not get mentioned in the Statistical Analysis for Behavioural Research class which is part of the Psychology department requirements for a BA in Psychology.
@@ -138,45 +198,25 @@ One technique is Linear Mixed Effects Modeling, or LMER tests. If you want to le
 
 [LMER Models Tutorial 2](https://jontalle.web.engr.illinois.edu/MISC/lme4/bw_LME_tutorial.pdf)
 
-# Literature Reviews
-Sharing knowledge with the team is an integral part of ensuring that we are collaborating effectively as a team. As such, formatting literature reviews is not just a way for you to make sure that you have captured all appropriate information from an article, but so that someone else can read your literature review in the future and know if that study will be relevant to their work.
 
-When writing a literature review, consider:
-
-**Experimental Question**
-	- Conceptual Idea or main point of the investigation. What main idea is being tested?
-
-**Method**
-	- How did they test the Question above? What were the main manipulations? We should understand what it was like to be a participant from this. 
-
-**Key Results**
-	- What are the main findings (usually no more than 3).
-
-**Citations**
-	- How would we cite it? What specific or general ideas does this paper support? 
-	- How is this article relevant to the proposing author who assigned this article to be reviewed?
-	- Please, speak to that individual when you have done everything but this section and discuss the relevancy in order to fill this section out appropriately. 
-	- If you have any questions, don’t hesitate to ask! 
+# Unity Development
+Our lab has also begun developing experimental environments using the popular app development software, Unity. While not everyone in the lab is required to learn how to use this program, it is a valuable skillset to have for creating your own experimental environments, and is also great for building games and VR experiences.
 
 
-Provide a Link to the Article Being Reviewed
+The resources below are recommended for getting stared with Unity - **Note, the links below represent an entire semester's worth of information that is taught in the IAT 445 course. It will take an entire semester for a novice coder to complete - take your time with these**
 
-> NOTE: if you got the article/book through less than 100% legit means (torrent, ebook pirate site, etc.) and/or for any reason you don't think the article/book is or would be freely available to download online (ie. the article isn't open access) please don't upload it to the wiki. Sharing pirated files is against SFU network policies and could get us in pretty big trouble. Just link to the article/book's abstract or description page.
+* [LinkedIn Learning](https://www.linkedin.com/learning/unity-3d-2019-essential-training/visualize-a-house-project-with-unity-2019?u=67553266) - As SFU students, you have access to online tutorials available at LinkedIn Learning. These courses will give you badges that attach themselves to your professional profile on the website, notifying potential employers that you have completed the tutorials. This particular tutorial is highly recommended as it is the foundation for IAT 445, and teaches you about some Unity features that aren't immediately obvious to the novice user that make using Unity so much easier!
+   * [Set up SFU LinkedIn Learning Access](https://www.lib.sfu.ca/find/other-materials/lil-linkedin-learning). If you haven't ever used LinkedIn Learning before with your SFU account, you may need to set it up using this link.
 
-### Here is a full example for your reference:
+* [Unity Learn](https://learn.unity.com/course/getting-started-with-unity) - By making an account with Unity learn, you can access the numerous free tutorials which Unity has developed to help people get started. In addition to the foundational tutorials, I've collected some of the most useful tutorials for getting started with more advanced features in Unity below:
+   * [Create your own Terrain](https://learn.unity.com/project/introduction-to-terrain-editor)
+   * [Rendering and Shading your Environment](https://learn.unity.com/tutorial/rendering-and-shading#)
+   * [Basic Fundamentals of C#](https://learn.unity.com/project/beginner-gameplay-scripting)
+   * [Working with 3D Physics](https://learn.unity.com/tutorial/3d-physics#5c7f8528edbc2a002053b50d)
+   * [Creating a VR Environment](https://learn.unity.com/project/vr-in-unity-a-beginner-s-guide?utm_source=learn_recommendation)
+   * [Setting up a User Interface](https://learn.unity.com/tutorial/ui-components#)
 
-http://web.uvic.ca/psyc/braincoglab/papers/2006_KrigolsonHolroyd.pdf 
-Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error processing in the human brain. Neuroscience, 137, 13-17.
-
-**Experimental Question:** To test whether there is a functional relationship between between the posterior and frontal error systems.
-
-**Method:** 15 participants performed a computer tracking task, using a joystick. Their goal was to keep a cursor between two moving barriers, sometimes the task became difficult (difficult corners), leading to errors. On half of the difficult corners the cursor was locked by the computer so that no errors occurred. Participants were monitored via EEG.
-
-**Key Results:** It was found that on unlocked difficult corners, the frontal error system detected errors in advance of their actually occurring, and in advance of the posterior error system. Researchers felt that this was evidence not only for the two systems working in parallel, but also for communication between the two systems. The idea is that the posterior system monitors and controls the adjustments to be made by the motor system, while the frontal system monitors the overall goal of the task: keeping the cursor inside the boundaries.
-
-**Citation:** There is evidence for hierarchical error processing in the human brain.
-Also, it seems like their may be some relation between this research and the research that John McDonald is doing.
-
+If you would prefer to get academic credit for learning this material, check out the [course outline for IAT 445](https://www.sfu.ca/outlines.html?2017/summer/iat/445/d100) and see when the next opportunity to enroll will be.
 
 # Final Steps
 Following your trial period, you will be made a full member of the SFU CSL. Hooray!
