@@ -161,13 +161,13 @@ R is built using code contributed by a large number of other members in the comm
 Once these are installed, you should be able to run most R code without issue. But keep an eye out for code that uses packages you dont have installed yet, and this can solve you a lot of headaches down the road with reviewing and verifying code.
 
 **3. Take control of your own Learning**
-There are hundreds of online resources for learning R. You won't need to learn everything all at once, and in my experience, you learn as you need it. So when you need a new tool, you can probably find a way to get started with it at [this website](https://www.marsja.se/r-resources-for-psychologists/)
+There are hundreds of online resources for learning R. You won't need to learn everything all at once, and in my experience, you learn as you need it.
 
-If this is your first time ever learning computer code, I recommend looking at this article to get an idea of the history of R, and why it's such an important skill to develop for your professional career (in a addition to your time with us here at the lab)
+If this is your first time using R, I recommend looking at this article to get an idea of the history of R, and why it's such an important skill to develop for your professional career (in a addition to your time with us here at the lab)
 
 * [Tour of the R Programming Language](https://data-flair.training/blogs/r-tutorial/)
 
-The following links come recommended from Matthew Sigal, who is one of SFU's top R instructors:
+The following links come recommended from Matthew Sigal, who is one of SFU's R instructors:
 
 * [The R Cheat Sheets](https://rstudio.com/resources/cheatsheets/) - Quick reference documents that I recommend having nearby (either printed out or in a folder on your desktop) for whenever you need a reminder for some of the common things you'll need for basic functions in R.
 
@@ -176,15 +176,13 @@ The following links come recommended from Matthew Sigal, who is one of SFU's top
 * [R-bloggers](https://www.r-bloggers.com/) - Here you can find all relevant R-related news in one place! A good place to see what's new and exciting for the coding community
 
 ## R Markdown
-While we do not yet require the use of this format in our lab, R can be used to create rich interactive research reports, documents. and even presentation slides using a special type of R file called R-Markdown (Markdown is the same language we use on this git wiki to generate these pages). Being able to generate these types of documents will enable you to communicate the findings of your scripts more clearly with the people you work with and so is a good skill I'd recommend - though, as mentioned, is not necessary to learn to contribute to this lab.
+While we do not yet require the use of this format in our lab, R can be used to create rich interactive research reports, documents. and even presentation slides using a special type of R file called R-Markdown. Being able to generate these types of documents will enable you to communicate the findings of your scripts more clearly with the people you work with and so might be of interest to people looking to use R in their careers.
 
 * [See some examples](https://rmarkdown.rstudio.com/gallery.html)
 
 * [Get Started with R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) - A tutorial module by R-Studio
 
 * [R Markdown Guide](https://www.dataquest.io/blog/r-markdown-guide-cheatsheet/)
-
-Take a look at the really cool examples of R Markdown in action here
 
 
 # Statistical Analysis
