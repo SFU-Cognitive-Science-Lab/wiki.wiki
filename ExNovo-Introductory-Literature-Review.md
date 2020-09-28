@@ -5,9 +5,9 @@ https://www.icloud.com/pages/0C7rXbaX64conVV0gMASQIzKQ#Ex_Novo_Journal_Manuscrip
 The point of this section is to provide a staging area for relevant literature to be described in terms of how it is useful to the ExNovo project. The entries below will show how each paper cited is relevant to the current work, even if it doesn't necessarily make it into the final manuscript.
 
 ## Summaries
-References mentioned in passing
+### References mentioned in passing
 
-Alternative user interface types:
+#### Alternative user interface types:
 
 Kurtenbach and Buxton (1993) (Hierarchic marking menu)
 There are more specific references for this paper, but it could also be mentioned briefly when listing different menu types, as an example of a hierarchic marking menu.
@@ -19,9 +19,9 @@ Cui et al. (2019) (HotStrokes)
 Laptop-based system that involves tracing the spelling of a word (on a QWERTY keyboard) on a trackpad.
 
 
-References specific to Ex-Novo
+### References specific to Ex-Novo
 
-Things Ex-Novo is building off of:
+#### Things Ex-Novo is building off of:
 
 Kurtenbach and Buxton (1993)
 	This paper tested response time as a function of menu depth. While this is highly relevant to Ex-Novo, in this experiment, menu prompts were highly suggestive of the direction needed for a correct selection (using compass- or clock-based directions); Ex-Novo, on the other hand, will test how response time changes when the items/menus are given more arbitrary labels.
@@ -39,7 +39,7 @@ Peres et al. (2004)
 	Supports the rationale behind Ex-Novo, showing that efficiency alone is not enough to motivate the learning of efficient input methods; the cognitive load associated with learning/using them should be made comparable to less efficient methods.
 
 	
-References giving support for very specific claims
+#### References giving support for very specific claims
 
 Card et al. (1980)
 Uses the Keystroke-Level Model to estimate execution times, and an experiment validating these estimates. Good for establishing:
@@ -53,7 +53,7 @@ Lane et al. (2005)
 Study 2 is an experiment that shows that keyboard shortcuts are more efficient than pulldown menus.
 
 
-References
+### References
 
 Card, S. K., Moran, T. P., & Newell, A. (1980). The Keystroke-Level Model for User Performance Time with Interactive Systems. Communications of the ACM, 23(7), 396–410. https://doi.org/10.1145/358886.358895
 
