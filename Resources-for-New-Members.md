@@ -85,6 +85,8 @@ Also, it seems like their may be some relation between this research and the res
 # Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
 
+Given that COVID-19 has resulted in most research being conducted online, it may be necessary to learn additional software tools to facilitate interacting with participants. As we learn more about what sorts of studies we will be conducting, you will be filled in on the necessary learning accordingly.
+
 1. Read and memorize the scripts for each experiment
 
 2. Work with an experienced lab member to confirm that you have memorized the process sufficiently
