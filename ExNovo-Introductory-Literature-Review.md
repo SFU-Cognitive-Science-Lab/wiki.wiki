@@ -18,6 +18,9 @@ Grossman et al. (2007), Lane et al. (2005) (drop-down menus & hotkeys)
 Cui et al. (2019) (HotStrokes)
 Laptop-based system that involves tracing the spelling of a word (on a QWERTY keyboard) on a trackpad.
 
+Ghomi et al. (2012) (rhythmic interaction)
+Trackpad-based system for inputting commands using morse-code-like rhythmic patterns.
+
 
 ### References specific to Ex-Novo
 
@@ -36,7 +39,10 @@ Lane et al. (2005)
 Study 1 survey shows that, despite the advantages of keyboard shortcuts, there is no correlation between expertise in Word and use of hotkeys (within Word); supports the creation of input methods that allow a natural transition from less-efficient beginner strategies to more efficient expert-level ones (scaffolded learning?).
 
 Peres et al. (2004)
-	Supports the rationale behind Ex-Novo, showing that efficiency alone is not enough to motivate the learning of efficient input methods; the cognitive load associated with learning/using them should be made comparable to less efficient methods.
+Supports the rationale behind Ex-Novo, showing that efficiency alone is not enough to motivate the learning of efficient input methods; the cognitive load associated with learning/using them should be made comparable to less efficient methods.
+
+Grossman et al. (2007)
+This was a study of methods for encouraging users to transition from menu input to keyboard shortcuts. Possibly useful to show all the trouble designers must go to when novice and expert input methods differ (that is avoided by systems like Ex-Novo).
 
 	
 #### References giving support for very specific claims
@@ -46,18 +52,22 @@ Uses the Keystroke-Level Model to estimate execution times, and an experiment va
 - that it is possible to estimate the total execution time for physical operators, to show that differences in execution time between interfaces are likely due to the demands of mental operations, not differences in physical actions;
 - Proof-of-concept for the necessity of accounting for mental operations in designing efficient user interfaces (as opposed to just motor operations).
 
-Omanson et al., (2010)
+Omanson et al. (2010)
 Block x condition interaction effect is proof of concept for initially demanding keyboard input methods that can, with practice, become more efficient to use than mouse-based input methods that are faster/ less intimidating at first.
 
 Lane et al. (2005)
 Study 2 is an experiment that shows that keyboard shortcuts are more efficient than pulldown menus.
 
+Schroeder et al. (2016) 
+Shows benefits to performance that can come from hotkey use.
 
 ### References
 
 Card, S. K., Moran, T. P., & Newell, A. (1980). The Keystroke-Level Model for User Performance Time with Interactive Systems. Communications of the ACM, 23(7), 396–410. https://doi.org/10.1145/358886.358895
 
 Cui, W., Zheng, J., Lewis, B., Vogel, D., &amp; Bi, X. (2019). HotStrokes. Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems - CHI '19. doi:10.1145/3290605.3300395
+
+Ghomi, E., Faure, G., Huot, S., Chapuis, O., &amp; Beaudouin-Lafon, M. (2012). Using rhythmic patterns as an input method. Proceedings of the 2012 ACM Annual Conference on Human Factors in Computing Systems - CHI '12. doi:10.1145/2207676.2208579
 
 Gordon Kurtenbach and William Buxton. 1993. The limits of expert performance using hierarchic marking menus. In Proceedings of the INTERACT ’93 and CHI ’93 Conference on Human Factors in Computing Systems (CHI ’93). Association for Computing Machinery, New York, NY, USA, 482–487. DOI:https://doi.org/10.1145/169059.169426
 
@@ -74,3 +84,5 @@ P. Monteiro, H. Coelho, G. Gonçalves, M. Melo and M. Bessa, "Comparison of Radi
 Omanson, R. C., Miller, C. S., Young, E., & Schwantes, D. (2010). Comparison of Mouse and Keyboard Efficiency. https://doi.org/10.1518/107118110X12829369604046
 
 Peres, C., Tamborello, F. P., II, Fleetwood, M. D., Chung, P., &amp; Paige-Smith, D. L. (2004). KEYBOARD SHORTCUT USAGE: THE ROLES OF SOCIAL FACTORS AND ... Retrieved July 6, 2020, from http://chil.rice.edu/alumni/fleet/documents/KBS-PeresEtal-HFES.pdf
+
+Schroeder, B. L., Leyva, K., Stowers, K., Lewis, J. E., & Sims, V. K. (2016). Investigating Usability, User Preferences, Ergonomics, and Player Performance in StarCraft II. Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 60(1), 1210–1214. https://doi.org/10.1177/1541931213601283
