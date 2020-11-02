@@ -61,7 +61,12 @@ Study 2 is an experiment that shows that keyboard shortcuts are more efficient t
 Schroeder et al. (2016) 
 Shows benefits to performance that can come from hotkey use.
 
+Callahan et al. (1988) (Pie menus outperform linear drop-down menus)
+Shows the potential for improvements to linear menu interfaces that come from following the principles in Kurtenbach (1994), particularly (for Ex-Novo) guidance and rehearsal.
+
 ### References
+
+J. Callahan, D. Hopkins, M. Weiser, and B. Shneiderman. 1988. An empirical comparison of pie vs. linear menus. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '88). Association for Computing Machinery, New York, NY, USA, 95–100. DOI:https://doi.org/10.1145/57167.57182
 
 Card, S. K., Moran, T. P., & Newell, A. (1980). The Keystroke-Level Model for User Performance Time with Interactive Systems. Communications of the ACM, 23(7), 396–410. https://doi.org/10.1145/358886.358895
 
