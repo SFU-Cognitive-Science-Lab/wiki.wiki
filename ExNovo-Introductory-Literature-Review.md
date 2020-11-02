@@ -26,6 +26,9 @@ Trackpad-based system for inputting commands using morse-code-like rhythmic patt
 
 #### Things Ex-Novo is building off of:
 
+Carroll & Rossen (1987) ("Paradox of the Active User")
+This is the entire problem that Ex-Novo is trying to solve: the tendency of user performance to hit an asymptote far before it reaches an expert level. Because Ex-Novo has one interface for both novices and experts, knowledge of one necessarily applies to the other, negating the assimilation bias, and any task production will teach the user the expert input for method that task, actually using the production bias to its advantage.
+
 Kurtenbach and Buxton (1993)
 	This paper tested response time as a function of menu depth. While this is highly relevant to Ex-Novo, in this experiment, menu prompts were highly suggestive of the direction needed for a correct selection (using compass- or clock-based directions); Ex-Novo, on the other hand, will test how response time changes when the items/menus are given more arbitrary labels.
 
@@ -72,6 +75,8 @@ Support for learning without deliberate effort.
 J. Callahan, D. Hopkins, M. Weiser, and B. Shneiderman. 1988. An empirical comparison of pie vs. linear menus. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '88). Association for Computing Machinery, New York, NY, USA, 95–100. DOI:https://doi.org/10.1145/57167.57182
 
 Card, S. K., Moran, T. P., & Newell, A. (1980). The Keystroke-Level Model for User Performance Time with Interactive Systems. Communications of the ACM, 23(7), 396–410. https://doi.org/10.1145/358886.358895
+
+J. Carroll and M. Rossen. 1987. Paradox of the active user. In Interfacing Thought: Cognitive Aspects of Human-Computer Interaction. J. Carroll, ed. MIT Press, Cambridge, MA, 80–111.
 
 Cui, W., Zheng, J., Lewis, B., Vogel, D., &amp; Bi, X. (2019). HotStrokes. Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems - CHI '19. doi:10.1145/3290605.3300395
 
