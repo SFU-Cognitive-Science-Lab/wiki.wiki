@@ -62,7 +62,10 @@ Schroeder et al. (2016)
 Shows benefits to performance that can come from hotkey use.
 
 Callahan et al. (1988) (Pie menus outperform linear drop-down menus)
-Shows the potential for improvements to linear menu interfaces that come from following the principles in Kurtenbach (1994), particularly (for Ex-Novo) guidance and rehearsal.
+Shows the potential for improved performance from alternatives to linear menu interfaces that can come from following the principles in Kurtenbach (1994), particularly (for Ex-Novo) guidance and rehearsal.
+
+Shelton & Newhouse (1981)
+Support for learning without deliberate effort.
 
 ### References
 
@@ -91,3 +94,5 @@ Omanson, R. C., Miller, C. S., Young, E., & Schwantes, D. (2010). Comparison of 
 Peres, C., Tamborello, F. P., II, Fleetwood, M. D., Chung, P., &amp; Paige-Smith, D. L. (2004). KEYBOARD SHORTCUT USAGE: THE ROLES OF SOCIAL FACTORS AND ... Retrieved July 6, 2020, from http://chil.rice.edu/alumni/fleet/documents/KBS-PeresEtal-HFES.pdf
 
 Schroeder, B. L., Leyva, K., Stowers, K., Lewis, J. E., & Sims, V. K. (2016). Investigating Usability, User Preferences, Ergonomics, and Player Performance in StarCraft II. Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 60(1), 1210–1214. https://doi.org/10.1177/1541931213601283
+
+Dennis Shelton & Robert C. Newhouse (1981) Incidental Learning in a Paired-Associate Task, The Journal of Experimental Education, 50:1, 36-38, DOI: 10.1080/00220973.1981.11011798 
