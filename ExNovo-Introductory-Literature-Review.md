@@ -29,6 +29,9 @@ Trackpad-based system for inputting commands using morse-code-like rhythmic patt
 Carroll & Rossen (1987) ("Paradox of the Active User")
 This is the entire problem that Ex-Novo is trying to solve: the tendency of user performance to hit an asymptote far before it reaches an expert level. Because Ex-Novo has one interface for both novices and experts, knowledge of one necessarily applies to the other, negating the assimilation bias, and any task production will teach the user the expert input for method that task, actually using the production bias to its advantage.
 
+Kurtenbach et al. (1994)
+Has a really good framework for explaining Ex-Novo’s proposed solution to the paradox of the active user - their 3 questions are answered using a learn-by-doing strategy that follows the design principles they outline.
+
 Kurtenbach and Buxton (1993)
 	This paper tested response time as a function of menu depth. While this is highly relevant to Ex-Novo, in this experiment, menu prompts were highly suggestive of the direction needed for a correct selection (using compass- or clock-based directions); Ex-Novo, on the other hand, will test how response time changes when the items/menus are given more arbitrary labels.
 
