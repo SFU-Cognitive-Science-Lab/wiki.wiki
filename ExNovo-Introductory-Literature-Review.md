@@ -93,6 +93,8 @@ Ghomi, E., Faure, G., Huot, S., Chapuis, O., &amp; Beaudouin-Lafon, M. (2012). U
 
 Gordon Kurtenbach and William Buxton. 1993. The limits of expert performance using hierarchic marking menus. In Proceedings of the INTERACT ’93 and CHI ’93 Conference on Human Factors in Computing Systems (CHI ’93). Association for Computing Machinery, New York, NY, USA, 482–487. DOI:https://doi.org/10.1145/169059.169426
 
+G. Kurtenbach, T. Moran, and W. Buxton. 1994. Contextual animation of gestural commands. Computer Graphics Forum 13, 5, 305–314
+
 Grossman, T., Dragicevic, P., &amp; Balakrishnan, R. (2007). Strategies for accelerating on-line learning of hotkeys. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems - CHI '07. doi:10.1145/1240624.1240865
 
 Kieras, D. (n.d.). Using the Keystroke-Level Model to Estimate Execution Times.
