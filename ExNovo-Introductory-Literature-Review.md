@@ -73,11 +73,17 @@ Shows the potential for improved performance from alternatives to linear menu in
 Shelton & Newhouse (1981)
 Support for learning without deliberate effort.
 
+Carroll and Mazur (1985) 
+Users do not read directions ahead of time.
+Users vastly preferred learning with meaningful, self-selected tasks over trivial, tutorial-generated ones.
+
 ### References
 
 J. Callahan, D. Hopkins, M. Weiser, and B. Shneiderman. 1988. An empirical comparison of pie vs. linear menus. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '88). Association for Computing Machinery, New York, NY, USA, 95–100. DOI:https://doi.org/10.1145/57167.57182
 
 Card, S. K., Moran, T. P., & Newell, A. (1980). The Keystroke-Level Model for User Performance Time with Interactive Systems. Communications of the ACM, 23(7), 396–410. https://doi.org/10.1145/358886.358895
+
+Carroll, J.M., and Mazur, S.A., 1985. LisaLearning. IBM Research Report RC 11427
 
 J. Carroll and M. Rossen. 1987. Paradox of the active user. In Interfacing Thought: Cognitive Aspects of Human-Computer Interaction. J. Carroll, ed. MIT Press, Cambridge, MA, 80–111.
 
