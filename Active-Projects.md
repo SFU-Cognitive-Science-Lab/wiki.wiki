@@ -8,7 +8,7 @@ Examining what people do in the feedback portion of our eye tracking experiments
 Authors: Mark, Kat, Jordan, Tyrus, Cal 
 
 Status: 
- - paper in progress
+ - paper submitted
 
 ## [[Category Learning in Virtual Reality | VR1]]
 
