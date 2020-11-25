@@ -9,6 +9,9 @@ The point of this section is to provide a staging area for relevant literature t
 
 #### Alternative user interface types:
 
+Callahan et al. (1988) (Radial menus)
+Progenitor of many gesture-based alternative input methods.
+
 Kurtenbach and Buxton (1993) (Hierarchic marking menu)
 There are more specific references for this paper, but it could also be mentioned briefly when listing different menu types, as an example of a hierarchic marking menu.
 
@@ -69,6 +72,9 @@ Shows benefits to performance that can come from hotkey use.
 
 Callahan et al. (1988) (Pie menus outperform linear drop-down menus)
 Shows the potential for improved performance from alternatives to linear menu interfaces that can come from following the principles in Kurtenbach (1994), particularly (for Ex-Novo) guidance and rehearsal.
+
+Kurtenbach & Buxton (1994)
+Shows that marking menus are more efficient than radial menus (which are more efficient than linear).
 
 Shelton & Newhouse (1981)
 Support for learning without deliberate effort.
