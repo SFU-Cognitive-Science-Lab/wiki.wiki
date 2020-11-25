@@ -83,6 +83,10 @@ Carroll and Mazur (1985)
 Users do not read directions ahead of time.
 Users vastly preferred learning with meaningful, self-selected tasks over trivial, tutorial-generated ones.
 
+Fu & Gray (2004)
+Users are more likely to use generalised knowledge than look for more optimised strategies.
+Support for the assimilation paradox.
+
 ### References
 
 J. Callahan, D. Hopkins, M. Weiser, and B. Shneiderman. 1988. An empirical comparison of pie vs. linear menus. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '88). Association for Computing Machinery, New York, NY, USA, 95–100. DOI:https://doi.org/10.1145/57167.57182
@@ -94,6 +98,8 @@ Carroll, J.M., and Mazur, S.A., 1985. LisaLearning. IBM Research Report RC 11427
 J. Carroll and M. Rossen. 1987. Paradox of the active user. In Interfacing Thought: Cognitive Aspects of Human-Computer Interaction. J. Carroll, ed. MIT Press, Cambridge, MA, 80–111.
 
 Cui, W., Zheng, J., Lewis, B., Vogel, D., &amp; Bi, X. (2019). HotStrokes. Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems - CHI '19. doi:10.1145/3290605.3300395
+
+Fu, W., & Gray, W. D. (2004). Resolving the paradox of the active user: Stable suboptimal performance in interactive tasks. Cognitive Science, 28(6), 901-935. doi:10.1207/s15516709cog2806_2
 
 Ghomi, E., Faure, G., Huot, S., Chapuis, O., &amp; Beaudouin-Lafon, M. (2012). Using rhythmic patterns as an input method. Proceedings of the 2012 ACM Annual Conference on Human Factors in Computing Systems - CHI '12. doi:10.1145/2207676.2208579
 
