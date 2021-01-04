@@ -169,6 +169,10 @@ If this is your first time using R, I recommend looking at this article to get a
 
 * [Tour of the R Programming Language](https://data-flair.training/blogs/r-tutorial/)
 
+A great online textbook that pretty much covers everything you might need to know for our lab, can be found here (for free!):
+
+[R For Data Science](https://r4ds.had.co.nz/)
+
 The following links come recommended from Matthew Sigal, who is one of SFU's R instructors:
 
 * [The R Cheat Sheets](https://rstudio.com/resources/cheatsheets/) - Quick reference documents that I recommend having nearby (either printed out or in a folder on your desktop) for whenever you need a reminder for some of the common things you'll need for basic functions in R.
