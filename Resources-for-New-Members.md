@@ -171,7 +171,7 @@ If this is your first time using R, I recommend looking at this article to get a
 
 A great online textbook that pretty much covers everything you might need to know for our lab, can be found here (for free!):
 
-[R For Data Science](https://r4ds.had.co.nz/)
+* [R For Data Science](https://r4ds.had.co.nz/)
 
 The following links come recommended from Matthew Sigal, who is one of SFU's R instructors:
 
