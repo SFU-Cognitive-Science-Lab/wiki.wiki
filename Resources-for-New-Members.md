@@ -173,6 +173,10 @@ A great online textbook that pretty much covers everything you might need to kno
 
 * [R For Data Science](https://r4ds.had.co.nz/)
 
+If you don't like reading as much, this resource comes highly recommended as a way to learn the essentials of R, in R!
+
+* [Swirl: Learn R in R](]https://swirlstats.com/)
+
 The following links come recommended from Matthew Sigal, who is one of SFU's R instructors:
 
 * [The R Cheat Sheets](https://rstudio.com/resources/cheatsheets/) - Quick reference documents that I recommend having nearby (either printed out or in a folder on your desktop) for whenever you need a reminder for some of the common things you'll need for basic functions in R.
