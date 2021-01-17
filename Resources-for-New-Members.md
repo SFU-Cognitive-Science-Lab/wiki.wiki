@@ -175,7 +175,7 @@ A great online textbook that pretty much covers everything you might need to kno
 
 If you don't like reading as much, this resource comes highly recommended as a way to learn the essentials of R, in R!
 
-* [Swirl: Learn R in R](]https://swirlstats.com/)
+* [Swirl: Learn R in R](https://swirlstats.com/)
 
 The following links come recommended from Matthew Sigal, who is one of SFU's R instructors:
 
