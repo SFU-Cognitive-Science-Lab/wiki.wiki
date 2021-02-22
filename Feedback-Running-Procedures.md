@@ -16,7 +16,7 @@ Turn on all 3 eye tracking computers (booths 3, 7 and 9).
 
 Plug in the eye trackers.
 
-Log on to the computers. user: collect pass: 
+Log on to the computers.
 
 Ensure that the monitor is parallel with the desk using the levels located at the reception desk.
 
