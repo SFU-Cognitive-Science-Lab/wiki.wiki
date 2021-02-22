@@ -3,8 +3,6 @@
 ### If you are the first one running participants that day:
 - Turn on the Computers in the lab and the running rooms.
 - Log in to the computers:
-  - user: collect
-  - password: collabor8 + doorcode + "?"
 - Make sure there are enough informed consent forms, debrief forms, and RPS receipts at the desk.
 
 ### What you should have prepared for when participants arrive:
