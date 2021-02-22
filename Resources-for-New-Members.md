@@ -127,10 +127,6 @@ The courses are available at: https://stackskills.com/
 
 The account information for this website is below - _NOTE: this is an unofficial email that was created for the purpose of creating a shared account for these courses. Please do not share it_:
 
-`Username: csl.sfu@gmail.com`
-
-`Password: Collabor8`
-
 NOTE: The email used here is an unofficial lab email and is not monitored. Feel free to ask Robin if you have any other resources you would like to contribute using these credentials
 
 **5. Attend a Matlab Tutorial**
