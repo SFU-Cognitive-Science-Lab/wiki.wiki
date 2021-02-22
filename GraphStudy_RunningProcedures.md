@@ -10,7 +10,7 @@ These are very precise running procedures for using the RPS system to run subjec
 ### 2. Are you the first person to run subjects today?
 
 1. Turn on as many computers as you have participants booked. 
-2. Log on to the computers. windows user: collect pass: collabor812534? 
+2. Log on to the computers.
 3. Clear security camera
 4. Turn light on full 
 5. Open MATLAB and give it a few minutes to load
