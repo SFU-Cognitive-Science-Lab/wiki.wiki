@@ -457,7 +457,7 @@ Contact TL for TLO marathon Replays|MarkBlair, Alexander Lee}}
 
 *About Page made and posted on http://cslab.psyc.sfu.ca/. --[[User:Lee|Lee]] 12:37, 25 May 2011 (PDT)
 
-*Community attachment angle has been thought of. I'm working on the write up for the contact letters but need to wait for the overall project to be beta tested and all finished. A reddit.com account has been made for the lab. User: CSLabSFU Pass: collaborate. Will distribute and ask people in the lab to contribute to building up the rep in order to validate our research proposal a little bit. --[[User:Lee|Lee]] 00:08, 25 May 2011 (PDT)
+*Community attachment angle has been thought of. I'm working on the write up for the contact letters but need to wait for the overall project to be beta tested and all finished. A reddit.com account has been made for the lab. User: CSLabSFU Pass: standard with no numbers. Will distribute and ask people in the lab to contribute to building up the rep in order to validate our research proposal a little bit. --[[User:Lee|Lee]] 00:08, 25 May 2011 (PDT)
 
 *Literature Reading list has been cleaned up and moved to separate page. --[[User:Lee|Lee]]
 
