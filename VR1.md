@@ -15,7 +15,6 @@ Procedural Notes: [[VR Running Procedures]]
 
 ## Project assets  
 
-SFU Vault - pass: <standard lower case lab, 8, no door code> - 
 https://vault.sfu.ca/index.php/s/7aTZJMLN0xVg516  
 
 Asana - https://app.asana.com/0/512418435553828/list
