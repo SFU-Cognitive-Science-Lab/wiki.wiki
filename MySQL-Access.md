@@ -37,10 +37,10 @@ Rather than make a Standard connection, choose the SSH connection type from the 
 * Username: the '''MySQL account''' username
 * Password: the '''MySQL account''' password
 * Database: leave blank
-* Port: 3306
+* Port:
 
-* SSH Host: cslab.psyc.sfu.ca
-* SSH User: the '''SSH account''' username, probably '''server_unprivileged'''
+* SSH Host:
+* SSH User:
 * SSH password: the '''SSH account''' password
 * SSH port: leave blank
 
