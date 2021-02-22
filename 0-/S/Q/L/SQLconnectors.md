@@ -104,7 +104,7 @@ Next you need to make sure MATLAB can use the interface. For this you can either
 You can check out the mysql.m file for exact instructions but a brief overview will be provided here.
 
 === Connecting To the MySQL Server ===
- mysql('open','cslab.psyc.sfu.ca','data','analysis')
+ mysql('open','-','data','analysis')
 MATLAB should say a bunch of garbage about threads and stuff. If you did it right, entering the command
  mysql('status')
 should return ''Not connected''.
