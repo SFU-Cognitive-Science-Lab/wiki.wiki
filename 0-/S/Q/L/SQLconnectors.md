@@ -145,11 +145,7 @@ Failing to do so will keep open connections between the MySQL server and your co
 2. Open R, make sure RMySQL is one of your loaded packages (via package manager)
 3. To make a call
 a) Open a connection to the database. The primary user will look like this, given current username and password settings: 
-
-con <- dbConnect(MySQL(),
- user="data", password="dumpingtrajectorypotstorm",
- dbname="experiments", host="cslab.psyc.sfu.ca")
-
+--
 You're then matched to the tabled with a connection handle called "con". Congratulations. 
 
 b) Prepare your SQL syntax. We'll use a simple call for subject numbers in this example. Use your SQL syntax embedded in the call to RMySQL like so:
