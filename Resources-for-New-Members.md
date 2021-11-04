@@ -7,6 +7,7 @@ Table of Contents for this Page
 * [Background Knowledge](#background-knowledge)
 * [Current Projects](#current-projects)
 * [Literature Reviews](#literature-reviews)
+* [Ethics Training](#ethics-training)
 * [Running Participants](#running-participants)
 * [MATLAB](#matlab)
 * [R Studio](#R-Studio)
@@ -81,6 +82,13 @@ Krigolson, O.E., & Holroyd, C. B. (2006). Evidence for hierarchical error proces
 **Citation:** There is evidence for hierarchical error processing in the human brain.
 Also, it seems like their may be some relation between this research and the research that John McDonald is doing.
 
+# Ethics Training
+Before running participants or being allowed access to participant dat, you must take he TCPS Core 2 Training. This will ensure that you are capable of spotting and preventing ethical violations in the research process, and will be more equipped to engage with the Research Ethic Board here at SFU.
+
+You can take the training at the following link:
+https://tcps2core.ca/welcome
+
+Make sure you keep the pdf of your certificate well filed as it will be necessary to submit these to the REB every time we apply to ethics.
 
 # Running Participants
 In order to conduct good science, it is important that the experience of each participant be consistent across experimenters. To make this happen, all experimenters must follow the designated procedures for their experiment.
@@ -91,7 +99,7 @@ Given that COVID-19 has resulted in most research being conducted online, it may
 
 2. Work with an experienced lab member to confirm that you have memorized the process sufficiently
 
-3. Shadow an experienced lab member during a live experimental trial to see how to compose yourself when you do this on your own. 
+3. Shadow an experienced lab member during a live experiment to see how to compose yourself when doing this on your own. 
 
 
 # MATLAB
