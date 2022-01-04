@@ -113,7 +113,7 @@ If you have never coded before, this is not a problem! You are not alone, and by
 
 SFU students need an activation key to get it on their computers
 		
-* [Get an activation key](https://www.sfu.ca/itservices/technical/software/matlab.html)
+* [Get an activation key](https://www.sfu.ca/information-systems/services/software/matlab.html)
 
 **3. For an intro to Matlab, we recommend the following sources:**
 
