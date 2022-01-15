@@ -37,19 +37,22 @@ Sometimes, people will mistake you for the lab supervisor and address you as Dr.
 # Onboarding New Members
 There are a number of things that must be done once a new person joins the lab.
 1. Training
-  * Add them to Asana and use the "Duplicate Task" function to assign each new person to the onboarding tasks
-  * Onboarding tasks can also be found at the [[Resources for New Members]] page
+    * Add them to Asana
+    * Add them to this GitHub Repo
+    * Add them to the Discord Server
+    * Use the "Duplicate Task" function to assign each new person to the onboarding tasks
+    * Onboarding tasks can also be found at the [[Resources for New Members]] page
 
 2. Add them to the email list
-  * https://cas.sfu.ca/cas/login?service=https%3A%2F%2Famaint.sfu.ca%2Fcgi-bin%2FWebObjects%2FMaillist.woa%2Fwa
+    * https://cas.sfu.ca/cas/login?service=https%3A%2F%2Famaint.sfu.ca%2Fcgi-bin%2FWebObjects%2FMaillist.woa%2Fwa
 
 3. Get them keys to the lab
-  * Send an email to the Office Assistant in the General Office, whose email is psycrec@sfu.ca
-  * They will need the Student's name, Student Number, and Email.
-  * Per Safety and Risk Services email, for keys requests:
-    * Key & FOB requests current turnaround time: Five (5) full business days after submission
-    * Please notify the key holder that they can come to room 1300 in Discovery 1 to pick up their key/s at least 5 full business days after the request has been submitted or anytime within 30 days.
-    * Bring a photo ID and funds to cover the refundable deposit fee and service charge (If applicable).  We accept cash, debit, Visa and MasterCard.  Office Hours: Monday to Friday, 8:45am - 3:45pm
+    * Send an email to the Office Assistant in the General Office, whose email is psycrec@sfu.ca
+    * They will need the Student's name, Student Number, and Email.
+    * Per Safety and Risk Services email, for keys requests:
+      * Key & FOB requests current turnaround time: Five (5) full business days after submission
+      * Please notify the key holder that they can come to room 1300 in Discovery 1 to pick up their key/s at least 5 full business days after the request has been submitted or anytime within 30 days.
+      * Bring a photo ID and funds to cover the refundable deposit fee and service charge (If applicable).  We accept cash, debit, Visa and MasterCard.  Office Hours: Monday to Friday, 8:45am - 3:45pm
 
 
 # Lab Maintenance
