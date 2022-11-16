@@ -1,5 +1,3 @@
-The purpose of this experiment was to compare traditional eye-tracking and category learning behaviour to physical movement as recorded in a virtual environment. There were three conditions to the experiment 3D, eye-tracking and VR. 
-
 ## Manuscript
 
 No Manuscript Yet
