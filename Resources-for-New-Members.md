@@ -229,9 +229,13 @@ The resources below are recommended for getting stared with Unity - **Note, the 
 * [LinkedIn Learning](https://www.linkedin.com/learning/unity-3d-2019-essential-training/visualize-a-house-project-with-unity-2019?u=67553266) - As SFU students, you have access to online tutorials available at LinkedIn Learning. These courses will give you badges that attach themselves to your professional profile on the website, notifying potential employers that you have completed the tutorials. This particular tutorial is highly recommended as it is the foundation for IAT 445, and teaches you about some Unity features that aren't immediately obvious to the novice user that make using Unity so much easier!
    * [Set up SFU LinkedIn Learning Access](https://www.lib.sfu.ca/find/other-materials/lil-linkedin-learning). If you haven't ever used LinkedIn Learning before with your SFU account, you may need to set it up using this link.
 
-* [Unity Learn](https://learn.unity.com/pathway/664b6225edbc2a01973f4f19) - By making an account with Unity learn, you can access the numerous free tutorials which Unity has developed to help people get started. There is about ten hours of content here, so be sure to pace yourself. As a lab member, you should be dedicating approximately 4 hours each week to lab work in total, so you should be able to do 2 tutorials each week.
+* [Unity Learn](https://learn.unity.com/) - By making an account with Unity learn, you can access the numerous free tutorials which Unity has developed to help people get started. These tutorials are designed to be done over several weeks, so take your time with them. The new Unity Learn tutorials are split into three paths:
 
-* In addition to the foundational tutorials, some of our projects use an older version of unity. While the mechanics should be the same, legacy tutorials specific to the 2019.4 build of unity can be found here:
+1. [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) shows you the basics of using Unity to create 3D and 2D environments
+2. [Junior Programmer](https://learn.unity.com/pathway/junior-programmer) teaches the basics of programming in Unity and how to understand C#
+3. [VR Devlopment](https://learn.unity.com/pathway/vr-development) features a full-length course on VR development. For our purposes, the first chapter of this tutorial is likely sufficient to get started on recreating the VR experiment.
+
+* Some of our projects use an older version of Unity. While the mechanics should be the same, legacy tutorials like the ones below are kept here in case they prove helpful to someone trying to understand older Unity projects
    * [Create your own Terrain](https://learn.unity.com/project/introduction-to-terrain-editor)
    * [Rendering and Shading your Environment](https://learn.unity.com/tutorial/rendering-and-shading#)
    * [Basic Fundamentals of C#](https://learn.unity.com/project/beginner-gameplay-scripting)
