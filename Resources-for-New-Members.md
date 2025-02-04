@@ -224,7 +224,7 @@ The resources below are recommended for getting stared with Unity - **Note, the 
 
 * [Unity Learn](https://learn.unity.com/pathway/664b6225edbc2a01973f4f19) - By making an account with Unity learn, you can access the numerous free tutorials which Unity has developed to help people get started. There is about ten hours of content here, so be sure to pace yourself. As a lab member, you should be dedicating approximately 4 hours each week to lab work in total, so you should be able to do 2 tutorials each week.
 
-* In addition to the foundational tutorials, some of our projects yse an older version of unity. While the mechanics should be the same, legacy tutorials specific to the 2019.4 build of unity can be found here:
+* In addition to the foundational tutorials, some of our projects use an older version of unity. While the mechanics should be the same, legacy tutorials specific to the 2019.4 build of unity can be found here:
    * [Create your own Terrain](https://learn.unity.com/project/introduction-to-terrain-editor)
    * [Rendering and Shading your Environment](https://learn.unity.com/tutorial/rendering-and-shading#)
    * [Basic Fundamentals of C#](https://learn.unity.com/project/beginner-gameplay-scripting)
