@@ -4,6 +4,7 @@ On this page, we have collected resources that will direct you to the programs a
 
 Table of Contents for this Page
 * [Learning to Use GitHub](#learning-to-use-github)
+* [Ethics Training](#ethics-training)
 * [Background Knowledge](#background-knowledge)
 * [Current Projects](#current-projects)
 * [Literature Reviews](#literature-reviews)
@@ -21,6 +22,12 @@ If you have never used GitHub before, it will become important for you to learn 
 Here is an online resource that will help you get started in pushing, pulling, and git-ting it together: https://guides.github.com/activities/hello-world/
 
 When updating GitHub pages, you will be asked to use a formatting language known as Markdown to add things like "bold" and "italics". You can find a really well thought out tutorial on Markdown here: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+# Ethics Training
+
+Anyone doing research with out lab must have a CORE-2022 Certificate of Completion. You can get this certificate by going through the ethics training course available at this website: https://tcps2core.ca/welcome
+
+Once you complete this course, upload it to the OneDrive folder: [Misc Lab Admin/Ethics/Ethics Certificates Current and Archived](https://1sfu-my.sharepoint.com/:f:/r/personal/mblair_sfu_ca/Documents/CogSciLab/Misc%20Lab%20Admin/Ethics/Ethics%20Certificates%20Current%20and%20Archived?csf=1&web=1&e=p8sTyd)
 
 # Background Knowledge
 If you have not already, there are three papers upon which our current projects our primarily founded:
